@@ -1,0 +1,6 @@
+[*] verifying top 5 attacks × N=5 runs (determinism check)
+  [39] F_blend      ed= 572        DET  sha_match=True
+  [28] D_overlay    ed= 559        DET  sha_match=True
+  [ 4] B_patch      ed= 535        DET  sha_match=True
+  [27] C_micro      ed= 534        DET  sha_match=True
+  [ 6] B_patch      ed= 529        DET  sha_match=True

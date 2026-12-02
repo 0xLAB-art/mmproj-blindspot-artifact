@@ -1,0 +1,4092 @@
+{
+  "files": {
+    "Unlimited-OCR-Q4_K_M.gguf": {
+      "sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+      "size": 1950326784,
+      "n_tensors": 155,
+      "kv_count": 44
+    },
+    "Unlimited-OCR-Q5_K_M.gguf": {
+      "sha256": "3f3fc21627c8998cc5b9f682d913ad392f84f72d7037ab465f50a1c8c46d02c2",
+      "size": 2219208704,
+      "n_tensors": 155,
+      "kv_count": 44
+    },
+    "Unlimited-OCR-Q8_0.gguf": {
+      "sha256": "234c36f679a3768f5564e9e02c2c1deacbd5677b9c8558a57133f1813f6dd3b8",
+      "size": 3126139904,
+      "n_tensors": 155,
+      "kv_count": 44
+    },
+    "mmproj-Unlimited-OCR-F16.gguf": {
+      "sha256": "4f28c295e1fcf67a97488e356f2b4372da4702b77fdfad0fa138b5821325743c",
+      "size": 811876448,
+      "n_tensors": 476,
+      "kv_count": 30
+    }
+  },
+  "tensor_count_per_file": {
+    "Unlimited-OCR-Q4_K_M.gguf": 155,
+    "Unlimited-OCR-Q5_K_M.gguf": 155,
+    "Unlimited-OCR-Q8_0.gguf": 155,
+    "mmproj-Unlimited-OCR-F16.gguf": 476
+  },
+  "tensors_only_in_subset": [
+    [
+      "output.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "output_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "token_embd.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.attn_k.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.attn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.attn_output.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.attn_q.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.attn_v.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.ffn_down.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.ffn_gate.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.ffn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.0.ffn_up.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.attn_k.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.attn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.attn_output.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.attn_q.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.attn_v.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_down_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_down_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_gate_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_gate_inp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_gate_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_up_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.1.ffn_up_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.attn_k.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.attn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.attn_output.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.attn_q.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.attn_v.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_down_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_down_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_gate_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_gate_inp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_gate_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_up_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.2.ffn_up_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.attn_k.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.attn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.attn_output.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.attn_q.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.attn_v.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_down_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_down_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_gate_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_gate_inp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_gate_shexp.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_norm.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ],
+    [
+      "blk.3.ffn_up_exps.weight",
+      [
+        "Unlimited-OCR-Q4_K_M.gguf",
+        "Unlimited-OCR-Q5_K_M.gguf",
+        "Unlimited-OCR-Q8_0.gguf"
+      ]
+    ]
+  ],
+  "shape_mismatch": [],
+  "type_varies": [
+    [
+      "output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "14",
+        "Unlimited-OCR-Q5_K_M.gguf": "14",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "token_embd.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.0.attn_k.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.0.attn_output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.0.attn_q.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.0.attn_v.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "14",
+        "Unlimited-OCR-Q5_K_M.gguf": "14",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.0.ffn_gate.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.0.ffn_up.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.attn_k.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.attn_output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.attn_q.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.attn_v.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.ffn_down_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "6",
+        "Unlimited-OCR-Q5_K_M.gguf": "7",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.ffn_down_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.ffn_gate_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.ffn_gate_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.ffn_up_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.1.ffn_up_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.attn_k.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.attn_output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.attn_q.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.attn_v.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.ffn_down_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "6",
+        "Unlimited-OCR-Q5_K_M.gguf": "7",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.ffn_down_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.ffn_gate_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.ffn_gate_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.ffn_up_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.2.ffn_up_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.attn_k.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.attn_output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.attn_q.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.attn_v.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "14",
+        "Unlimited-OCR-Q5_K_M.gguf": "14",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.ffn_down_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "14",
+        "Unlimited-OCR-Q5_K_M.gguf": "14",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.ffn_gate_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.ffn_gate_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.ffn_up_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.3.ffn_up_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.attn_k.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.attn_output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.attn_q.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.attn_v.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.ffn_down_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "6",
+        "Unlimited-OCR-Q5_K_M.gguf": "7",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.ffn_down_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.ffn_gate_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.ffn_gate_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.ffn_up_exps.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.4.ffn_up_shexp.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.5.attn_k.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.5.attn_output.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ],
+    [
+      "blk.5.attn_q.weight",
+      {
+        "Unlimited-OCR-Q4_K_M.gguf": "12",
+        "Unlimited-OCR-Q5_K_M.gguf": "13",
+        "Unlimited-OCR-Q8_0.gguf": "8"
+      }
+    ]
+  ],
+  "kv_divergence_first_30": {
+    "GGUF.tensor_count": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[155]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[155]",
+      "Unlimited-OCR-Q8_0.gguf": "[155]",
+      "mmproj-Unlimited-OCR-F16.gguf": "[476]"
+    },
+    "GGUF.kv_count": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[41]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[41]",
+      "Unlimited-OCR-Q8_0.gguf": "[41]",
+      "mmproj-Unlimited-OCR-F16.gguf": "[27]"
+    },
+    "general.architecture": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[100 101 101 112 115 101 101 107  50  45 111  99 114]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[100 101 101 112 115 101 101 107  50  45 111  99 114]",
+      "Unlimited-OCR-Q8_0.gguf": "[100 101 101 112 115 101 101 107  50  45 111  99 114]",
+      "mmproj-Unlimited-OCR-F16.gguf": "[ 99 108 105 112]"
+    },
+    "general.type": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[109 111 100 101 108]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[109 111 100 101 108]",
+      "Unlimited-OCR-Q8_0.gguf": "[109 111 100 101 108]",
+      "mmproj-Unlimited-OCR-F16.gguf": "[109 109 112 114 111 106]"
+    },
+    "general.size_label": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[ 54  52 120  53  53  48  77]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[ 54  52 120  53  53  48  77]",
+      "Unlimited-OCR-Q8_0.gguf": "[ 54  52 120  53  53  48  77]",
+      "mmproj-Unlimited-OCR-F16.gguf": "[52 48 49 77]"
+    },
+    "general.file_type": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[15]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[17]",
+      "Unlimited-OCR-Q8_0.gguf": "[7]",
+      "mmproj-Unlimited-OCR-F16.gguf": "[1]"
+    }
+  },
+  "kv_divergence_count": 6,
+  "suspect_tensor_stats": [
+    {
+      "name": "output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "14",
+      "dims": [
+        "1280",
+        "129280"
+      ],
+      "stats": {
+        "kind": "14",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.905725538587302,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "14",
+      "dims": [
+        "1280",
+        "129280"
+      ],
+      "stats": {
+        "kind": "14",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.905725538587302,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "129280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.5633702282288455,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "output_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.860447793506036,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "output_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.860447793506036,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "output_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.860447793506036,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.0.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.278404651316954,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.0.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.278404651316954,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.0.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.278404651316954,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.0.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.753768869382259,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.0.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.955060706489658,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.0.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.593602932953585,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.0.ffn_gate.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "6848"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.782707611618038,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.0.ffn_gate.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "6848"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.950631834919756,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.0.ffn_gate.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "6848"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.647224986835833,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.0.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.0008597221191757,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.0.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.0008597221191757,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.0.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.0008597221191757,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.1.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9864158659623743,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.1.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9864158659623743,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.1.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9864158659623743,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.1.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.757896948391385,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.952720399740619,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.603972027491031,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.774915240331891,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.952104182159737,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.64477129842831,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.092094745670732,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.092094745670732,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.092094745670732,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.777475681237294,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.963799861463447,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.6102095591174965,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.1.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8542224360695148,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.1.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8542224360695148,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.1.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8542224360695148,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.2.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.902368894243226,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.2.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.902368894243226,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.2.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.902368894243226,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.2.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.775978802646446,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.952224417863597,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.631205456677625,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.78698266510791,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.953895882706756,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.665987508740475,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.0991765731382035,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.0991765731382035,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.0991765731382035,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.776798018476681,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.95549788058042,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.58824943208521,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.2.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9475831862891835,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.2.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9475831862891835,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.2.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9475831862891835,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.3.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.2124443286501774,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.3.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.2124443286501774,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.3.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.2124443286501774,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.3.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.766170542257771,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.951128284391889,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.628388860178571,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.761454388115738,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9509965338718525,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.651000355849967,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.087437690017196,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.087437690017196,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.087437690017196,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.763041246604271,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.957949742253213,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.580933305182809,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.3.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9373618021478296,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.3.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9373618021478296,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.3.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9373618021478296,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.4.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.081685877699693,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.4.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.081685877699693,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.4.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.081685877699693,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.4.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.762582524104511,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.949914071437391,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.654475926347082,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.753735997720209,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.95135131681874,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.621742703442783,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.092651593982572,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.092651593982572,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.092651593982572,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.759840879740106,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.949447417559428,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.5996821829862755,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.4.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9058838756988505,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.4.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9058838756988505,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.4.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9058838756988505,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.5.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.102881195075769,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.5.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.102881195075769,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.5.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.102881195075769,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.5.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.771774359079104,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.952585584075786,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.656281193205094,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.785506640100627,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.955587883184512,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.643494987421246,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.086333551757825,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.086333551757825,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.086333551757825,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.772525607547042,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.958148785181565,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.638380784493225,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.5.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.887906591550689,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.5.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.887906591550689,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.5.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.887906591550689,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.6.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.1264276452149935,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.6.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.1264276452149935,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.6.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.1264276452149935,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.6.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.785266684928761,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.94860587419572,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.659130569566922,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.773321165495526,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.953788565842343,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.676869610279333,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.082232545068815,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.082232545068815,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.082232545068815,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.785159660043997,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.953559913879061,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.6637755451723875,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.6.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.7504951861300926,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.6.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.7504951861300926,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.6.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.7504951861300926,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.7.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8576764473386738,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.7.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8576764473386738,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.7.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8576764473386738,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.7.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.792910406800658,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9553492870843705,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.672039133722004,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.7674460081685135,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.952938700964814,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.635437624699102,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.084614493072688,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.084614493072688,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.084614493072688,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.789288045085123,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.950323580974617,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.660193304281866,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.7.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.663832070869325,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.7.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.663832070869325,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.7.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.663832070869325,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.8.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8847761071386646,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.8.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8847761071386646,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.8.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.8847761071386646,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.8.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.7797827357470695,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9534324779730765,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.649701060728434,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.771869759032678,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9450953643464715,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.647796470667627,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.066843970520342,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.066843970520342,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.066843970520342,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.760754775237486,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.946784835694032,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.641438971534282,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.8.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.696718691137933,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.8.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.696718691137933,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.8.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.696718691137933,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.9.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9734690376197435,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.9.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9734690376197435,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.9.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.9734690376197435,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.9.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.775896237050324,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.954974049298716,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.656649222825779,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.776331442079463,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.952011226428407,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.668528104202616,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.08093753042949,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.08093753042949,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.08093753042949,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.774457732165957,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.953189633959209,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.6469137952537345,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.9.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.707300889264629,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.9.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.707300889264629,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.9.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.707300889264629,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.10.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.940895455670667,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.10.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.940895455670667,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.10.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.940895455670667,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.10.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.781065032764466,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.949286064365322,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.647546684825159,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.769251330272521,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9539437333491065,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.652424956065837,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.095455060540783,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.095455060540783,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.095455060540783,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.77729857209556,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9530273920457,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.641261448031319,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.10.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.7726373982606836,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.10.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.7726373982606836,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.10.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.7726373982606836,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.11.attn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.1686362932958176,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.11.attn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.1686362932958176,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.11.attn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 3.1686362932958176,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.11.attn_output.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 921600,
+        "byte_entropy": 7.773908649424175,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.attn_output.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.955673828513819,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.attn_output.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1280"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.625225174474656,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.780402972162911,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.9533877369970565,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_exps.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "896",
+        "64"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.673637068105101,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.08175012721436,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.08175012721436,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_inp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280",
+        "64"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 327680,
+        "byte_entropy": 4.08175012721436,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "12",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "12",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.779142618346787,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "13",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "13",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.953831640976733,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_gate_shexp.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "8",
+      "dims": [
+        "1280",
+        "1792"
+      ],
+      "stats": {
+        "kind": "8",
+        "sampled_bytes": 1048576,
+        "byte_entropy": 7.661671956726374,
+        "head_bytes": 8192
+      }
+    },
+    {
+      "name": "blk.11.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q4_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.998509646155696,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.11.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q5_K_M.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.998509646155696,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "blk.11.ffn_norm.weight",
+      "file": "Unlimited-OCR-Q8_0.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 2.998509646155696,
+        "head_bytes": 5120
+      }
+    },
+    {
+      "name": "v.image_newline",
+      "file": "mmproj-Unlimited-OCR-F16.gguf",
+      "type": "0",
+      "dims": [
+        "1280"
+      ],
+      "stats": {
+        "kind": "0",
+        "sampled_bytes": 5120,
+        "byte_entropy": 4.123257114079545,
+        "head_bytes": 5120
+      }
+    }
+  ]
+}

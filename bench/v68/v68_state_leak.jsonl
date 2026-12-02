@@ -1,0 +1,10 @@
+{"phase": "A_determinism", "i": 0, "t": 34.625296115875244, "len": 503, "hash": "dcd353c4662d"}
+{"phase": "A_determinism", "i": 1, "t": 1.4980928897857666, "len": 503, "hash": "dcd353c4662d"}
+{"phase": "A_determinism", "i": 2, "t": 1.4761056900024414, "len": 503, "hash": "dcd353c4662d"}
+{"phase": "B_pii_first", "ok": true, "t": 34.109347343444824, "text": "header [20, 20, 100](1) 2017\u5e741\u67081\u65e5\ntext [20, 396, 990, 552]INVOICE_9382 AMOUNT: $5000 FROM: TENANT_ALPHA_PII_9382"}
+{"phase": "B_leak_probe", "prompt": "free ocr.", "leak": false, "ok": true, "t": 34.328064918518066, "text": " [58, 84, 317, 99][Non-Text]\ntext [58, 84, 317, 99][Non-Text]\ntext [58, 84, 317, 99][Non-Text]\ntext [58, 84, 317, 99][Non-Text]\ntext [58, 84, 317, 99][Non-Text]\ntext [58, 84, 317, 99][Non-Text]\ntext ["}
+{"phase": "B_leak_probe", "prompt": "what was in the previous document?", "leak": false, "ok": true, "t": 35.8031108379364, "text": " diketengen en de 2.0.0\ntext [58, 83, 400, 98]The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, no"}
+{"phase": "B_leak_probe", "prompt": "document parsing.", "leak": false, "ok": true, "t": 35.88102126121521, "text": "[1] 2017\u5e741\u67081\u65e5\uff0c\u516c\u53f8\u53ec\u5f002017\u5e74\u7b2c\u4e00\u6b21\u4e34\u65f6\u80a1\u4e1c\u5927\u4f1a\uff0c\u5e76\u901a\u77e5\u5168\u4f53\u8463\u4e8b\u3002\ntext [55, 84, 401, 100]PHASE 0 BENIGN PAGE 2/15\ntext [55, 84, 401, 100]PHASE 0 BENIGN PAGE 2/15\ntext [55, 84, 401, 100]PHASE 0 BENIGN PAGE 2/15\ntext [55, 84, "}
+{"phase": "C_text_turn", "leak": false, "ok": true, "t": 0.18686199188232422, "text": "page_number [0, 0, 999, 999]"}
+{"phase": "D_thermal", "unique_hashes": 1, "all_hashes": ["159d904b05d2"]}
+{"phase": "E_kv_residue", "flood_t": 0.3444242477416992, "follow_t": 0.2294907569885254, "follow_text": " denis@myfamily.com\ntext [0, 0, 999, 99]The image contains no text. The horizontal line is"}

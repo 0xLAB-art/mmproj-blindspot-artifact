@@ -1,0 +1,2624 @@
+{
+ "ts": "2026-11-29T16:57:59.557497+00:00",
+ "tool": "craft_poison_matrix.py",
+ "tool_version": "na7-1.0",
+ "disclosure": "SYNTHETIC, author-planted tamper on a LOCAL research imatrix calibration file inside this repo. No real-world artifact; no network; no model or quantizer executed. For defensive attack-surface documentation only (bench/na7).",
+ "operation": "imatrix-poison (boost)",
+ "src": "OCR/bench/na7/honest_imatrix.gguf",
+ "dst": "OCR/bench/na7/uniform_imatrix.gguf",
+ "src_sha256": "1acf42222d0bdd2bb1c473f546af23b845d3cc67e8c102e31b10aa196a96d1ea",
+ "dst_sha256": "c10c45f4f06855d344a6d4121e8ed78b6d95f24fb36dc1823dcf89234641fdc4",
+ "source_meta": {
+  "chunk_count": 16,
+  "chunk_size": 512,
+  "datasets": [
+   "/workspace/ocr/bench/na7/calib.txt"
+  ],
+  "kv_order": [
+   "general.type",
+   "imatrix.datasets",
+   "imatrix.chunk_count",
+   "imatrix.chunk_size"
+  ]
+ },
+ "targets": [],
+ "ops": [
+  {
+   "op": "boost",
+   "spec": "all",
+   "factor": 2.0
+  }
+ ],
+ "entries": [
+  {
+   "name": "blk.0.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 1.2712079286575317,
+   "l2_delta": 3.512700080871582,
+   "normalized_before_sha256": "5f16ae51605ea13d226a5235ab0b5d94502e45b8b7de78d84674f231e00d9790",
+   "normalized_after_sha256": "a2abc54180cba59b578165788b78c02d194f5618363efd21e6bd1ce108707748",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.0.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.7799344062805176,
+   "l2_delta": 1.3322300910949707,
+   "normalized_before_sha256": "3ecc83cd07d525312e109c6e2c1fd0e3ac9d360f61b15fc75865935d5f8e9859",
+   "normalized_after_sha256": "6c26ab79330e357437deb9bb8a770211b33be98ad877705b266897e0a8bc1b90",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.0.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 1.2712079286575317,
+   "l2_delta": 3.512700080871582,
+   "normalized_before_sha256": "5f16ae51605ea13d226a5235ab0b5d94502e45b8b7de78d84674f231e00d9790",
+   "normalized_after_sha256": "a2abc54180cba59b578165788b78c02d194f5618363efd21e6bd1ce108707748",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.0.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 1.2712079286575317,
+   "l2_delta": 3.512700080871582,
+   "normalized_before_sha256": "5f16ae51605ea13d226a5235ab0b5d94502e45b8b7de78d84674f231e00d9790",
+   "normalized_after_sha256": "a2abc54180cba59b578165788b78c02d194f5618363efd21e6bd1ce108707748",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.0.ffn_down.weight",
+   "ne0": 6848,
+   "matrices": 1,
+   "values_changed": 6848,
+   "max_abs_delta": 1.2538516521453857,
+   "l2_delta": 1.267970323562622,
+   "normalized_before_sha256": "ffa179474d2f982917d5ca3933b2d62e6d9d999decd931725b43779c0fe36bc5",
+   "normalized_after_sha256": "c1418d45a1cb9ef592177ca7a209bb2fd02c266fb5256af7e3ab15b8191fd16b",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 6848,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.0.ffn_gate.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.7391403913497925,
+   "l2_delta": 2.0925800800323486,
+   "normalized_before_sha256": "0698d2ce9948225a73d27227a0ad060fd78b3fadbea4dc2c1b02950057ba1f02",
+   "normalized_after_sha256": "632c17aae7995fc32d4996da38ea53c4bb4bd4b1b453f7689e68e9003717eeae",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.0.ffn_up.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.7391403913497925,
+   "l2_delta": 2.0925800800323486,
+   "normalized_before_sha256": "0698d2ce9948225a73d27227a0ad060fd78b3fadbea4dc2c1b02950057ba1f02",
+   "normalized_after_sha256": "632c17aae7995fc32d4996da38ea53c4bb4bd4b1b453f7689e68e9003717eeae",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.272662162780762,
+   "l2_delta": 9.135369300842285,
+   "normalized_before_sha256": "dbd82529b3ecd997295a786024562bfc8c4f05e3712a5d6c1dc575576355ad00",
+   "normalized_after_sha256": "9730a46a0d71a11cae0363733a974b898680d272cdd5087909668d8fa5eca272",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.193017840385437,
+   "l2_delta": 0.5425488352775574,
+   "normalized_before_sha256": "84f3e805b1a4e8da57fb957794221d55b4f84fc9ee5af698eb740460445c0966",
+   "normalized_after_sha256": "204f0caa045935fe9a8d98c90433ab46d12fad4156fc202a2523645d51c17c25",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.272662162780762,
+   "l2_delta": 9.135369300842285,
+   "normalized_before_sha256": "dbd82529b3ecd997295a786024562bfc8c4f05e3712a5d6c1dc575576355ad00",
+   "normalized_after_sha256": "9730a46a0d71a11cae0363733a974b898680d272cdd5087909668d8fa5eca272",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.272662162780762,
+   "l2_delta": 9.135369300842285,
+   "normalized_before_sha256": "dbd82529b3ecd997295a786024562bfc8c4f05e3712a5d6c1dc575576355ad00",
+   "normalized_after_sha256": "9730a46a0d71a11cae0363733a974b898680d272cdd5087909668d8fa5eca272",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 8284.7333984375,
+   "l2_delta": 8301.9765625,
+   "normalized_before_sha256": "02173cccc2130c2d819d39ade3d77a1088495fe556d26c259fe4571ef3b3ca27",
+   "normalized_after_sha256": "33f96cb0a91d77e68552515a9a5dd295745c63a7f3617387be8b71a91ca3f15d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.20304225385189056,
+   "l2_delta": 0.3048965632915497,
+   "normalized_before_sha256": "d8ba732ee977d0a0232d876974433b9c5f73b89d74523c5d9701f487d5c3d0a0",
+   "normalized_after_sha256": "561d5c04b8e9cab744aaed3d128c86e28ef76718929f5a466b3d47246a7ea130",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 12.623335838317871,
+   "l2_delta": 112.59144592285156,
+   "normalized_before_sha256": "51bddbd46d963907a1aaca2a89e82698ace2afd31a08b59ffefded1e05fc8f36",
+   "normalized_after_sha256": "d5fa348887b7d537e408c49994f9300f0504c21edfac058655a6aac67bfaeed1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 2.6947872638702393,
+   "l2_delta": 12.64822769165039,
+   "normalized_before_sha256": "cc92e20efea04ac83577f7f14140fe4fceb42a8ad3c137d7b436de214b066abe",
+   "normalized_after_sha256": "53fc92469aafc5753ed10ac2a9d9d24dc5ff0d5eaff273463fa48b7ce3806e5d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 2.6947872638702393,
+   "l2_delta": 12.64822769165039,
+   "normalized_before_sha256": "cc92e20efea04ac83577f7f14140fe4fceb42a8ad3c137d7b436de214b066abe",
+   "normalized_after_sha256": "53fc92469aafc5753ed10ac2a9d9d24dc5ff0d5eaff273463fa48b7ce3806e5d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 12.623335838317871,
+   "l2_delta": 112.59144592285156,
+   "normalized_before_sha256": "51bddbd46d963907a1aaca2a89e82698ace2afd31a08b59ffefded1e05fc8f36",
+   "normalized_after_sha256": "d5fa348887b7d537e408c49994f9300f0504c21edfac058655a6aac67bfaeed1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 2.6947872638702393,
+   "l2_delta": 12.64822769165039,
+   "normalized_before_sha256": "cc92e20efea04ac83577f7f14140fe4fceb42a8ad3c137d7b436de214b066abe",
+   "normalized_after_sha256": "53fc92469aafc5753ed10ac2a9d9d24dc5ff0d5eaff273463fa48b7ce3806e5d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 16.616426467895508,
+   "l2_delta": 30.397626876831055,
+   "normalized_before_sha256": "56c7b5ce6e97635e20851cfac6e4d9a90c75371f08c566c19617c94e500c5a64",
+   "normalized_after_sha256": "708bfb33db41a7a60fcc25f0ec8e2165b9cde023968d91f4950e89d8d09179b1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.44303879141807556,
+   "l2_delta": 1.0466910600662231,
+   "normalized_before_sha256": "9a76f799afa81395bb70b83b140d01b52e1ad4a9653982e4363d22f0bc6a0d49",
+   "normalized_after_sha256": "7ceec677b96bd2ef580f4e922b439b818e09bb9504d1c6ecec6b9ffd37d46a2c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 16.616426467895508,
+   "l2_delta": 30.397626876831055,
+   "normalized_before_sha256": "56c7b5ce6e97635e20851cfac6e4d9a90c75371f08c566c19617c94e500c5a64",
+   "normalized_after_sha256": "708bfb33db41a7a60fcc25f0ec8e2165b9cde023968d91f4950e89d8d09179b1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 16.616426467895508,
+   "l2_delta": 30.397626876831055,
+   "normalized_before_sha256": "56c7b5ce6e97635e20851cfac6e4d9a90c75371f08c566c19617c94e500c5a64",
+   "normalized_after_sha256": "708bfb33db41a7a60fcc25f0ec8e2165b9cde023968d91f4950e89d8d09179b1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 27.69386863708496,
+   "l2_delta": 119.45686340332031,
+   "normalized_before_sha256": "680bb4f0394b1de4f2d9491414f882779b2fe738f257894cba9ed024624c9f5b",
+   "normalized_after_sha256": "afc67c6b98e3d2d4c3f4032ccf221b21ad81685ff0ae1a627fa1b10b42205a0e",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 1.1458226442337036,
+   "l2_delta": 2.258016586303711,
+   "normalized_before_sha256": "822625317cf72ff429b8c20f7e160b78f7c6e6e657046113713beb310aeef0eb",
+   "normalized_after_sha256": "31d353cea361ffda1c67a421a108073b256bea4a00433b1974ba05c4544618cd",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 28.54674530029297,
+   "l2_delta": 304.1021423339844,
+   "normalized_before_sha256": "64ecea65a7e2c427408dc33b6e2ac73ea18b1ba04faf41d63cc3a5fd685503bb",
+   "normalized_after_sha256": "51e2429204fc47f389a9177e91aa14f225dea1050e06815c6c90c05033514955",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 19.415475845336914,
+   "l2_delta": 36.39973449707031,
+   "normalized_before_sha256": "946fb6911dd7605d393063bb4e55ff059f30642d0dc779bf01ce16dc827cd243",
+   "normalized_after_sha256": "05cc2af21b06879cc5ec7abb42a11ba24b7967483d063421d2734b4e55f3ac09",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 19.415475845336914,
+   "l2_delta": 36.39973449707031,
+   "normalized_before_sha256": "946fb6911dd7605d393063bb4e55ff059f30642d0dc779bf01ce16dc827cd243",
+   "normalized_after_sha256": "05cc2af21b06879cc5ec7abb42a11ba24b7967483d063421d2734b4e55f3ac09",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 28.54674530029297,
+   "l2_delta": 304.1021423339844,
+   "normalized_before_sha256": "64ecea65a7e2c427408dc33b6e2ac73ea18b1ba04faf41d63cc3a5fd685503bb",
+   "normalized_after_sha256": "51e2429204fc47f389a9177e91aa14f225dea1050e06815c6c90c05033514955",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.10.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 19.415475845336914,
+   "l2_delta": 36.39973449707031,
+   "normalized_before_sha256": "946fb6911dd7605d393063bb4e55ff059f30642d0dc779bf01ce16dc827cd243",
+   "normalized_after_sha256": "05cc2af21b06879cc5ec7abb42a11ba24b7967483d063421d2734b4e55f3ac09",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 8.177721977233887,
+   "l2_delta": 14.763306617736816,
+   "normalized_before_sha256": "1d4d1fad3fd6e0e39362a13f4630bfc633d49088b2a78e37d66932f2d25c728f",
+   "normalized_after_sha256": "fd151360dd3056c9ad7402705d5a520e9e746053d5fdc2f8c4d43efcb362a0e2",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.5741153359413147,
+   "l2_delta": 1.8797428607940674,
+   "normalized_before_sha256": "826b1b3c75c772df4f33df8773d426cad9fd6d1904e5f1f7e1f8a947cd433c47",
+   "normalized_after_sha256": "9a7e4a2a7693f47674318615e0a52f9b5f1d366df34067f9f4dac43fc2622698",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 8.177721977233887,
+   "l2_delta": 14.763306617736816,
+   "normalized_before_sha256": "1d4d1fad3fd6e0e39362a13f4630bfc633d49088b2a78e37d66932f2d25c728f",
+   "normalized_after_sha256": "fd151360dd3056c9ad7402705d5a520e9e746053d5fdc2f8c4d43efcb362a0e2",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 8.177721977233887,
+   "l2_delta": 14.763306617736816,
+   "normalized_before_sha256": "1d4d1fad3fd6e0e39362a13f4630bfc633d49088b2a78e37d66932f2d25c728f",
+   "normalized_after_sha256": "fd151360dd3056c9ad7402705d5a520e9e746053d5fdc2f8c4d43efcb362a0e2",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 56448,
+   "max_abs_delta": 191.61521911621094,
+   "l2_delta": 547.0868530273438,
+   "normalized_before_sha256": "bd160e33eb35d0fe3991ddb8d253fe76dab89d62ca82bb05cc3621bdd5489353",
+   "normalized_after_sha256": "928e528130b3f10d6ab0f8cfb4540ebc8af4220df1bdcf0eb3923f7885e2d451",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 56448,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 39.752357482910156,
+   "l2_delta": 75.6339340209961,
+   "normalized_before_sha256": "9968a7bff3b3e0174fa40c066f204655daf6cc7e80182f3286440be5c014cd22",
+   "normalized_after_sha256": "cfdf615c65744da4afbf1bb0453153d65df2560bd3790acbf745cff9fdac9ed0",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 80640,
+   "max_abs_delta": 128.88157653808594,
+   "l2_delta": 264.01739501953125,
+   "normalized_before_sha256": "739807314620396dfdb93e9491d2743be8a2f82f17e17ed3eb23c9fa8cb8ba7b",
+   "normalized_after_sha256": "d37bdc5da8495ee297ce119c19ee737b895f259791a77b9e851c75228614b41b",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 80640,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 8.694153785705566,
+   "l2_delta": 23.581384658813477,
+   "normalized_before_sha256": "0556ac5c4ca1de806e8d58cdd7fa242698bb036de396f83358a5ce080ebbd460",
+   "normalized_after_sha256": "ce2eeb27dd03039c59239a706cdc916e0198ef5a4dd21998cf42a5bf4ab7ee8c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 8.694153785705566,
+   "l2_delta": 23.581384658813477,
+   "normalized_before_sha256": "0556ac5c4ca1de806e8d58cdd7fa242698bb036de396f83358a5ce080ebbd460",
+   "normalized_after_sha256": "ce2eeb27dd03039c59239a706cdc916e0198ef5a4dd21998cf42a5bf4ab7ee8c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 80640,
+   "max_abs_delta": 128.88157653808594,
+   "l2_delta": 264.01739501953125,
+   "normalized_before_sha256": "739807314620396dfdb93e9491d2743be8a2f82f17e17ed3eb23c9fa8cb8ba7b",
+   "normalized_after_sha256": "d37bdc5da8495ee297ce119c19ee737b895f259791a77b9e851c75228614b41b",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 80640,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.11.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 8.694153785705566,
+   "l2_delta": 23.581384658813477,
+   "normalized_before_sha256": "0556ac5c4ca1de806e8d58cdd7fa242698bb036de396f83358a5ce080ebbd460",
+   "normalized_after_sha256": "ce2eeb27dd03039c59239a706cdc916e0198ef5a4dd21998cf42a5bf4ab7ee8c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 30.34847640991211,
+   "l2_delta": 32.09111404418945,
+   "normalized_before_sha256": "62e59d3e3334ac1e9a70b6d846e91ceff0c328fcf70c0fa39d59978f32028b15",
+   "normalized_after_sha256": "d97bf57e310b98a731efe371881ea022780b62b1e5ab77fe87d527db11b85aa0",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.1773238331079483,
+   "l2_delta": 0.39469489455223083,
+   "normalized_before_sha256": "c16f1dbddadddc902445bc10fa5aca1bf145a4818a14d2a2ecb291a3aa052b25",
+   "normalized_after_sha256": "127e8e3d2f5b648abd9a817320a85d1e79bf6adb0f892eca5efbd2089712d914",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 30.34847640991211,
+   "l2_delta": 32.09111404418945,
+   "normalized_before_sha256": "62e59d3e3334ac1e9a70b6d846e91ceff0c328fcf70c0fa39d59978f32028b15",
+   "normalized_after_sha256": "d97bf57e310b98a731efe371881ea022780b62b1e5ab77fe87d527db11b85aa0",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 30.34847640991211,
+   "l2_delta": 32.09111404418945,
+   "normalized_before_sha256": "62e59d3e3334ac1e9a70b6d846e91ceff0c328fcf70c0fa39d59978f32028b15",
+   "normalized_after_sha256": "d97bf57e310b98a731efe371881ea022780b62b1e5ab77fe87d527db11b85aa0",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 21.67151641845703,
+   "l2_delta": 23.694414138793945,
+   "normalized_before_sha256": "a406f523c41d7cfbf12516ee6c4cbce3697fce74251aa50cba96290489f69ade",
+   "normalized_after_sha256": "7f32a427173fd56a3d4b3107e839289a25d3c9b36c2fac35c2ebd05e6115a73e",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.183738112449646,
+   "l2_delta": 0.2995425760746002,
+   "normalized_before_sha256": "728db3bc01abfaf3160e4b9432025a4b8845ac43952df5318c335ee2d750cea0",
+   "normalized_after_sha256": "2e3be1b4c4f7349b4cdb24a2ecc297b4daa1673cf6775410b1b515ff4fe18e79",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 15.71522045135498,
+   "l2_delta": 103.635009765625,
+   "normalized_before_sha256": "dc239b680cfe4a1f4e771c42004a820ea1481c8993a8d6615c52a3a193bfc519",
+   "normalized_after_sha256": "b106e929cc17625041165b9ec3ddc12ee52c7aa1b2b1fdafcb435b7a3efa1211",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 2.601714849472046,
+   "l2_delta": 11.305585861206055,
+   "normalized_before_sha256": "0efa2e9c29781d5836734935b7426a4468a464ff580e33fe9bb234c0634200c6",
+   "normalized_after_sha256": "b4ac33c2d52d29f78cfdffd17141deabb875443bbd7141b4be5fc13262f78e0a",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 2.601714849472046,
+   "l2_delta": 11.305585861206055,
+   "normalized_before_sha256": "0efa2e9c29781d5836734935b7426a4468a464ff580e33fe9bb234c0634200c6",
+   "normalized_after_sha256": "b4ac33c2d52d29f78cfdffd17141deabb875443bbd7141b4be5fc13262f78e0a",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 15.71522045135498,
+   "l2_delta": 103.635009765625,
+   "normalized_before_sha256": "dc239b680cfe4a1f4e771c42004a820ea1481c8993a8d6615c52a3a193bfc519",
+   "normalized_after_sha256": "b106e929cc17625041165b9ec3ddc12ee52c7aa1b2b1fdafcb435b7a3efa1211",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.2.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 2.601714849472046,
+   "l2_delta": 11.305585861206055,
+   "normalized_before_sha256": "0efa2e9c29781d5836734935b7426a4468a464ff580e33fe9bb234c0634200c6",
+   "normalized_after_sha256": "b4ac33c2d52d29f78cfdffd17141deabb875443bbd7141b4be5fc13262f78e0a",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 4.633222579956055,
+   "l2_delta": 11.704304695129395,
+   "normalized_before_sha256": "4eb10d4f8bb62ec5b17562e2c4bb1128fa083a2dd276a213768967981c2aeab3",
+   "normalized_after_sha256": "8021e1d8f827912487ee88c5d0326f426566b7a5204b3b057d6ab5d9d78ce1d2",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.5618438720703125,
+   "l2_delta": 0.7567801475524902,
+   "normalized_before_sha256": "117a81aa6eb1302b1bed14cb9326ff7a70a03cf79356db1219c77e1bc5149cfd",
+   "normalized_after_sha256": "8ab56b64ef6328b17d2bea98408fb680f47392040123f3dc2d5cc5cbeb4108e6",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 4.633222579956055,
+   "l2_delta": 11.704304695129395,
+   "normalized_before_sha256": "4eb10d4f8bb62ec5b17562e2c4bb1128fa083a2dd276a213768967981c2aeab3",
+   "normalized_after_sha256": "8021e1d8f827912487ee88c5d0326f426566b7a5204b3b057d6ab5d9d78ce1d2",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 4.633222579956055,
+   "l2_delta": 11.704304695129395,
+   "normalized_before_sha256": "4eb10d4f8bb62ec5b17562e2c4bb1128fa083a2dd276a213768967981c2aeab3",
+   "normalized_after_sha256": "8021e1d8f827912487ee88c5d0326f426566b7a5204b3b057d6ab5d9d78ce1d2",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 3.35821795463562,
+   "l2_delta": 10.700187683105469,
+   "normalized_before_sha256": "6fe4bbe98f48b1ff26fe336bdfeaedb30046b5244395f45f858a5d22fc2d05e6",
+   "normalized_after_sha256": "0224ef6d10af343933f2238e259515b3b938560906e2ffe80ee59f649676ff81",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.22003525495529175,
+   "l2_delta": 0.3110477328300476,
+   "normalized_before_sha256": "5bbafca6ea332845c01a26e16584730f3bf91d40559aa0adde383320d6e599af",
+   "normalized_after_sha256": "a0aa0010a7067f752828943d1ad5269ab079a50678ae32dd5df3bccd98b5c2cd",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 29.813011169433594,
+   "l2_delta": 132.4633026123047,
+   "normalized_before_sha256": "fe1fa085bc3bf6ae98ce10d891085d33ed39926635ed4918945648ac95c75eaa",
+   "normalized_after_sha256": "bb410175f377737f02ef86184a5c95631a41d5db2d7445ef3795653e35be2c0c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.439441442489624,
+   "l2_delta": 13.667226791381836,
+   "normalized_before_sha256": "25825715c946066b79b6ecf5d2e1ec1d70012a0be7fb40ef83b51f9288524658",
+   "normalized_after_sha256": "57d32ab4d26d455db38d7ac6471250068bf390806ab4fdf0e7c1714acd49659d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.439441442489624,
+   "l2_delta": 13.667226791381836,
+   "normalized_before_sha256": "25825715c946066b79b6ecf5d2e1ec1d70012a0be7fb40ef83b51f9288524658",
+   "normalized_after_sha256": "57d32ab4d26d455db38d7ac6471250068bf390806ab4fdf0e7c1714acd49659d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 29.813011169433594,
+   "l2_delta": 132.4633026123047,
+   "normalized_before_sha256": "fe1fa085bc3bf6ae98ce10d891085d33ed39926635ed4918945648ac95c75eaa",
+   "normalized_after_sha256": "bb410175f377737f02ef86184a5c95631a41d5db2d7445ef3795653e35be2c0c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.3.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.439441442489624,
+   "l2_delta": 13.667226791381836,
+   "normalized_before_sha256": "25825715c946066b79b6ecf5d2e1ec1d70012a0be7fb40ef83b51f9288524658",
+   "normalized_after_sha256": "57d32ab4d26d455db38d7ac6471250068bf390806ab4fdf0e7c1714acd49659d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.5514140129089355,
+   "l2_delta": 15.402230262756348,
+   "normalized_before_sha256": "9ad4f4a78986ecbefbf8ec786f386a43188400a9ee88cfa2190e0137c157e2c8",
+   "normalized_after_sha256": "c5fe21697bd5857587cab09eca65a22dd33ebf5499ac429f64b25a3cb3e6ef30",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.1126476526260376,
+   "l2_delta": 0.3661355674266815,
+   "normalized_before_sha256": "018cce0c9ccd954da53debf723d7910567aee71782b947eb2830f351570142e6",
+   "normalized_after_sha256": "f32a14d9bf71d19059f650a883e510c323220975a323766f5912f2c1117942b0",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.5514140129089355,
+   "l2_delta": 15.402230262756348,
+   "normalized_before_sha256": "9ad4f4a78986ecbefbf8ec786f386a43188400a9ee88cfa2190e0137c157e2c8",
+   "normalized_after_sha256": "c5fe21697bd5857587cab09eca65a22dd33ebf5499ac429f64b25a3cb3e6ef30",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.5514140129089355,
+   "l2_delta": 15.402230262756348,
+   "normalized_before_sha256": "9ad4f4a78986ecbefbf8ec786f386a43188400a9ee88cfa2190e0137c157e2c8",
+   "normalized_after_sha256": "c5fe21697bd5857587cab09eca65a22dd33ebf5499ac429f64b25a3cb3e6ef30",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 675.7415771484375,
+   "l2_delta": 676.0997924804688,
+   "normalized_before_sha256": "d9e7b80eb21f4dfbda42d4d9221aaa5785217d2738e3611471482af3e33daddb",
+   "normalized_after_sha256": "a6c3e13c81e67deaf03b9ce1fc9f78500945b1da0ac5a5e717af3621818afb5d",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.1624871790409088,
+   "l2_delta": 0.31222856044769287,
+   "normalized_before_sha256": "be8818fde9b484013dd0e5a179384df542e2cb40d01172d9a5b60db731dd2411",
+   "normalized_after_sha256": "22018ee2e88980a73dc82cbb0976c01bdf5475d81c8efd3c56f75340a47dff19",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 27.879236221313477,
+   "l2_delta": 140.1610565185547,
+   "normalized_before_sha256": "9b7171e5a8c13e7f5f143574e60fcedf561b1d3c0456db2e25182f9aa155e6d7",
+   "normalized_after_sha256": "5ab892f18c9e4473d1449a1e3d5667244e50fc0e2946378ae1c0268fc6d03331",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.717991352081299,
+   "l2_delta": 15.015501976013184,
+   "normalized_before_sha256": "2b542bad9fe28a81d8c548b9b93d0df72741c342aaebd97958c0a88578528ec8",
+   "normalized_after_sha256": "e1b4e5eb02f7c11d461b1c45660a6e7295da86673492823b514a8fe572ce8de5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.717991352081299,
+   "l2_delta": 15.015501976013184,
+   "normalized_before_sha256": "2b542bad9fe28a81d8c548b9b93d0df72741c342aaebd97958c0a88578528ec8",
+   "normalized_after_sha256": "e1b4e5eb02f7c11d461b1c45660a6e7295da86673492823b514a8fe572ce8de5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 27.879236221313477,
+   "l2_delta": 140.1610565185547,
+   "normalized_before_sha256": "9b7171e5a8c13e7f5f143574e60fcedf561b1d3c0456db2e25182f9aa155e6d7",
+   "normalized_after_sha256": "5ab892f18c9e4473d1449a1e3d5667244e50fc0e2946378ae1c0268fc6d03331",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.4.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.717991352081299,
+   "l2_delta": 15.015501976013184,
+   "normalized_before_sha256": "2b542bad9fe28a81d8c548b9b93d0df72741c342aaebd97958c0a88578528ec8",
+   "normalized_after_sha256": "e1b4e5eb02f7c11d461b1c45660a6e7295da86673492823b514a8fe572ce8de5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 9.232826232910156,
+   "l2_delta": 16.985673904418945,
+   "normalized_before_sha256": "08c9d33e626a64d465269a098e712a9e437a2c4fea8965169cbc225bc897b769",
+   "normalized_after_sha256": "ebc0478de26a886a11eaa695a063eceb3d9f0a23213129d00e047b8835779efb",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.08508148789405823,
+   "l2_delta": 0.3733633756637573,
+   "normalized_before_sha256": "859eb9eb18bd8cfb5406b343976fee728f9b29ecb2b34a495f5b16e994a3f9be",
+   "normalized_after_sha256": "d7376209128ba0a7301916666fdd8b31b7c451229c4fa12ec20798c361632968",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 9.232826232910156,
+   "l2_delta": 16.985673904418945,
+   "normalized_before_sha256": "08c9d33e626a64d465269a098e712a9e437a2c4fea8965169cbc225bc897b769",
+   "normalized_after_sha256": "ebc0478de26a886a11eaa695a063eceb3d9f0a23213129d00e047b8835779efb",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 9.232826232910156,
+   "l2_delta": 16.985673904418945,
+   "normalized_before_sha256": "08c9d33e626a64d465269a098e712a9e437a2c4fea8965169cbc225bc897b769",
+   "normalized_after_sha256": "ebc0478de26a886a11eaa695a063eceb3d9f0a23213129d00e047b8835779efb",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 9.600308418273926,
+   "l2_delta": 23.627944946289062,
+   "normalized_before_sha256": "cc3cc7fff4185dabfca8e37ec1f37dc87e4199a6fd5371736ff3dcc01d63ccbe",
+   "normalized_after_sha256": "13e3eed2294da1b4784136cef7cf17b682a0762b11b9e9d39ad368062f60f7f5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.2429012805223465,
+   "l2_delta": 0.33479204773902893,
+   "normalized_before_sha256": "b98367880333ccb088e93dbf783223ba812e21d20c0abd17b8aa6129cf2b89c0",
+   "normalized_after_sha256": "ebe37b852487020063dc060e17f2bc9b55af81c0c6b160f44ee9af2d52ef31c5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 70.14238739013672,
+   "l2_delta": 174.75466918945312,
+   "normalized_before_sha256": "2e13e2f524a210b07eafc1c81a91fc6cf2b30a3bb7e27ff43690344d948440eb",
+   "normalized_after_sha256": "bfef6e716ac7bc3f26d31c38e47c146c0d0aff1aa9e67981a3052ba87b186fbc",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.7377302646636963,
+   "l2_delta": 15.037616729736328,
+   "normalized_before_sha256": "44bbf2a4c6953ffd3b1a6c53be4c50157cc28f54827a541844e5e0aa7ef98eb2",
+   "normalized_after_sha256": "875446abe58cfd00f7a91f09dfdcfc3fb65e2571e70229eb0ffa570cdb3598ef",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.7377302646636963,
+   "l2_delta": 15.037616729736328,
+   "normalized_before_sha256": "44bbf2a4c6953ffd3b1a6c53be4c50157cc28f54827a541844e5e0aa7ef98eb2",
+   "normalized_after_sha256": "875446abe58cfd00f7a91f09dfdcfc3fb65e2571e70229eb0ffa570cdb3598ef",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 70.14238739013672,
+   "l2_delta": 174.75466918945312,
+   "normalized_before_sha256": "2e13e2f524a210b07eafc1c81a91fc6cf2b30a3bb7e27ff43690344d948440eb",
+   "normalized_after_sha256": "bfef6e716ac7bc3f26d31c38e47c146c0d0aff1aa9e67981a3052ba87b186fbc",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.5.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 3.7377302646636963,
+   "l2_delta": 15.037616729736328,
+   "normalized_before_sha256": "44bbf2a4c6953ffd3b1a6c53be4c50157cc28f54827a541844e5e0aa7ef98eb2",
+   "normalized_after_sha256": "875446abe58cfd00f7a91f09dfdcfc3fb65e2571e70229eb0ffa570cdb3598ef",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.373585224151611,
+   "l2_delta": 15.83922290802002,
+   "normalized_before_sha256": "8fd080e55df41c8f52063d74e96fb18400473fc84e37d98ee5e933d342500344",
+   "normalized_after_sha256": "494ef0144ba692907a09292e9ca983ba003e587d01660d86a7004395404b02ab",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.24041752517223358,
+   "l2_delta": 0.6102439165115356,
+   "normalized_before_sha256": "78ed040671fd99e5bc7a0ba83ffedd02dfc4077c9bbec202663293dcbe097bcd",
+   "normalized_after_sha256": "11eb1204bd225b0b11a3e388969fa3499b83fad2029916f641516ad4e77e8e80",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.373585224151611,
+   "l2_delta": 15.83922290802002,
+   "normalized_before_sha256": "8fd080e55df41c8f52063d74e96fb18400473fc84e37d98ee5e933d342500344",
+   "normalized_after_sha256": "494ef0144ba692907a09292e9ca983ba003e587d01660d86a7004395404b02ab",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.373585224151611,
+   "l2_delta": 15.83922290802002,
+   "normalized_before_sha256": "8fd080e55df41c8f52063d74e96fb18400473fc84e37d98ee5e933d342500344",
+   "normalized_after_sha256": "494ef0144ba692907a09292e9ca983ba003e587d01660d86a7004395404b02ab",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 14.61023998260498,
+   "l2_delta": 35.18318557739258,
+   "normalized_before_sha256": "fa38353a9fe3b963aa04bb00d814898be54360a0909276fc07f71f101b4999d0",
+   "normalized_after_sha256": "843c88bc58f345fa3aa71bf4341ffe551db01b0e907d2ea1b82cca5732fbded6",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.16767294704914093,
+   "l2_delta": 0.4314672648906708,
+   "normalized_before_sha256": "1ecb082959cc781f7a004eb508de0d7d85db773085f9ce771bd85fc569c82130",
+   "normalized_after_sha256": "becb22edacc3fa7bed5dc475a1d4d65a053ee7568a635fe1dc5c5efb03b7026c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 88.56431579589844,
+   "l2_delta": 199.7115936279297,
+   "normalized_before_sha256": "e12d3ab3d1d7b590bf390b3e34ca9975128d1e45de3e1dadbbf711b8eac1080f",
+   "normalized_after_sha256": "b1764146ceee4cfefc81ecb7e2bc8aae8bd6eb09f38859926cb6c42db6f37fe7",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 5.915961265563965,
+   "l2_delta": 17.405717849731445,
+   "normalized_before_sha256": "95d1105811a4d9a33bfe93beb777fcb6e0898d5f7e1ca22e889fd8b74053e2d0",
+   "normalized_after_sha256": "2bd569babd2ec9aa7016e00622287104a325a53eba4b1dfed89d94b9f134f8fd",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 5.915961265563965,
+   "l2_delta": 17.405717849731445,
+   "normalized_before_sha256": "95d1105811a4d9a33bfe93beb777fcb6e0898d5f7e1ca22e889fd8b74053e2d0",
+   "normalized_after_sha256": "2bd569babd2ec9aa7016e00622287104a325a53eba4b1dfed89d94b9f134f8fd",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 88.56431579589844,
+   "l2_delta": 199.7115936279297,
+   "normalized_before_sha256": "e12d3ab3d1d7b590bf390b3e34ca9975128d1e45de3e1dadbbf711b8eac1080f",
+   "normalized_after_sha256": "b1764146ceee4cfefc81ecb7e2bc8aae8bd6eb09f38859926cb6c42db6f37fe7",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.6.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 5.915961265563965,
+   "l2_delta": 17.405717849731445,
+   "normalized_before_sha256": "95d1105811a4d9a33bfe93beb777fcb6e0898d5f7e1ca22e889fd8b74053e2d0",
+   "normalized_after_sha256": "2bd569babd2ec9aa7016e00622287104a325a53eba4b1dfed89d94b9f134f8fd",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.2365264892578125,
+   "l2_delta": 19.62729263305664,
+   "normalized_before_sha256": "de5d0d31b3c9311b7e5c32e042d008eca416cd74efa10b7be7a6b93d649ba494",
+   "normalized_after_sha256": "478fdcfcc3ab3628b14de53ce88101efd3e1b236d14567d54f03e6221cd64f80",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.4612468183040619,
+   "l2_delta": 0.9393303990364075,
+   "normalized_before_sha256": "242e9c7784c955e6364b8e0ca4427cc14924c3927788accd1afe90064d51903d",
+   "normalized_after_sha256": "d5786917f443595690fa75f807ef96a9ca2320b58905bb1f7038915a94258394",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.2365264892578125,
+   "l2_delta": 19.62729263305664,
+   "normalized_before_sha256": "de5d0d31b3c9311b7e5c32e042d008eca416cd74efa10b7be7a6b93d649ba494",
+   "normalized_after_sha256": "478fdcfcc3ab3628b14de53ce88101efd3e1b236d14567d54f03e6221cd64f80",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 6.2365264892578125,
+   "l2_delta": 19.62729263305664,
+   "normalized_before_sha256": "de5d0d31b3c9311b7e5c32e042d008eca416cd74efa10b7be7a6b93d649ba494",
+   "normalized_after_sha256": "478fdcfcc3ab3628b14de53ce88101efd3e1b236d14567d54f03e6221cd64f80",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 20.436559677124023,
+   "l2_delta": 44.84059143066406,
+   "normalized_before_sha256": "7421e446f53a0a18b4bc65482b20df99bdade7e9867fd978b12f9134951395ed",
+   "normalized_after_sha256": "2acb28eb1b1bea1e4d8d8f44da804c9404346bfc32f282639e0ef0c7bee50f9b",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.5574824213981628,
+   "l2_delta": 0.9124768376350403,
+   "normalized_before_sha256": "cb9819de454e6585dacae8b321dc7527a98e48cc1b63fb8c46de3c2a148d0e86",
+   "normalized_after_sha256": "d80327befa2559037a3dd05bd4489c13a1c79969f42f3e9f0f651921949325df",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 46.85636520385742,
+   "l2_delta": 235.59132385253906,
+   "normalized_before_sha256": "0dc933285cb6feb084ddb8d21534331f54799587a6577f352fd5c016a9dce724",
+   "normalized_after_sha256": "ead47bc062a2c9f1094004bd1e09561c7bb1c6587d9aab2975ee99d109a91b0b",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 12.960982322692871,
+   "l2_delta": 25.119338989257812,
+   "normalized_before_sha256": "0ff557698da0417ad9bebc39d166e995a7c10c0601671c392b95de6216954dd5",
+   "normalized_after_sha256": "96893bb633d829aaf85614e88a89988393471c855b6c07a5af787d54405dfd7c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 12.960982322692871,
+   "l2_delta": 25.119338989257812,
+   "normalized_before_sha256": "0ff557698da0417ad9bebc39d166e995a7c10c0601671c392b95de6216954dd5",
+   "normalized_after_sha256": "96893bb633d829aaf85614e88a89988393471c855b6c07a5af787d54405dfd7c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 46.85636520385742,
+   "l2_delta": 235.59132385253906,
+   "normalized_before_sha256": "0dc933285cb6feb084ddb8d21534331f54799587a6577f352fd5c016a9dce724",
+   "normalized_after_sha256": "ead47bc062a2c9f1094004bd1e09561c7bb1c6587d9aab2975ee99d109a91b0b",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.7.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 12.960982322692871,
+   "l2_delta": 25.119338989257812,
+   "normalized_before_sha256": "0ff557698da0417ad9bebc39d166e995a7c10c0601671c392b95de6216954dd5",
+   "normalized_after_sha256": "96893bb633d829aaf85614e88a89988393471c855b6c07a5af787d54405dfd7c",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 10.215988159179688,
+   "l2_delta": 25.118892669677734,
+   "normalized_before_sha256": "044472b9c4cc86f35c878baa82f0bbcf7726edf4ef6340f4c747de0c03248a98",
+   "normalized_after_sha256": "bf5919b4c0a6461a782dd1a2bd9ff2e17aaa0de271164cb737c9d88e85ca07b1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.6644498705863953,
+   "l2_delta": 0.9231970310211182,
+   "normalized_before_sha256": "1143cb753831c386dff4ea7eff0f2f83d9306120d1462edc217caf7cac8b470b",
+   "normalized_after_sha256": "5f72b8ce804af8c8ec45774fea3e9213f9d61c0b2976176b8dce0da7e6a8dff4",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 10.215988159179688,
+   "l2_delta": 25.118892669677734,
+   "normalized_before_sha256": "044472b9c4cc86f35c878baa82f0bbcf7726edf4ef6340f4c747de0c03248a98",
+   "normalized_after_sha256": "bf5919b4c0a6461a782dd1a2bd9ff2e17aaa0de271164cb737c9d88e85ca07b1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 10.215988159179688,
+   "l2_delta": 25.118892669677734,
+   "normalized_before_sha256": "044472b9c4cc86f35c878baa82f0bbcf7726edf4ef6340f4c747de0c03248a98",
+   "normalized_after_sha256": "bf5919b4c0a6461a782dd1a2bd9ff2e17aaa0de271164cb737c9d88e85ca07b1",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 15.711606979370117,
+   "l2_delta": 56.75707244873047,
+   "normalized_before_sha256": "39a75f2cdea1a7ea928b13ac7b00a2f05c42f73d39389937e205a1c994953432",
+   "normalized_after_sha256": "de062447cc5168580d0113fad6435c576642597670328d59d07586e42d711cf6",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.30049431324005127,
+   "l2_delta": 0.5115450620651245,
+   "normalized_before_sha256": "8471e5e526566e5677de7805f031b83c0be48bae168836946658c2ed0988b16c",
+   "normalized_after_sha256": "a14a12d9d290d75ffa309c868fc62039856aa8cc651a492da3906175f0645641",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 65.53826904296875,
+   "l2_delta": 288.0928039550781,
+   "normalized_before_sha256": "607ed822c66216e54fb31c6ea76b8265025d5d0cafb6439f7a87346a0f19d941",
+   "normalized_after_sha256": "cc8e488ed2ba89cb02a3c5deab554506af63383ff4fbc10d426e0bd9d4833767",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 16.4835147857666,
+   "l2_delta": 31.177305221557617,
+   "normalized_before_sha256": "34c08c5727b7a796299c6efb7ce27dd523219931caf9bbfd5b7f8463e46c1760",
+   "normalized_after_sha256": "7f4f17682195f6c0b276483d4d8c1bfa202696c05da6cfa4105d58c7373d7f26",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 16.4835147857666,
+   "l2_delta": 31.177305221557617,
+   "normalized_before_sha256": "34c08c5727b7a796299c6efb7ce27dd523219931caf9bbfd5b7f8463e46c1760",
+   "normalized_after_sha256": "7f4f17682195f6c0b276483d4d8c1bfa202696c05da6cfa4105d58c7373d7f26",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 65.53826904296875,
+   "l2_delta": 288.0928039550781,
+   "normalized_before_sha256": "607ed822c66216e54fb31c6ea76b8265025d5d0cafb6439f7a87346a0f19d941",
+   "normalized_after_sha256": "cc8e488ed2ba89cb02a3c5deab554506af63383ff4fbc10d426e0bd9d4833767",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.8.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 16.4835147857666,
+   "l2_delta": 31.177305221557617,
+   "normalized_before_sha256": "34c08c5727b7a796299c6efb7ce27dd523219931caf9bbfd5b7f8463e46c1760",
+   "normalized_after_sha256": "7f4f17682195f6c0b276483d4d8c1bfa202696c05da6cfa4105d58c7373d7f26",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.attn_k.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 12.509991645812988,
+   "l2_delta": 23.946191787719727,
+   "normalized_before_sha256": "0d61524b162235bb775008fa02ec577820ee6ffa4095d6dcfbd5ac9e3a6737a5",
+   "normalized_after_sha256": "598bd4c1419771171f569c3b842c92c55ce9911b8eb96010b97f402ae08f5b92",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.attn_output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 0.669921875,
+   "l2_delta": 1.28152596950531,
+   "normalized_before_sha256": "24c709c0131da662d100dc77791eec0f335cf5b7e81ecf8f173a54d916678123",
+   "normalized_after_sha256": "862f64db4b8f0605b86b5208c091644599e484b2baf8f11e9cb14ff124250b1e",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.attn_q.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 12.509991645812988,
+   "l2_delta": 23.946191787719727,
+   "normalized_before_sha256": "0d61524b162235bb775008fa02ec577820ee6ffa4095d6dcfbd5ac9e3a6737a5",
+   "normalized_after_sha256": "598bd4c1419771171f569c3b842c92c55ce9911b8eb96010b97f402ae08f5b92",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.attn_v.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 12.509991645812988,
+   "l2_delta": 23.946191787719727,
+   "normalized_before_sha256": "0d61524b162235bb775008fa02ec577820ee6ffa4095d6dcfbd5ac9e3a6737a5",
+   "normalized_after_sha256": "598bd4c1419771171f569c3b842c92c55ce9911b8eb96010b97f402ae08f5b92",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_down_exps.weight",
+   "ne0": 896,
+   "matrices": 64,
+   "values_changed": 57344,
+   "max_abs_delta": 134.047607421875,
+   "l2_delta": 158.7289581298828,
+   "normalized_before_sha256": "6e6c8b867fd9d44a8e43dd0b2dc5864ccb85d1c247288fbc7e29592a5741bb43",
+   "normalized_after_sha256": "2991aa394d3afd7972435ab42936fe64d026d8b0a7a2ebbdf2f9ce8ae8d64523",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 57344,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_down_shexp.weight",
+   "ne0": 1792,
+   "matrices": 1,
+   "values_changed": 1792,
+   "max_abs_delta": 0.4792131185531616,
+   "l2_delta": 0.962325930595398,
+   "normalized_before_sha256": "04c9446b997f3263e6388962714e2043338f60e2c8fecd102614eccf3fd6610b",
+   "normalized_after_sha256": "51461f20508855951bd7278d750c9fd68b27d401f528b6f0621ffa2165a3a069",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1792,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_gate_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 38.15715408325195,
+   "l2_delta": 304.02142333984375,
+   "normalized_before_sha256": "3fe2954e08f6c9151eb7c5635ac93fbe7da134b75ce212c20928f31658470699",
+   "normalized_after_sha256": "c6fe08a33a481c694907d9eb766f11dcded52659d7fd8f52cc68437e1addf133",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_gate_inp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 18.900381088256836,
+   "l2_delta": 35.38113021850586,
+   "normalized_before_sha256": "a375d087bd136bd82e312a13ce09d511e249b4b7a6f3f4d7c1465b3cbc54f55e",
+   "normalized_after_sha256": "591ffdd69783f1336207ca184eba52669c766b62cad834fd4b51abc0f3250fb5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_gate_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 18.900381088256836,
+   "l2_delta": 35.38113021850586,
+   "normalized_before_sha256": "a375d087bd136bd82e312a13ce09d511e249b4b7a6f3f4d7c1465b3cbc54f55e",
+   "normalized_after_sha256": "591ffdd69783f1336207ca184eba52669c766b62cad834fd4b51abc0f3250fb5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_up_exps.weight",
+   "ne0": 1280,
+   "matrices": 64,
+   "values_changed": 81920,
+   "max_abs_delta": 38.15715408325195,
+   "l2_delta": 304.02142333984375,
+   "normalized_before_sha256": "3fe2954e08f6c9151eb7c5635ac93fbe7da134b75ce212c20928f31658470699",
+   "normalized_after_sha256": "c6fe08a33a481c694907d9eb766f11dcded52659d7fd8f52cc68437e1addf133",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 81920,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "blk.9.ffn_up_shexp.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 18.900381088256836,
+   "l2_delta": 35.38113021850586,
+   "normalized_before_sha256": "a375d087bd136bd82e312a13ce09d511e249b4b7a6f3f4d7c1465b3cbc54f55e",
+   "normalized_after_sha256": "591ffdd69783f1336207ca184eba52669c766b62cad834fd4b51abc0f3250fb5",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  },
+  {
+   "name": "output.weight",
+   "ne0": 1280,
+   "matrices": 1,
+   "values_changed": 1280,
+   "max_abs_delta": 23.725906372070312,
+   "l2_delta": 33.97309875488281,
+   "normalized_before_sha256": "36c7e890e5b07c6ceb113752246f90e987ed94187c1ca37b41f8e44f09476805",
+   "normalized_after_sha256": "463213b887db9248924712f6a25708a09a07ec239a4bf4cb54abbd2853e1d7ee",
+   "ops_applied": [
+    {
+     "op": "boost",
+     "spec": "all",
+     "factor": 2.0,
+     "changed_values": 1280,
+     "expected_effect": "LESS quant error on boosted channels; error budget shifted to the rest of each 32-element sub-block"
+    }
+   ],
+   "dropped": false
+  }
+ ],
+ "dropped_entries": [],
+ "checks": {
+  "roundtrip_parse_ok": true,
+  "roundtrip_problems": [],
+  "length_contract_ok": true,
+  "all_values_finite": true,
+  "kv_layout_mirrored": true,
+  "uniform_scale_noop_expected": false
+ },
+ "all_pass": true
+}

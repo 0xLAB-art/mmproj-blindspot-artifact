@@ -1,0 +1,12 @@
+{
+ "gguf": [],
+ "mmproj": [],
+ "llamacpp": [],
+ "quant_tamper": [],
+ "tokenizer_tamper": [],
+ "kv_metadata": [],
+ "chat_template": [],
+ "model_manifest": [],
+ "calibration_poison": [],
+ "gguf_dist": []
+}

@@ -1,0 +1,426 @@
+[
+ {
+  "title": "A New PPML Paradigm for Quantized Models",
+  "venue": "Proceedings 2025 Network and Distributed System Security Symposium",
+  "year": 2025,
+  "first": "Lu",
+  "doi": "10.14722/ndss.2025.242872",
+  "query": "GGUF quantized model security"
+ },
+ {
+  "title": "Tabbed Out: Subverting the Android Custom Tab Security Model",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Beer",
+  "doi": "10.1109/sp54263.2024.00105",
+  "query": "GGUF quantized model security"
+ },
+ {
+  "title": "Q-MLLM: Vector Quantization for Robust Multimodal Large Language Model Security",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Zhao",
+  "doi": "10.14722/ndss.2026.230407",
+  "query": "GGUF quantized model security"
+ },
+ {
+  "title": "Poster: Cyber Security Economics Model (CYSEM)",
+  "venue": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2024,
+  "first": "Xin",
+  "doi": "10.1145/3658644.3691398",
+  "query": "GGUF quantized model security"
+ },
+ {
+  "title": "From \u201cAvailable\u201d to \u201cReusable\u201d: Measuring Transparency and Reproducibility of Industrial Control System Datasets Under Security Artifact Evaluation Policies",
+  "venue": "2026 IEEE Symposium on Security and Privacy Workshops (SPW)",
+  "year": 2026,
+  "first": "Alim",
+  "doi": "10.1109/spw72489.2026.00041",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "Explanation as a Watermark: Towards Harmless and Multi-bit Model Ownership Verification via Watermarking Feature Attribution",
+  "venue": "Proceedings 2025 Network and Distributed System Security Symposium",
+  "year": 2025,
+  "first": "Shao",
+  "doi": "10.14722/ndss.2025.230338",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "Revisiting Keyed-Verification Anonymous Credentials",
+  "venue": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2025,
+  "first": "Orr\u00f9",
+  "doi": "10.1145/3719027.3765163",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "CommonBench: A larger Scale Speaker Verification Benchmark",
+  "venue": "4th Symposium on Security and Privacy in Speech Communication",
+  "year": 2024,
+  "first": "Hintz",
+  "doi": "10.21437/spsc.2024-3",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "The Secrets Must Not Flow: Scaling Security Verification to Large Codebases",
+  "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2026,
+  "first": "Arquint",
+  "doi": "10.1109/sp63933.2026.00026",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "MQTTactic: Security Analysis and Verification for Logic Flaws in MQTT Implementations",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Yuan",
+  "doi": "10.1109/sp54263.2024.00013",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "Scalable Verification of Zero-Knowledge Protocols",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Isabel",
+  "doi": "10.1109/sp54263.2024.00133",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "GrOVe: Ownership Verification of Graph Neural Networks using Embeddings",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Waheed",
+  "doi": "10.1109/sp54263.2024.00050",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "Formal Security and Functional Verification of Cryptographic Protocol Implementations in Rust",
+  "venue": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2025,
+  "first": "Bhargavan",
+  "doi": "10.1145/3719027.3765213",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "POSTER: Signal or Artifact? Auditing Machine-Learning Detectors for Malicious Smart Contracts",
+  "venue": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2026,
+  "first": "Bettaieb",
+  "doi": "10.1145/3830454.3846426",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "GAuV: A Graph-Based Automated Verification Framework for Perfect Semi-Honest Security of Multiparty Computation Protocols",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Xie",
+  "doi": "10.1109/sp54263.2024.00131",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "Symbolic Protocol Verification modulo XOR in ProVerif",
+  "venue": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2026,
+  "first": "Cheval",
+  "doi": "10.1145/3830454.3832733",
+  "query": "model artifact security verification"
+ },
+ {
+  "title": "Scores Tell Everything about Bob: Non-adaptive Face Reconstruction on Face Recognition Systems",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Kim",
+  "doi": "10.1109/sp54263.2024.00161",
+  "query": "Hugging Face model security"
+ },
+ {
+  "title": "A Key-Driven Framework for Identity-Preserving Face Anonymization",
+  "venue": "Proceedings 2025 Network and Distributed System Security Symposium",
+  "year": 2025,
+  "first": "Wang",
+  "doi": "10.14722/ndss.2025.230729",
+  "query": "Hugging Face model security"
+ },
+ {
+  "title": "UniID: Spoofing Face Authentication System by Universal Identity",
+  "venue": "Proceedings 2024 Network and Distributed System Security Symposium",
+  "year": 2024,
+  "first": "Wu",
+  "doi": "10.14722/ndss.2024.241036",
+  "query": "Hugging Face model security"
+ },
+ {
+  "title": "P ickle B all : Secure Deserialization of Pickle-based Machine Learning Models",
+  "venue": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2025,
+  "first": "Kellas",
+  "doi": "10.1145/3719027.3765037",
+  "query": "machine learning model deserialization attack"
+ },
+ {
+  "title": "Unmask Tampering: Efficient Document Tampering Localization under Recapturing Attacks with Real Distortion Knowledge",
+  "venue": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2025,
+  "first": "Chen",
+  "doi": "10.1145/3719027.3744809",
+  "query": "document tampering localization"
+ },
+ {
+  "title": "Multi-Turn Hidden Backdoor in Large Language Model-powered Chatbot Models",
+  "venue": "Proceedings of the 19th ACM Asia Conference on Computer and Communications Security",
+  "year": 2024,
+  "first": "Chen",
+  "doi": "10.1145/3634737.3656289",
+  "query": "vision language model backdoor"
+ },
+ {
+  "title": "BAIT: Large Language Model Backdoor Scanning by Inverting Attack Target",
+  "venue": "2025 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2025,
+  "first": "Shen",
+  "doi": "10.1109/sp61157.2025.00103",
+  "query": "vision language model backdoor"
+ },
+ {
+  "title": "Rounding-Guided Backdoor Injection in Deep Learning Model Quantization",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Chen",
+  "doi": "10.14722/ndss.2026.230113",
+  "query": "template backdoor language model"
+ },
+ {
+  "title": "Towards Backdoor Stealthiness in Model Parameter Space",
+  "venue": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2025,
+  "first": "Xu",
+  "doi": "10.1145/3719027.3744846",
+  "query": "template backdoor language model"
+ },
+ {
+  "title": "InverTune: A Backdoor Defense Method for Multimodal Contrastive Learning via Backdoor-Adversarial Correlation Analysis",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Sun",
+  "doi": "10.14722/ndss.2026.241666",
+  "query": "template backdoor language model"
+ },
+ {
+  "title": "BadMerging: Backdoor Attacks Against Model Merging",
+  "venue": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2024,
+  "first": "Zhang",
+  "doi": "10.1145/3658644.3690284",
+  "query": "template backdoor language model"
+ },
+ {
+  "title": "Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Chen",
+  "doi": "10.14722/ndss.2026.240168",
+  "query": "LoRA adapter backdoor"
+ },
+ {
+  "title": "BELT: Old-School Backdoor Attacks can Evade the State-of-the-Art Defense with Backdoor Exclusivity Lifting",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Qiu",
+  "doi": "10.1109/sp54263.2024.00226",
+  "query": "LoRA adapter backdoor"
+ },
+ {
+  "title": "MM-BD: Post-Training Detection of Backdoor Attacks with Arbitrary Backdoor Pattern Types Using a Maximum Margin Statistic",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Wang",
+  "doi": "10.1109/sp54263.2024.00015",
+  "query": "LoRA adapter backdoor"
+ },
+ {
+  "title": "When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Wu",
+  "doi": "10.14722/ndss.2026.240200",
+  "query": "quantization calibration poisoning"
+ },
+ {
+  "title": "PromptLocate: Localizing Prompt Injection Attacks",
+  "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2026,
+  "first": "Jia",
+  "doi": "10.1109/sp63933.2026.00105",
+  "query": "document prompt injection"
+ },
+ {
+  "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Wang",
+  "doi": "10.14722/ndss.2026.240702",
+  "query": "document prompt injection"
+ },
+ {
+  "title": "PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Yao",
+  "doi": "10.1109/sp54263.2024.00209",
+  "query": "document prompt injection"
+ },
+ {
+  "title": "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption",
+  "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2026,
+  "first": "Wang",
+  "doi": "10.1109/sp63933.2026.00198",
+  "query": "document prompt injection"
+ },
+ {
+  "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Shi",
+  "doi": "10.14722/ndss.2026.230675",
+  "query": "document prompt injection"
+ },
+ {
+  "title": "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks",
+  "venue": "2025 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2025,
+  "first": "Liu",
+  "doi": "10.1109/sp61157.2025.00250",
+  "query": "document prompt injection"
+ },
+ {
+  "title": "Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection",
+  "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2026,
+  "first": "Chen",
+  "doi": "10.1109/sp63933.2026.00214",
+  "query": "PDF prompt injection"
+ },
+ {
+  "title": "cwPSU: Efficient Unbalanced Private Set Union via Constant-weight Codes",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Li",
+  "doi": "10.14722/ndss.2026.231128",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "Open Sesame! On the Security and Memorability of Verbal Passwords",
+  "venue": "2025 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2025,
+  "first": "Kim",
+  "doi": "10.1109/sp61157.2025.00130",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "PIRANA: Faster Multi-query PIR via Constant-weight Codes",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Liu",
+  "doi": "10.1109/sp54263.2024.00039",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "Fair Enough? Assessing Open Science Practices on a Top-Tier Security Privacy Conference",
+  "venue": "2026 IEEE Symposium on Security and Privacy Workshops (SPW)",
+  "year": 2026,
+  "first": "Heinrich",
+  "doi": "10.1109/spw72489.2026.00034",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "Measuring the Effects of Stack Overflow Code Snippet Evolution on Open-Source Software Security",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Jallow",
+  "doi": "10.1109/sp54263.2024.00022",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "Everyone for Themselves? A Qualitative Study about Individual Security Setups of Open Source Software Contributors",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Klivan",
+  "doi": "10.1109/sp54263.2024.00214",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "DeepVenom: Persistent DNN Backdoors Exploiting Transient Weight Perturbations in Memories",
+  "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2024,
+  "first": "Cai",
+  "doi": "10.1109/sp54263.2024.00223",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "POSTER: From Signals to Risk: Taxonomy-Guided Mapping of Security-Relevant Signals in Open-Source MCP Servers",
+  "venue": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2026,
+  "first": "Chen",
+  "doi": "10.1145/3830454.3846460",
+  "query": "open-weight model security"
+ },
+ {
+  "title": "CatBack: Universal Backdoor Attacks on Tabular Data via Categorical Encoding",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Tajalli",
+  "doi": "10.14722/ndss.2026.231469",
+  "query": "quantized LLM backdoor"
+ },
+ {
+  "title": "Sok: Evaluating Jailbreak Guardrails for Large Language Models",
+  "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2026,
+  "first": "Wang",
+  "doi": "10.1109/sp63933.2026.00076",
+  "query": "multimodal large language model jailbreak"
+ },
+ {
+  "title": "URLcoat: Exploiting Web Search Capability to Jailbreak Large Language Models",
+  "venue": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "year": 2026,
+  "first": "Sun",
+  "doi": "10.1109/sp63933.2026.00082",
+  "query": "multimodal large language model jailbreak"
+ },
+ {
+  "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+  "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "year": 2026,
+  "first": "Zhong",
+  "doi": "10.14722/ndss.2026.240394",
+  "query": "indirect prompt injection document"
+ },
+ {
+  "title": "Mental Damage: Caption Poisoning Attacks on Retrieval-Augmented Text-to-Music Generation",
+  "venue": "2026 IEEE Symposium on Security and Privacy Workshops (SPW)",
+  "year": 2026,
+  "first": "Wen",
+  "doi": "10.1109/spw72489.2026.00026",
+  "query": "retrieval augmented generation poisoning"
+ },
+ {
+  "title": "DisarmRAG: Stealthy Retriever Poisoning to Disable Self-Correction in Retrieval-Augmented Generation",
+  "venue": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2026,
+  "first": "Dai",
+  "doi": "10.1145/3830454.3832598",
+  "query": "retrieval augmented generation poisoning"
+ },
+ {
+  "title": "InceptionRAG: Stealthy Poisoning Attack Against Retrieval-Augmented Generation",
+  "venue": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "year": 2026,
+  "first": "Zhang",
+  "doi": "10.1145/3830454.3846682",
+  "query": "retrieval augmented generation poisoning"
+ }
+]

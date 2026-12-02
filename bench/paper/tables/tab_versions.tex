@@ -1,0 +1,15 @@
+% AUTO-GENERATED from bench/na5/upstream_master_check.md (source-inspected 2026-11-29)
+\begin{table*}[t]\centering\caption{Version scoping: findings verified on current llama.cpp master (918fe468, Nov 28 2026) and release v1.1.0 by direct source inspection.}\label{tab:ver}
+\small
+\begin{tabular}{lll}
+\toprule
+Finding & Latest master & Evidence \\
+\midrule
+Load-time integrity verification & ABSENT (0 refs in server.cpp/arg.cpp) & source inspection \\
+--lora runtime-composition surface & PRESENT (arg.cpp) & source inspection \\
+mmproj binding check (n\_embd only) & PRESENT (mtmd.cpp) & source inspection \\
+Embedded chat-template (jinja default) & PRESENT (arg.cpp) & source inspection \\
+Re-quantize policy (q8\_0 disabled) & same, --allow-requantize required & local build \\
+\bottomrule
+\end{tabular}
+\end{table*}

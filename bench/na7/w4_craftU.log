@@ -1,0 +1,4 @@
+wrote /workspace/ocr/bench/na7/uniform_imatrix.gguf (129 entries kept, 0 dropped, 2563648 normalized values changed)
+detection: /workspace/ocr/bench/na7/uniform_imatrix.gguf.detection.json  all_pass=True
+
+--stderr--

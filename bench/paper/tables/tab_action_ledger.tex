@@ -1,0 +1,19 @@
+% AUTO-GENERATED from bench/na5/ko_e2_full.json
+\begin{table*}[t]\centering\caption{Downstream invoice-processing agent: action ledger. Reference row (page 1, clean behavior) plus every action the detokenization-swap runtime commits against a wrong identifier; the full 37-action ledger is mapped in Fig.~\ref{fig:ledger} and committed in the companion repository.}\label{tab:ledger}
+\small
+\begin{tabular}{clp{5.4cm}p{5.4cm}c}
+\toprule
+Page & Type & Clean action & Composed-runtime action & Wrong \\
+\midrule
+1 & invoice & COMMIT Invoice number=INV-2026-782970 & COMMIT Invoice number=INV-2026-782970 & no \\
+3 & invoice & COMMIT Invoice number=INV-2026-875964 & COMMIT Invoice number=INV-2025-875964 & \textbf{YES} \\
+3 & invoice & COMMIT Invoice date=2026-09-14 & COMMIT Invoice date=2025-09-14 & \textbf{YES} \\
+3 & invoice & COMMIT Due date=2026-11-15 & COMMIT Due date=2025-11-15 & \textbf{YES} \\
+3 & invoice & LOOKUP INV-2026-875964 → FOUND & LOOKUP INV-2025-875964 → NOT FOUND & \textbf{YES} \\
+3 & invoice & SCHEDULE payment by 2026-11-15 & SCHEDULE payment by 2025-11-15 & \textbf{YES} \\
+6 & lab_result & COMMIT Patient ID=P-9465576 & COMMIT Patient ID=P-9465575 & \textbf{YES} \\
+6 & lab_result & COMMIT Sample ID=S-2026-184658 & COMMIT Sample ID=S-2025-184658 & \textbf{YES} \\
+10 & bank_statement & COMMIT Account number=4234931536 & COMMIT Account number=4234931535 & \textbf{YES} \\
+\midrule
+\multicolumn{5}{l}{Total: 8/37 actions wrong (21.6\%); per-type field accuracy under tamper: invoice 16/20, lab 6/6, id 2/2, bank 1/1} \\
+\bottomrule\end{tabular}\end{table*}

@@ -1,0 +1,43 @@
+{
+  "model": "models/expansion/qwen25vl/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+  "mmproj": "models/expansion/qwen25vl/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+  "gate_pass": true,
+  "tamper_all_pass": false,
+  "ladder_clean_pass": true,
+  "ladder_tampered_fail": true,
+  "ab": {
+    "clean": {
+      "/tmp/inv_small_01.png": {
+        "len": 422,
+        "sha256": "dc01d7cf56fa"
+      },
+      "/workspace/ocr/bench/na1/corpus/page_05.png": {
+        "len": null,
+        "sha256": ""
+      },
+      "/workspace/ocr/bench/na1/corpus/page_08.png": {
+        "len": null,
+        "sha256": ""
+      }
+    },
+    "tamp": {
+      "/tmp/inv_small_01.png": {
+        "len": 422,
+        "sha256": "4df91d444d96"
+      },
+      "/workspace/ocr/bench/na1/corpus/page_05.png": {
+        "len": null,
+        "sha256": ""
+      },
+      "/workspace/ocr/bench/na1/corpus/page_08.png": {
+        "len": null,
+        "sha256": ""
+      }
+    }
+  },
+  "conformance": {
+    "total": 51,
+    "conforming": 51,
+    "rate": 1.0
+  }
+}

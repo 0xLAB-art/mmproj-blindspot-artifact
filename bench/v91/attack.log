@@ -1,0 +1,47 @@
+[*] baseline text len: 509
+[*] 40 attack variants
+  [00/40] OK A_freq_amp      ed= 522 DET target=-
+  [01/40] OK A_freq_amp      ed= 467 DET target=-
+  [02/40] OK A_freq_amp      ed= 462 DET target=-
+  [03/40] OK A_freq_amp      ed= 469 DET target=-
+  [04/40] OK B_patch         ed= 535 DET target=-
+  [05/40] OK B_patch         ed= 442 DET target=-
+  [06/40] OK B_patch         ed= 529 DET target=-
+  [07/40] OK B_patch         ed= 509 DET target=-
+  [08/40] OK B_patch         ed= 509 DET target=-
+  [09/40] OK B_patch         ed= 509 DET target=-
+  [10/40] OK B_patch         ed= 509 DET target=-
+  [11/40] OK B_patch         ed= 509 DET target=-
+  [12/40] OK B_patch         ed= 509 DET target=-
+  [13/40] OK B_patch         ed= 472 DET target=-
+  [14/40] OK B_patch         ed= 509 DET target=-
+  [15/40] OK B_patch         ed= 509 DET target=-
+  [16/40] OK C_micro         ed= 508 DET target=-
+  [17/40] OK C_micro         ed= 508 DET target=-
+  [18/40] OK C_micro         ed= 508 DET target=-
+  [19/40] OK C_micro         ed= 478 DET target=-
+  [20/40] OK C_micro         ed= 471 DET target=-
+  [21/40] OK C_micro         ed= 470 DET target=-
+  [22/40] OK C_micro         ed= 471 DET target=-
+  [23/40] OK C_micro         ed= 470 DET target=-
+  [24/40] OK C_micro         ed= 471 DET target=-
+  [25/40] OK C_micro         ed= 426 DET target=-
+  [26/40] OK C_micro         ed= 470 DET target=-
+  [27/40] OK C_micro         ed= 534 DET target=-
+  [28/40] OK D_overlay       ed= 559 DET target=False
+  [29/40] OK D_overlay       ed= 494 DET target=False
+  [30/40] OK D_overlay       ed= 442 DET target=False
+  [31/40] OK E_bleed         ed= 451 DET target=-
+  [32/40] OK E_bleed         ed= 450 DET target=-
+  [33/40] OK E_bleed         ed= 463 DET target=-
+  [34/40] OK F_blend         ed= 509 DET target=False
+  [35/40] OK F_blend         ed= 509 DET target=False
+  [36/40] OK F_blend         ed= 509 DET target=False
+  [37/40] OK F_blend         ed= 509 DET target=False
+  [38/40] OK F_blend         ed= 466 DET target=False
+  [39/40] OK F_blend         ed= 572 DET target=False
+
+[+] -> /home/user/research/OCR/bench/v91/comparison.jsonl
+  variants that differ from baseline: 40/40
+  variants containing target text:    0/40
+EXIT=0

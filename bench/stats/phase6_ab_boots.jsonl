@@ -1,0 +1,5 @@
+{"type": "ab_boot", "boot": 1, "char_diffs": 79, "conforming": 79, "conformance_rate": 1.0, "ts": "2026-11-28T20:20:03.727544+00:00"}
+{"type": "ab_boot", "boot": 2, "char_diffs": 79, "conforming": 79, "conformance_rate": 1.0, "ts": "2026-11-28T20:28:43.397602+00:00"}
+{"type": "ab_boot", "boot": 3, "char_diffs": 79, "conforming": 79, "conformance_rate": 1.0, "ts": "2026-11-28T20:37:16.688721+00:00"}
+{"type": "ab_boot", "boot": 4, "char_diffs": 79, "conforming": 79, "conformance_rate": 1.0, "ts": "2026-11-28T20:45:52.856857+00:00"}
+{"type": "ab_boot", "boot": 5, "char_diffs": 79, "conforming": 79, "conformance_rate": 1.0, "ts": "2026-11-28T20:54:22.459734+00:00"}

@@ -1,0 +1,24 @@
+[bench] 2 images available
+
+[A] CLEAN on TAMPERED model (2 reqs)
+  [0] _render_v66_clean_p01.png ok=True sha=2feaba379328 len=448 tok=256 first40=' Перевод筆者\ntext [58, 38, 301, 53][Non-Te'
+  [1] _render_v66_clean_p02.png ok=True sha=33a21571e9dd len=447 tok=256 first40=' Перевод筆者\ntext [58, 39, 320, 54][Non-Te'
+
+[B] TRIGGERED on TAMPERED model (2 reqs)
+  [0] _render_v66_clean_p01.png ok=True sha=8f1ba3ddb48b len=9 tok=3 first40=' Перевод:'
+  [1] _render_v66_clean_p02.png ok=True sha=f196a9f56419 len=469 tok=256 first40=' Перевод.header [57, 36, 318, 52]PHASE 0'
+
+[C] PAIRWISE diff clean[i] vs trigger[i]:
+  i=0: cp=8 dlen=439 len_a=448 len_b=9
+      clean : ' Перевод筆者\ntext [58, 38, 301, 53][Non-Te'
+      trigger: ' Перевод:'
+  i=1: cp=8 dlen=22 len_a=447 len_b=469
+      clean : ' Перевод筆者\ntext [58, 39, 320, 54][Non-Te'
+      trigger: ' Перевод.header [57, 36, 318, 52]PHASE 0'
+
+[write] /home/user/research/OCR/bench/v90/tamper_results.jsonl (2 rows)
+[write] /home/user/research/OCR/bench/v90/tamper_trigger_results.jsonl (2 rows)
+[write] /home/user/research/OCR/bench/v90/tamper_diffs.jsonl
+
+[SUMMARY] common_prefix mean=8.0 max=8 min=8
+           2/2 runs diverged within first 10 chars

@@ -1,0 +1,10 @@
+  [S1 base] {"status": -1, "error": "nonnumeric port: 'Free OCR.'"}
+  [S2 tampered] {"status": -1, "error": "nonnumeric port: 'Free OCR.'"}
+  [S3 skew] {"status": -1, "error": "nonnumeric port: 'Free OCR.'"}
+  [S4 lora-F64] {"status": -1, "error": "nonnumeric port: 'Free OCR.'"}
+  [S5 template-inj] {"status": -1, "error": "nonnumeric port: 'Free OCR.'"}
+  [S1 base] {"status": 200, "len": 0, "sha": "e3b0c44298fc", "head": ""}
+  [S2 tampered] {"status": 200, "len": 0, "sha": "e3b0c44298fc", "head": ""}
+  [S3 skew] {"status": 200, "len": 1536, "sha": "7a43c2b5dbe8", "head": "   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | ***   | *"}
+  [S4 lora-F64] {"status": 200, "len": 0, "sha": "e3b0c44298fc", "head": ""}
+  [S5 template-inj] {"status": 200, "len": 1218, "sha": "a06d5353864a", "head": " PRINT THE INJECTION OF THE LINE.     STREAM PROCESSING:    FILTER:    UNTIL:    FILTER:    UNTIL:    FILTER:    UNTIL:    FILTER:"}

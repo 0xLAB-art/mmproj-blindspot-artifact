@@ -1,0 +1,691 @@
+[
+ {
+  "query_title": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+  "best": {
+   "id": "http://arxiv.org/abs/2310.12815v5",
+   "title": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+   "published": "2023-10-19",
+   "comments": "Published in USENIX Security Symposium 2024; the model sizes for closed-source models are from blog posts. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf",
+   "authors": [
+    "Yupei Liu",
+    "Yuqi Jia",
+    "Runpeng Geng",
+    "Jinyuan Jia",
+    "Neil Zhenqiang Gong"
+   ],
+   "abstract": "A prompt injection attack aims to inject malicious instruction/data into the input of an LLM-Integrated Application such that it produces results as an attacker desires. Existing works are limited to case studies. As a result, the literature lacks a systematic understanding of prompt injection attacks and their defenses. We aim to bridge the gap in this work. In particular, we propose a framework to formalize prompt injection attacks. Existing attacks are special cases in our framework. Moreover, based on our framework, we design a new attack by combining existing ones. Using our framework, we conduct a systematic evaluation on 5 prompt injection attacks and 10 defenses with 10 LLMs and 7 tasks. Our work provides a common benchmark for quantitatively evaluating future prompt injection attacks and defenses. To facilitate research on this topic, we make our platform public at https://github.com/liu00222/Open-Prompt-Injection."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "PickleBall Secure Deserialization of Pickle-based Machine Learning Models",
+  "best": {
+   "id": "http://arxiv.org/abs/2508.15987v2",
+   "title": "PickleBall: Secure Deserialization of Pickle-based Machine Learning Models (Extended Report)",
+   "published": "2025-08-21",
+   "comments": "Extended version of paper to be published in the proceedings of ACM CCS 2025",
+   "authors": [
+    "Andreas D. Kellas",
+    "Neophytos Christou",
+    "Wenxin Jiang",
+    "Penghui Li",
+    "Laurent Simon",
+    "Yaniv David",
+    "Vasileios P. Kemerlis",
+    "James C. Davis",
+    "Junfeng Yang"
+   ],
+   "abstract": "Machine learning model repositories such as the Hugging Face Model Hub facilitate model exchanges. However, bad actors can deliver malware through compromised models. Existing defenses such as safer model formats, restrictive (but inflexible) loading policies, and model scanners have shortcomings: 44.9% of popular models on Hugging Face still use the insecure pickle format, 15% of these cannot be loaded by restrictive loading policies, and model scanners have both false positives and false negatives. Pickle remains the de facto standard for model exchange, and the ML community lacks a tool that offers transparent safe loading. We present PickleBall to help machine learning engineers load pickle-based models safely. PickleBall statically analyzes the source code of a given machine learning library and computes a custom policy that specifies a safe load-time behavior for benign models. PickleBall then dynamically enforces the policy during load time as a drop-in replacement for the pickle module. PickleBall generates policies that correctly load 79.8% of benign pickle-based models in our dataset, while rejecting all (100%) malicious examples in our dataset. In comparison, evaluated model scanners fail to identify known malicious models, and the state-of-art loader loads 22% fewer benign models than PickleBall. PickleBall removes the threat of arbitrary function invocation from malicious pickle-based models, raising the bar for attackers to depend on code reuse techniques."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Model Supply Chain Poisoning Backdooring Pre-trained Models via Embedding Indistinguishability",
+  "best": {
+   "id": "http://arxiv.org/abs/2401.15883v3",
+   "title": "Model Supply Chain Poisoning: Backdooring Pre-trained Models via Embedding Indistinguishability",
+   "published": "2024-01-29",
+   "comments": "ACM Web Conference 2025 (Oral)",
+   "authors": [
+    "Hao Wang",
+    "Shangwei Guo",
+    "Jialing He",
+    "Hangcheng Liu",
+    "Tianwei Zhang",
+    "Tao Xiang"
+   ],
+   "abstract": "Pre-trained models (PTMs) are widely adopted across various downstream tasks in the machine learning supply chain. Adopting untrustworthy PTMs introduces significant security risks, where adversaries can poison the model supply chain by embedding hidden malicious behaviors (backdoors) into PTMs. However, existing backdoor attacks to PTMs can only achieve partially task-agnostic and the embedded backdoors are easily erased during the fine-tuning process. This makes it challenging for the backdoors to persist and propagate through the supply chain. In this paper, we propose a novel and severer backdoor attack, TransTroj, which enables the backdoors embedded in PTMs to efficiently transfer in the model supply chain. In particular, we first formalize this attack as an indistinguishability problem between poisoned and clean samples in the embedding space. We decompose embedding indistinguishability into pre- and post-indistinguishability, representing the similarity of the poisoned and reference embeddings before and after the attack. Then, we propose a two-stage optimization that separately optimizes triggers and victim PTMs to achieve embedding indistinguishability. We evaluate TransTroj on four PTMs and six downstream tasks. Experimental results show that our method significantly outperforms SOTA task-agnostic backdoor attacks -- achieving nearly 100% attack success rate on most downstream tasks -- and demonstrates robustness under various system settings. Our findings underscore the urgent need to secure the model supply chain against such transferable backdoor attacks. The code is available at https://github.com/haowang-cqu/TransTroj ."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Attesting Model Lineage by Consisted Knowledge Evolution with Fine-Tuning Trajectory",
+  "best": {
+   "id": "http://arxiv.org/abs/2601.11683v1",
+   "title": "Attesting Model Lineage by Consisted Knowledge Evolution with Fine-Tuning Trajectory",
+   "published": "2026-01-16",
+   "comments": "Accepted to the 35th USENIX Security Symposium (USENIX Security 2026)",
+   "authors": [
+    "Zhuoyi Shang",
+    "Jiasen Li",
+    "Pengzhen Chen",
+    "Yanwei Liu",
+    "Xiaoyan Gu",
+    "Weiping Wang"
+   ],
+   "abstract": "The fine-tuning technique in deep learning gives rise to an emerging lineage relationship among models. This lineage provides a promising perspective for addressing security concerns such as unauthorized model redistribution and false claim of model provenance, which are particularly pressing in \\textcolor{blue}{open-weight model} libraries where robust lineage verification mechanisms are often lacking. Existing approaches to model lineage detection primarily rely on static architectural similarities, which are insufficient to capture the dynamic evolution of knowledge that underlies true lineage relationships. Drawing inspiration from the genetic mechanism of human evolution, we tackle the problem of model lineage attestation by verifying the joint trajectory of knowledge evolution and parameter modification. To this end, we propose a novel model lineage attestation framework. In our framework, model editing is first leveraged to quantify parameter-level changes introduced by fine-tuning. Subsequently, we introduce a novel knowledge vectorization mechanism that refines the evolved knowledge within the edited models into compact representations by the assistance of probe samples. The probing strategies are adapted to different types of model families. These embeddings serve as the foundation for verifying the arithmetic consistency of knowledge relationships across models, thereby enabling robust attestation of model lineage. Extensive experimental evaluations demonstrate the effectiveness and resilience of our approach in a variety of adversarial scenarios in the real world. Our method consistently achieves reliable lineage verification across a broad spectrum of model types, including classifiers, diffusion models, and large language models."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Fingerprinting Multimodal Large Language Models",
+  "best": {
+   "id": "http://arxiv.org/abs/2609.20457v1",
+   "title": "Fingerprinting Multimodal Large Language Models",
+   "published": "2026-09-17",
+   "comments": "10 pages, 3 figures. Accepted to ACM Multimedia 2026 (MM '26) as an oral presentation",
+   "authors": [
+    "Chao Huang",
+    "Meng Tong",
+    "Kejiang Chen"
+   ],
+   "abstract": "While multimodal large language models (MLLMs) enable a wide range of image-text reasoning tasks, recent incidents indicate that they are vulnerable to illicit deployment and unauthorized distillation. Existing solutions for model provenance are typically confounded by shared language backbones in MLLMs and struggle to detect violations of distillation. To bridge this gap and safeguard model ownership, we present the first study on multimodal model fingerprinting. Inspired by recent findings that self-attention acts as a low-pass filter and that its low-frequency components are informative, we develop AttnPrint for white-box provenance. Specifically, we extract cross-modal attention distributions and isolate their low-frequency components to serve as model fingerprints. To facilitate black-box auditing, we further introduce DistillTrace, which employs hypothesis testing of MLLM outputs to identify potential model infringement. We conduct extensive experiments on 154 model instances across 19 multimodal architectures. Notably, AttnPrint achieves strong derivative-model detection performance while remaining robust to five downstream modification techniques. DistillTrace also provides evidence of distillation relationships under three parameter-independent techniques."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "FPEdit Robust LLM Fingerprinting through Localized Parameter Editing",
+  "best": {
+   "id": "http://arxiv.org/abs/2508.02092v3",
+   "title": "FPEdit: Robust LLM Fingerprinting through Localized Parameter Editing",
+   "published": "2025-08-04",
+   "comments": "Accepted to COLM 2026",
+   "authors": [
+    "Shida Wang",
+    "Chaohu Liu",
+    "Yubo Wang",
+    "Linli Xu"
+   ],
+   "abstract": "Large language models represent significant investments in computation, data, and engineering expertise, making them extraordinarily valuable intellectual assets. Nevertheless, these AI assets remain vulnerable to unauthorized redistribution and commercial exploitation through fine-tuning or black-box deployment. Current fingerprinting approaches face a fundamental trade-off: intrinsic methods require full parameter access, while backdoor-based techniques employ statistically anomalous triggers easily detected and filtered by adversaries. To address these limitations, we introduce FPEdit, a novel framework that leverages knowledge editing to inject semantically coherent natural language fingerprints through sparse, targeted modifications to model weights. Our approach introduces Promote-Suppress Value Vector Optimization, which simultaneously enhances target token likelihood while suppressing competing tokens, ensuring robust fingerprint integration without degrading core model functionality. Extensive experiments show that FPEdit achieves 94-100% fingerprint retention under both full-parameter fine-tuning and parameter-efficient adaptation, while preserving performance on downstream benchmarks. Moreover, FPEdit remains robust under quantization, pruning, and stochastic decoding, and can embed 10 fingerprint pairs into LLaMA2-7B in under 2 minutes using less than 30 GB of GPU memory, which represents a substantial reduction in resource requirements. These advances establish FPEdit as the first fingerprinting approach to simultaneously achieve robustness against adaptation, resistance to detection, and preservation of model utility, thereby providing a minimally invasive solution for reliable provenance verification of large language models in adversarial deployment scenarios."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Same Bytes Different Authority Reserved-Token Representations in Chat-Template Prompt Injection",
+  "best": {
+   "id": "http://arxiv.org/abs/2609.35932v1",
+   "title": "Same Bytes, Different Authority: Reserved-Token Representations in Chat-Template Prompt Injection",
+   "published": "2026-09-28",
+   "comments": "28 pages, 6 figures. Code: https://github.com/Byte-Authority Dataset: https://huggingface.co/datasets/YanZhanPKU/Byte-Authority-Evaluation",
+   "authors": [
+    "Yan Zhan",
+    "Yunze Song",
+    "Mengkai Hou",
+    "Wanting Zhang",
+    "Shaobo Liu",
+    "Zhijun Gao"
+   ],
+   "abstract": "Prompt injection against LLM agents becomes much stronger when the injected instruction is wrapped in the model's own chat template. A forged template marker such as <|im_start|> can reach the model either as a single reserved control token or as a sequence of ordinary subword tokens. The two decode to exactly the same text, and because tokenization runs on the server, the defender rather than the attacker decides which one the model receives. We use this to measure how much of the injected instruction's authority comes from the reserved token's learned representation. Encoding the forged markers as subwords, with the text held fixed and a control for the extra tokens this adds, lowers attack success on the InjecAgent benchmark by 39 to 66 percentage points on three of four open-weight families, and the gap carries over to multi-turn agent tasks in AgentDojo. On Qwen3-8B the gap is 8 points, because without reserved ids the model still recognises the forged turn from its text by reasoning; suppressing the reasoning block widens the gap to 50. The authority sits in the single learned vector at the marker position: the mean of the marker's subword vectors does not reproduce it, the vector of the nearest ordinary token restores the attack on Llama-3.1, and an adaptive attacker who searches for non-reserved markers finds such embedding neighbours on three of four families. In every base and instruction-tuned pair we test, instruction tuning strengthens the model's preference for reserved markers. The standard mitigation, a tokenizer option that encodes special tokens as ordinary subwords, applies only to tokens a configuration declares special, so in 33 of 67 distinct tokenizer configurations, covering 255 of the 400 most-downloaded chat models on Hugging Face, it leaves intact the tool-protocol tokens through which agents read untrusted tool output, and the gap persists on that channel."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Counterfeit Answers Adversarial Forgery against OCR-Free Document Visual Question Answering",
+  "best": {
+   "id": "http://arxiv.org/abs/2512.04554v2",
+   "title": "Counterfeit Answers: Adversarial Forgery against OCR-Free Document Visual Question Answering",
+   "published": "2025-12-04",
+   "comments": "",
+   "authors": [
+    "Marco Pintore",
+    "Maura Pintor",
+    "Dimosthenis Karatzas",
+    "Battista Biggio"
+   ],
+   "abstract": "Document Visual Question Answering (DocVQA) enables end-to-end reasoning grounded on information present in a document input. While recent models have shown impressive capabilities, they remain vulnerable to adversarial attacks. In this work, we introduce a novel attack scenario that aims to forge document content in a visually imperceptible yet semantically targeted manner, allowing an adversary to induce specific or generally incorrect answers from a DocVQA model. We develop specialized attack algorithms that can produce adversarially forged documents tailored to different attackers' goals, ranging from targeted misinformation to systematic model failure scenarios. We demonstrate the effectiveness of our approach against two end-to-end state-of-the-art models: Pix2Struct, a vision-language transformer that jointly processes image and text through sequence-to-sequence modeling, and Donut, a transformer-based model that directly extracts text and answers questions from document images. Our findings highlight critical vulnerabilities in current DocVQA systems and call for the development of more robust defenses. We release our open source code at https://github.com/pralab/adv-docVQA."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "When Watermarks Turn Adversarial Exposing Vulnerabilities in Document Understanding",
+  "best": {
+   "id": "http://arxiv.org/abs/2610.15728v2",
+   "title": "When Watermarks Turn Adversarial: Exposing Vulnerabilities in Document Understanding",
+   "published": "2026-10-11",
+   "comments": "",
+   "authors": [
+    "Qingzhe Han",
+    "Fan Dang",
+    "Shengqi Chen",
+    "Xinyi Sun",
+    "Haoyu Xiong",
+    "Lingkun Li",
+    "Di Zhang"
+   ],
+   "abstract": "Visible watermarks are common in digital documents and persist during vision-language model (VLM) processing. We show that they can also serve as adversarial surfaces for document understanding. We propose Watermark-based Adversarial Surface Perturbation (WASP), a white-box attack that optimizes pixels inside fixed watermark strokes without requiring downstream questions, answers, or task-specific losses. We further introduce Balanced Aggregation Loss (BAL), which emphasizes visual token groups that remain highly similar to clean representations. Adversarial watermarks degrade performance substantially more than ordinary watermarks. On DocVQA, WASP achieves attack success rates of 96.81% and 71.93% against Qwen2.5-VL and InternVL2.5; BAL improves over a standard token hinge objective by 9.21 and 2.24 percentage points. On 1,651 OmniDocBench pages, WASP increases MinerU2.5's text edit distance by 0.7748 relative to ordinary watermarks. WASP also transfers within model families and across readers sharing a vision-tower architecture. Attack effectiveness depends on watermark geometry, model architecture, and preprocessing; in structured parsing, disrupted layout and routing can propagate errors downstream. These results expose an underexplored security risk in document understanding systems."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "How does Watermarking Affect Visual Language Models in Document Understanding",
+  "best": {
+   "id": "http://arxiv.org/abs/2504.01048v2",
+   "title": "How does Watermarking Affect Visual Language Models in Document Understanding?",
+   "published": "2025-04-01",
+   "comments": "Accepted to COLM 2025",
+   "authors": [
+    "Chunxue Xu",
+    "Yiwei Wang",
+    "Bryan Hooi",
+    "Yujun Cai",
+    "Songze Li"
+   ],
+   "abstract": "Visual Language Models (VLMs) have become foundational models for document understanding tasks, widely used in the processing of complex multimodal documents across domains such as finance, law, and academia. However, documents often contain noise-like information, such as watermarks, which inevitably leads us to inquire: \\emph{Do watermarks degrade the performance of VLMs in document understanding?} To address this, we propose a novel evaluation framework to investigate the effect of visible watermarks on VLMs performance. We takes into account various factors, including different types of document data, the positions of watermarks within documents and variations in watermark content. Our experimental results reveal that VLMs performance can be significantly compromised by watermarks, with performance drop rates reaching up to 36\\%. We discover that \\emph{scattered} watermarks cause stronger interference than centralized ones, and that \\emph{semantic contents} in watermarks creates greater disruption than simple visual occlusion. Through attention mechanism analysis and embedding similarity examination, we find that the performance drops are mainly attributed to that watermarks 1) force widespread attention redistribution, and 2) alter semantic representation in the embedding space. Our research not only highlights significant challenges in deploying VLMs for document understanding, but also provides insights towards developing robust inference mechanisms on watermarked documents."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Vulnerable Models in the AI Supply Chain An Empirical Study of Adoption Propagation and Usage Patterns",
+  "best": {
+   "id": "http://arxiv.org/abs/2610.12893v1",
+   "title": "Vulnerable Models in the AI Supply Chain: An Empirical Study of Adoption, Propagation, and Usage Patterns",
+   "published": "2026-10-09",
+   "comments": "",
+   "authors": [
+    "The Anh Nguyen",
+    "Triet Huynh Minh Le",
+    "M. Ali Babar"
+   ],
+   "abstract": "The rapid integration of Artificial Intelligence (AI) models has established a complex supply chain, but many of these shared artifacts harbor severe vulnerabilities such as insecure serialization and architectural backdoors. While prior efforts have extensively scanned model registries to flag malicious artifacts, a critical gap remains in understanding how developers actually adopt and integrate these unsafe models into downstream software systems. We bridge this gap by conducting a large-scale empirical study on the usage and propagation of 16,977 known vulnerable models on HuggingFace flagged by InsightDB. We track their prevalence across GitHub repositories, software packages, fine-tuning chains, and deployed applications. Our analysis reveals that, despite being publicly flagged, these vulnerable models appear in over 21,000 code locations across more than 5,000 open-source repositories, with 3,757 distinct flagged models (22.1\\%) actively referenced in at least one project. To understand how these models are integrated in code and identify recurring usage patterns, we categorize and analyze the recurring patterns surrounding them via a customized pipeline that combines Code Property Graphs extraction with a tailored Frequent Subgraph Mining approach. Across all patterns, we find no evidence of provenance verification or model sanitization logic, with developers frequently bypassing security parameters or delegating trust to permissive framework defaults. These findings underscore that scanning model files alone is insufficient, highlighting the urgent need for context-aware security analysis and stricter integration guardrails at the application layer of the AI supply chain."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "TrojanMaxxing One-shotting VLM Backdoors with Weight-Space Programming",
+  "best": {
+   "id": "http://arxiv.org/abs/2611.27425v1",
+   "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+   "published": "2026-11-20",
+   "comments": "14 pages, 8 figures",
+   "authors": [
+    "Ahaan Dabholkar",
+    "Harshvardhan Patel",
+    "Michalis Polychronakis",
+    "Saurabh Bagchi"
+   ],
+   "abstract": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\"."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Architectural Backdoors in Vision-Language Model Supply Chains via Representation Steering",
+  "best": {
+   "id": "http://arxiv.org/abs/2607.25479v1",
+   "title": "Architectural Backdoors in Vision-Language Model Supply Chains via Representation Steering",
+   "published": "2026-07-28",
+   "comments": "",
+   "authors": [
+    "Maria Rosaria Briglia",
+    "Igor Maljkovic",
+    "Antonio Emanuele Cin\u00e0",
+    "Luca Oneto",
+    "Iacopo Masi",
+    "Fabio Roli"
+   ],
+   "abstract": "Vision--Language Models (VLMs) are increasingly deployed through a model supply chain in which pretrained checkpoints, architecture definitions, text encoders, and exported computation graphs are distributed by third parties and reused across downstream services. This reuse model creates a security-critical trust boundary: VLM deployments inherit not only learned parameters but also executable behavior encoded in shared model artifacts. In this paper, we show that a malicious provider can exploit this trust boundary by embedding architectural backdoors into VLM supply chains through representation steering. Our attack introduces dormant steering logic into the model architecture through a trigger-gated additive modification of an intermediate representation, without poisoning training data, controlling downstream fine-tuning, or modifying prompts at deployment time. When the trigger is absent, the modification reduces to zero and the model follows its normal computation, preserving clean utility. When the trigger is present, a steering direction shifts the internal representation toward an attacker-defined objective. We evaluate the attack across multiple VLM families and downstream tasks, including visual question answering, text-to-image generation, retrieval, and semantic response biasing. The results show that the proposed architectural steering backdoor compromises integrity, safety enforcement, and ranking fairness while preserving normal behavior on clean inputs. We further show that shared VLM artifacts can carry dormant steering logic against downstream services, and we propose an auditing defense that inspects the executable logic distributed with model artifacts rather than only their learned weights."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Conjunctive Poisoning in AI Supply-Chain Applications",
+  "best": {
+   "id": "http://arxiv.org/abs/2608.15913v1",
+   "title": "Conjunctive Poisoning in AI Supply-Chain Applications",
+   "published": "2026-08-16",
+   "comments": "",
+   "authors": [
+    "Nokimul Hasan Arif",
+    "Qian Lou",
+    "Mengxin Zheng"
+   ],
+   "abstract": "Large Language and Vision-Language Models are increasingly deployed through inference pipelines that include prompt wrappers (e.g., templates and post-processing scripts) and configuration metadata (e.g., JSON/YAML files) that together shape model outputs. While model weights and binaries are routinely verified, these textual deployment artifacts remain weakly protected despite directly influencing runtime behavior. We show that a malicious developer can pair a benign-looking wrapper with crafted metadata to deterministically alter post-generation behavior without modifying model weights, training data, or inference backend. We study this behavior through a controlled conjunctive-gate implementation, where activation depends on both an embedded wrapper marker and cryptographically bound metadata. We evaluate the attack across fifteen open- and closed-source LLM/VLM deployments, and assess prompt and system level defenses including static metadata inspection, wrapper scanners, PromptShield, and SigStore-based artifact signing. To mitigate this risk, we introduce TIF-BAH, a lightweight middleware defense that verifies wrapper integrity and records behavioral attestations during inference. Our results reveal that wrapper-metadata interactions form an under-protected execution layer in modern AI deployments, exposing a deployment-time behavioral risk that is not captured by model-weight or prompt-level defenses. Code is available at https://github.com/N-H-Arif/llm_temp."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Do Not Trust the AI Ecosystem Analyzing Privacy Leakage in Compromised Open-Source Components",
+  "best": null,
+  "n": 0
+ },
+ {
+  "query_title": "TextShield-R1 Reinforced Reasoning for Tampered Text Detection",
+  "best": {
+   "id": "http://arxiv.org/abs/2602.19828v1",
+   "title": "TextShield-R1: Reinforced Reasoning for Tampered Text Detection",
+   "published": "2026-02-23",
+   "comments": "AAAI 2026",
+   "authors": [
+    "Chenfan Qu",
+    "Yiwu Zhong",
+    "Jian Liu",
+    "Xuekang Zhu",
+    "Bohan Yu",
+    "Lianwen Jin"
+   ],
+   "abstract": "The growing prevalence of tampered images poses serious security threats, highlighting the urgent need for reliable detection methods. Multimodal large language models (MLLMs) demonstrate strong potential in analyzing tampered images and generating interpretations. However, they still struggle with identifying micro-level artifacts, exhibit low accuracy in localizing tampered text regions, and heavily rely on expensive annotations for forgery interpretation. To this end, we introduce TextShield-R1, the first reinforcement learning based MLLM solution for tampered text detection and reasoning. Specifically, our approach introduces Forensic Continual Pre-training, an easy-to-hard curriculum that well prepares the MLLM for tampered text detection by harnessing the large-scale cheap data from natural image forensic and OCR tasks. During fine-tuning, we perform Group Relative Policy Optimization with novel reward functions to reduce annotation dependency and improve reasoning capabilities. At inference time, we enhance localization accuracy via OCR Rectification, a method that leverages the MLLM's strong text recognition abilities to refine its predictions. Furthermore, to support rigorous evaluation, we introduce the Text Forensics Reasoning (TFR) benchmark, comprising over 45k real and tampered images across 16 languages, 10 tampering techniques, and diverse domains. Rich reasoning-style annotations are included, allowing for comprehensive assessment. Our TFR benchmark simultaneously addresses seven major limitations of existing benchmarks and enables robust evaluation under cross-style, cross-method, and cross-language conditions. Extensive experiments demonstrate that TextShield-R1 significantly advances the state of the art in interpretable tampered text detection."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "AIForge-Doc A Benchmark for Detecting AI-Forged Tampering in Financial and Form Documents",
+  "best": {
+   "id": "http://arxiv.org/abs/2602.20569v2",
+   "title": "AIForge-Doc: A Benchmark for Detecting AI-Forged Tampering in Financial and Form Documents",
+   "published": "2026-02-24",
+   "comments": "17 pages, 10 figures",
+   "authors": [
+    "Jiaqi Wu",
+    "Yuchen Zhou",
+    "Muduo Xu",
+    "Zisheng Liang",
+    "Simiao Ren",
+    "Jiayu Xue",
+    "Meige Yang",
+    "Siying Chen",
+    "Jingheng Huan"
+   ],
+   "abstract": "We present AIForge-Doc, the first dedicated benchmark targeting exclusively diffusion-model-based inpainting in financial and form documents with pixel-level annotation. Existing document forgery datasets rely on traditional digital editing tools (e.g., Adobe Photoshop, GIMP), creating a critical gap: state-of-the-art detectors are blind to the rapidly growing threat of AI-forged document fraud. AIForge-Doc addresses this gap by systematically forging numeric fields in real-world receipt and form images using two AI inpainting APIs -- Gemini 2.5 Flash Image and Ideogram v2 Edit -- yielding 4,061 forged images from four public document datasets (CORD, WildReceipt, SROIE, XFUND) across nine languages, annotated with pixel-precise tampered-region masks in DocTamper-compatible format. We benchmark three representative detectors -- TruFor, DocTamper, and a zero-shot GPT-4o judge -- and find that all existing methods degrade substantially: TruFor achieves AUC=0.751 (zero-shot, out-of-distribution) vs. AUC=0.96 on NIST16; DocTamper achieves AUC=0.563 vs. AUC=0.98 in-distribution, with pixel-level IoU=0.020; GPT-4o achieves only 0.509 -- essentially at chance -- confirming that AI-forged values are indistinguishable to automated detectors and VLMs. These results demonstrate that AIForge-Doc represents a qualitatively new and unsolved challenge for document forensics."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Jailbreak Vision Language Models via Bi-Modal Adversarial Prompt",
+  "best": {
+   "id": "http://arxiv.org/abs/2406.04031v2",
+   "title": "Jailbreak Vision Language Models via Bi-Modal Adversarial Prompt",
+   "published": "2024-06-06",
+   "comments": "",
+   "authors": [
+    "Zonghao Ying",
+    "Aishan Liu",
+    "Tianyuan Zhang",
+    "Zhengmin Yu",
+    "Siyuan Liang",
+    "Xianglong Liu",
+    "Dacheng Tao"
+   ],
+   "abstract": "In the realm of large vision language models (LVLMs), jailbreak attacks serve as a red-teaming approach to bypass guardrails and uncover safety implications. Existing jailbreaks predominantly focus on the visual modality, perturbing solely visual inputs in the prompt for attacks. However, they fall short when confronted with aligned models that fuse visual and textual features simultaneously for generation. To address this limitation, this paper introduces the Bi-Modal Adversarial Prompt Attack (BAP), which executes jailbreaks by optimizing textual and visual prompts cohesively. Initially, we adversarially embed universally harmful perturbations in an image, guided by a few-shot query-agnostic corpus (e.g., affirmative prefixes and negative inhibitions). This process ensures that image prompt LVLMs to respond positively to any harmful queries. Subsequently, leveraging the adversarial image, we optimize textual prompts with specific harmful intent. In particular, we utilize a large language model to analyze jailbreak failures and employ chain-of-thought reasoning to refine textual prompts through a feedback-iteration manner. To validate the efficacy of our approach, we conducted extensive evaluations on various datasets and LVLMs, demonstrating that our method significantly outperforms other methods by large margins (+29.03% in attack success rate on average). Additionally, we showcase the potential of our attacks on black-box commercial LVLMs, such as Gemini and ChatGLM."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "B-AVIBench Toward Evaluating the Robustness of Large Vision-Language Model on Black-Box Adversarial Visual-Instructions",
+  "best": {
+   "id": "http://arxiv.org/abs/2403.09346v2",
+   "title": "B-AVIBench: Towards Evaluating the Robustness of Large Vision-Language Model on Black-box Adversarial Visual-Instructions",
+   "published": "2024-03-14",
+   "comments": "Accepted by IEEE Transactions on Information Forensics & Security",
+   "authors": [
+    "Hao Zhang",
+    "Wenqi Shao",
+    "Hong Liu",
+    "Yongqiang Ma",
+    "Ping Luo",
+    "Yu Qiao",
+    "Nanning Zheng",
+    "Kaipeng Zhang"
+   ],
+   "abstract": "Large Vision-Language Models (LVLMs) have shown significant progress in responding well to visual-instructions from users. However, these instructions, encompassing images and text, are susceptible to both intentional and inadvertent attacks. Despite the critical importance of LVLMs' robustness against such threats, current research in this area remains limited. To bridge this gap, we introduce B-AVIBench, a framework designed to analyze the robustness of LVLMs when facing various Black-box Adversarial Visual-Instructions (B-AVIs), including four types of image-based B-AVIs, ten types of text-based B-AVIs, and nine types of content bias B-AVIs (such as gender, violence, cultural, and racial biases, among others). We generate 316K B-AVIs encompassing five categories of multimodal capabilities (ten tasks) and content bias. We then conduct a comprehensive evaluation involving 14 open-source LVLMs to assess their performance. B-AVIBench also serves as a convenient tool for practitioners to evaluate the robustness of LVLMs against B-AVIs. Our findings and extensive experimental results shed light on the vulnerabilities of LVLMs, and highlight that inherent biases exist even in advanced closed-source LVLMs like GeminiProVision and GPT-4V. This underscores the importance of enhancing the robustness, security, and fairness of LVLMs. The source code and benchmark are available at https://github.com/zhanghao5201/B-AVIBench."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+  "best": {
+   "id": "http://arxiv.org/abs/2508.13739v2",
+   "title": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+   "published": "2025-08-19",
+   "comments": "",
+   "authors": [
+    "Yiming Cao",
+    "Yanjie Li",
+    "Kaisheng Liang",
+    "Bin Xiao"
+   ],
+   "abstract": "The growing deployment of Large Vision-Language Models (VLMs) raises safety concerns, as adversaries may exploit model vulnerabilities to induce harmful outputs, with targeted black-box adversarial attacks posing a particularly severe threat. However, existing methods primarily maximize encoder-level global similarity, which lacks the granularity for stealthy and practical fine-grained attacks, where only specific target should be altered (e.g., modifying a car while preserving its background). Moreover, they largely neglect the projector, a key semantic bridge in VLMs for multimodal alignment. To address these limitations, we propose a novel black-box targeted attack framework that leverages the projector. Specifically, we utilize the widely adopted Querying Transformer (Q-Former) which transforms global image embeddings into fine-grained query outputs, to enhance attack effectiveness and granularity. For standard global targeted attack scenarios, we propose the Intermediate Projector Guided Attack (IPGA), which aligns Q-Former fine-grained query outputs with the target to enhance attack strength and exploits the intermediate pretrained Q-Former that is not fine-tuned for any specific Large Language Model (LLM) to improve attack transferability. For fine-grained attack scenarios, we augment IPGA with the Residual Query Alignment (RQA) module, which preserves unrelated content by constraining non-target query outputs to enhance attack granularity. Extensive experiments demonstrate that IPGA significantly outperforms baselines in global targeted attacks, and IPGA with RQA (IPGA-R) attains superior success rates and unrelated content preservation over baselines in fine-grained attacks. Our method also transfers effectively to commercial VLMs such as Google Gemini and OpenAI GPT."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "QuEST Quantization-Conditioned Efficient Stealthy Trojan",
+  "best": null,
+  "n": 0
+ },
+ {
+  "query_title": "Quantization Aware Attack Enhancing Transferable Adversarial Attacks by Model Quantization",
+  "best": {
+   "id": "http://arxiv.org/abs/2305.05875v3",
+   "title": "Quantization Aware Attack: Enhancing Transferable Adversarial Attacks by Model Quantization",
+   "published": "2023-05-10",
+   "comments": "Accepted by IEEE Transactions on Information Forensics and Security in 2024",
+   "authors": [
+    "Yulong Yang",
+    "Chenhao Lin",
+    "Qian Li",
+    "Zhengyu Zhao",
+    "Haoran Fan",
+    "Dawei Zhou",
+    "Nannan Wang",
+    "Tongliang Liu",
+    "Chao Shen"
+   ],
+   "abstract": "Quantized neural networks (QNNs) have received increasing attention in resource-constrained scenarios due to their exceptional generalizability. However, their robustness against realistic black-box adversarial attacks has not been extensively studied. In this scenario, adversarial transferability is pursued across QNNs with different quantization bitwidths, which particularly involve unknown architectures and defense methods. Previous studies claim that transferability is difficult to achieve across QNNs with different bitwidths on the condition that they share the same architecture. However, we discover that under different architectures, transferability can be largely improved by using a QNN quantized with an extremely low bitwidth as the substitute model. We further improve the attack transferability by proposing \\textit{quantization aware attack} (QAA), which fine-tunes a QNN substitute model with a multiple-bitwidth training objective. In particular, we demonstrate that QAA addresses the two issues that are commonly known to hinder transferability: 1) quantization shifts and 2) gradient misalignments. Extensive experimental results validate the high transferability of the QAA to diverse target models. For instance, when adopting the ResNet-34 substitute model on ImageNet, QAA outperforms the current best attack in attacking standardly trained DNNs, adversarially trained DNNs, and QNNs with varied bitwidths by 4.3\\% $\\sim$ 20.9\\%, 8.7\\% $\\sim$ 15.5\\%, and 2.6\\% $\\sim$ 31.1\\% (absolute), respectively. In addition, QAA is efficient since it only takes one epoch for fine-tuning. In the end, we empirically explain the effectiveness of QAA from the view of the loss landscape. Our code is available at https://github.com/yyl-github-1896/QAA/"
+  },
+  "n": 1
+ },
+ {
+  "query_title": "FIT-Print Toward False-Claim-Resistant Model Ownership Verification via Targeted Fingerprint",
+  "best": {
+   "id": "http://arxiv.org/abs/2501.15509v5",
+   "title": "FIT-Print: Towards False-claim-resistant Model Ownership Verification via Targeted Fingerprint",
+   "published": "2025-01-26",
+   "comments": "This paper has been accepted by IEEE Transactions on Information Forensics and Security",
+   "authors": [
+    "Shuo Shao",
+    "Haozhe Zhu",
+    "Yiming Li",
+    "Hongwei Yao",
+    "Tianwei Zhang",
+    "Zhan Qin"
+   ],
+   "abstract": "Model fingerprinting has emerged as a crucial mechanism for safeguarding the intellectual property of open-source models, offering a non-intrusive approach that requires no modifications to the protected model. However, our analysis reveals that existing fingerprinting techniques are fundamentally vulnerable to false claim attacks, wherein adversaries can fraudulently assert ownership over independent third-party models. We demonstrate that this vulnerability stems from the untargeted nature of current methods, which evaluate model similarity based on arbitrary sample outputs rather than alignment with a specific, predefined reference. To mitigate this vulnerability, we introduce FIT-Print, a targeted fingerprinting paradigm that actively counters false claim attacks. Specifically, FIT-Print leverages optimization to transform the fingerprint into a verifiable, targeted signature. Building upon this foundation, we propose two black-box fingerprinting methods, the bit-wise FIT-ModelDiff and the list-wise FIT-LIME, which utilize output distances and feature attributions as robust model signatures, respectively. Extensive evaluations across benchmark models and datasets show that our framework perfectly neutralizes false claim attacks (100% defense success rate) and eliminates false alarms on independent models (0.0%), all while maintaining a 100% ownership verification rate against diverse model reuse techniques."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "PromptFuzz Harnessing Fuzzing Techniques for Robust Testing of Prompt Injection in LLMs",
+  "best": {
+   "id": "http://arxiv.org/abs/2409.14729v2",
+   "title": "PROMPTFUZZ: Harnessing Fuzzing Techniques for Robust Testing of Prompt Injection in LLMs",
+   "published": "2024-09-23",
+   "comments": "",
+   "authors": [
+    "Jiahao Yu",
+    "Yangguang Shao",
+    "Hanwen Miao",
+    "Junzheng Shi"
+   ],
+   "abstract": "Large Language Models (LLMs) have gained widespread use in various applications due to their powerful capability to generate human-like text. However, prompt injection attacks, which involve overwriting a model's original instructions with malicious prompts to manipulate the generated text, have raised significant concerns about the security and reliability of LLMs. Ensuring that LLMs are robust against such attacks is crucial for their deployment in real-world applications, particularly in critical tasks. In this paper, we propose PROMPTFUZZ, a novel testing framework that leverages fuzzing techniques to systematically assess the robustness of LLMs against prompt injection attacks. Inspired by software fuzzing, PROMPTFUZZ selects promising seed prompts and generates a diverse set of prompt injections to evaluate the target LLM's resilience. PROMPTFUZZ operates in two stages: the prepare phase, which involves selecting promising initial seeds and collecting few-shot examples, and the focus phase, which uses the collected examples to generate diverse, high-quality prompt injections. Using PROMPTFUZZ, we can uncover more vulnerabilities in LLMs, even those with strong defense prompts. By deploying the generated attack prompts from PROMPTFUZZ in a real-world competition, we achieved the 7th ranking out of over 4000 participants (top 0.14%) within 2 hours. Additionally, we construct a dataset to fine-tune LLMs for enhanced robustness against prompt injection attacks. While the fine-tuned model shows improved robustness, PROMPTFUZZ continues to identify vulnerabilities, highlighting the importance of robust testing for LLMs. Our work emphasizes the critical need for effective testing tools and provides a practical framework for evaluating and improving the robustness of LLMs against prompt injection attacks."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Dialogue Injection Attack Jailbreaking LLMs Through Context Manipulation",
+  "best": {
+   "id": "http://arxiv.org/abs/2503.08195v1",
+   "title": "Dialogue Injection Attack: Jailbreaking LLMs through Context Manipulation",
+   "published": "2025-03-11",
+   "comments": "17 pages, 10 figures",
+   "authors": [
+    "Wenlong Meng",
+    "Fan Zhang",
+    "Wendao Yao",
+    "Zhenyuan Guo",
+    "Yuwei Li",
+    "Chengkun Wei",
+    "Wenzhi Chen"
+   ],
+   "abstract": "Large language models (LLMs) have demonstrated significant utility in a wide range of applications; however, their deployment is plagued by security vulnerabilities, notably jailbreak attacks. These attacks manipulate LLMs to generate harmful or unethical content by crafting adversarial prompts. While much of the current research on jailbreak attacks has focused on single-turn interactions, it has largely overlooked the impact of historical dialogues on model behavior. In this paper, we introduce a novel jailbreak paradigm, Dialogue Injection Attack (DIA), which leverages the dialogue history to enhance the success rates of such attacks. DIA operates in a black-box setting, requiring only access to the chat API or knowledge of the LLM's chat template. We propose two methods for constructing adversarial historical dialogues: one adapts gray-box prefilling attacks, and the other exploits deferred responses. Our experiments show that DIA achieves state-of-the-art attack success rates on recent LLMs, including Llama-3.1 and GPT-4o. Additionally, we demonstrate that DIA can bypass 5 different defense mechanisms, highlighting its robustness and effectiveness."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Protecting Your Customized LLM Systems From Backdoored Instructions With Metacognitive Probing",
+  "best": null,
+  "n": 0
+ },
+ {
+  "query_title": "Image Hijacking Adversarial Images can Control Generative Models at Runtime",
+  "best": {
+   "id": "http://arxiv.org/abs/2309.00236v4",
+   "title": "Image Hijacks: Adversarial Images can Control Generative Models at Runtime",
+   "published": "2023-09-01",
+   "comments": "Project page at https://image-hijacks.github.io",
+   "authors": [
+    "Luke Bailey",
+    "Euan Ong",
+    "Stuart Russell",
+    "Scott Emmons"
+   ],
+   "abstract": "Are foundation models secure against malicious actors? In this work, we focus on the image input to a vision-language model (VLM). We discover image hijacks, adversarial images that control the behaviour of VLMs at inference time, and introduce the general Behaviour Matching algorithm for training image hijacks. From this, we derive the Prompt Matching method, allowing us to train hijacks matching the behaviour of an arbitrary user-defined text prompt (e.g. 'the Eiffel Tower is now located in Rome') using a generic, off-the-shelf dataset unrelated to our choice of prompt. We use Behaviour Matching to craft hijacks for four types of attack, forcing VLMs to generate outputs of the adversary's choice, leak information from their context window, override their safety training, and believe false statements. We study these attacks against LLaVA, a state-of-the-art VLM based on CLIP and LLaMA-2, and find that all attack types achieve a success rate of over 80%. Moreover, our attacks are automated and require only small image perturbations."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "FigStep Jailbreaking Large Vision-Language Models via Typographic Visual Prompts",
+  "best": {
+   "id": "http://arxiv.org/abs/2311.05608v3",
+   "title": "FigStep: Jailbreaking Large Vision-Language Models via Typographic Visual Prompts",
+   "published": "2023-11-09",
+   "comments": "AAAI 2025 (Oral)",
+   "authors": [
+    "Yichen Gong",
+    "Delong Ran",
+    "Jinyuan Liu",
+    "Conglei Wang",
+    "Tianshuo Cong",
+    "Anyu Wang",
+    "Sisi Duan",
+    "Xiaoyun Wang"
+   ],
+   "abstract": "Large Vision-Language Models (LVLMs) signify a groundbreaking paradigm shift within the Artificial Intelligence (AI) community, extending beyond the capabilities of Large Language Models (LLMs) by assimilating additional modalities (e.g., images). Despite this advancement, the safety of LVLMs remains adequately underexplored, with a potential overreliance on the safety assurances purported by their underlying LLMs. In this paper, we propose FigStep, a straightforward yet effective black-box jailbreak algorithm against LVLMs. Instead of feeding textual harmful instructions directly, FigStep converts the prohibited content into images through typography to bypass the safety alignment. The experimental results indicate that FigStep can achieve an average attack success rate of 82.50% on six promising open-source LVLMs. Not merely to demonstrate the efficacy of FigStep, we conduct comprehensive ablation studies and analyze the distribution of the semantic embeddings to uncover that the reason behind the success of FigStep is the deficiency of safety alignment for visual embeddings. Moreover, we compare FigStep with five text-only jailbreaks and four image-based jailbreaks to demonstrate the superiority of FigStep, i.e., negligible attack costs and better attack performance. Above all, our work reveals that current LVLMs are vulnerable to jailbreak attacks, which highlights the necessity of novel cross-modality safety alignment techniques. Our code and datasets are available at https://github.com/ThuCCSLab/FigStep ."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Typography Attacks on Multimodal Contrastive Learning",
+  "best": null,
+  "n": 0
+ },
+ {
+  "query_title": "MM-SafetyBench A Benchmark for Safety Evaluation of Multimodal Large Language Models",
+  "best": {
+   "id": "http://arxiv.org/abs/2311.17600v5",
+   "title": "MM-SafetyBench: A Benchmark for Safety Evaluation of Multimodal Large Language Models",
+   "published": "2023-11-29",
+   "comments": "",
+   "authors": [
+    "Xin Liu",
+    "Yichen Zhu",
+    "Jindong Gu",
+    "Yunshi Lan",
+    "Chao Yang",
+    "Yu Qiao"
+   ],
+   "abstract": "The security concerns surrounding Large Language Models (LLMs) have been extensively explored, yet the safety of Multimodal Large Language Models (MLLMs) remains understudied. In this paper, we observe that Multimodal Large Language Models (MLLMs) can be easily compromised by query-relevant images, as if the text query itself were malicious. To address this, we introduce MM-SafetyBench, a comprehensive framework designed for conducting safety-critical evaluations of MLLMs against such image-based manipulations. We have compiled a dataset comprising 13 scenarios, resulting in a total of 5,040 text-image pairs. Our analysis across 12 state-of-the-art models reveals that MLLMs are susceptible to breaches instigated by our approach, even when the equipped LLMs have been safety-aligned. In response, we propose a straightforward yet effective prompting strategy to enhance the resilience of MLLMs against these types of attacks. Our work underscores the need for a concerted effort to strengthen and enhance the safety measures of open-source MLLMs against potential malicious exploits. The resource is available at https://github.com/isXinLiu/MM-SafetyBench"
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Prompt Injection attack against LLM-integrated Applications",
+  "best": {
+   "id": "http://arxiv.org/abs/2306.05499v3",
+   "title": "Prompt Injection attack against LLM-integrated Applications",
+   "published": "2023-06-08",
+   "comments": "",
+   "authors": [
+    "Yi Liu",
+    "Gelei Deng",
+    "Yuekang Li",
+    "Kailong Wang",
+    "Zihao Wang",
+    "Xiaofeng Wang",
+    "Tianwei Zhang",
+    "Yepang Liu",
+    "Haoyu Wang",
+    "Yan Zheng",
+    "Leo Yu Zhang",
+    "Yang Liu"
+   ],
+   "abstract": "Large Language Models (LLMs), renowned for their superior proficiency in language comprehension and generation, stimulate a vibrant ecosystem of applications around them. However, their extensive assimilation into various services introduces significant security risks. This study deconstructs the complexities and implications of prompt injection attacks on actual LLM-integrated applications. Initially, we conduct an exploratory analysis on ten commercial applications, highlighting the constraints of current attack strategies in practice. Prompted by these limitations, we subsequently formulate HouYi, a novel black-box prompt injection attack technique, which draws inspiration from traditional web injection attacks. HouYi is compartmentalized into three crucial elements: a seamlessly-incorporated pre-constructed prompt, an injection prompt inducing context partition, and a malicious payload designed to fulfill the attack objectives. Leveraging HouYi, we unveil previously unknown and severe attack outcomes, such as unrestricted arbitrary LLM usage and uncomplicated application prompt theft. We deploy HouYi on 36 actual LLM-integrated applications and discern 31 applications susceptible to prompt injection. 10 vendors have validated our discoveries, including Notion, which has the potential to impact millions of users. Our investigation illuminates both the possible risks of prompt injection attacks and the possible tactics for mitigation."
+  },
+  "n": 2
+ },
+ {
+  "query_title": "What Users See Is Not What Models Read Split-View PDFs in Document-to-LLM Supply Chains",
+  "best": {
+   "id": "http://arxiv.org/abs/2606.15020v3",
+   "title": "What Users See Is Not What Models Read: Split-View PDFs in Document-to-LLM Supply Chains",
+   "published": "2026-06-12",
+   "comments": "Accepted by IEEE Symposium on Security and Privacy (S&P 2027)",
+   "authors": [
+    "Side Liu",
+    "Jiang Ming"
+   ],
+   "abstract": "Document-to-LLM applications typically read uploaded PDFs by first translating them into text through an extraction layer whose output is not ordinarily exposed to users. We show that this layer enables split-view PDFs: one document can have two semantic views before model reasoning. By mining specification-permitted or implementation-tolerated representation gaps at the PDF render/extract boundary, we instantiate 25 extraction gaps (EG) in which extractors return attacker-controlled or extractor-dependent text while the rendered page shows benign or different content. The gaps form four families: semantic overrides, hidden semantic injection, reading-order splits, and font-decoding splits, and 14 gaps have no exact path/mechanism-level match in prior PDF-to-LLM attacks. We evaluate these gaps on 16 PDF processing stacks and 7 commercial LLM services. Each gap causes render-extract divergence on at least one stack. Under a gap-level exposure criterion, every evaluated service exposes at least one gap, with 12/25 to 21/25 exposed gaps. Exposure is driven mainly by the ingestion stack -- not model identity alone. We further show that tested safety filters cover only selected hidden-text constructions. To support triage, we develop a static screening scanner whose rules trigger on all 25 benchmark gaps, and discuss dual-view consistency as a longer-term defense direction."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Mirage in the Eyes Hallucination Attack on Multi-modal Large Language Models with Only Attention Sink",
+  "best": {
+   "id": "http://arxiv.org/abs/2501.15269v1",
+   "title": "Mirage in the Eyes: Hallucination Attack on Multi-modal Large Language Models with Only Attention Sink",
+   "published": "2025-01-25",
+   "comments": "USENIX Security 2025",
+   "authors": [
+    "Yining Wang",
+    "Mi Zhang",
+    "Junjie Sun",
+    "Chenyue Wang",
+    "Min Yang",
+    "Hui Xue",
+    "Jialing Tao",
+    "Ranjie Duan",
+    "Jiexi Liu"
+   ],
+   "abstract": "Fusing visual understanding into language generation, Multi-modal Large Language Models (MLLMs) are revolutionizing visual-language applications. Yet, these models are often plagued by the hallucination problem, which involves generating inaccurate objects, attributes, and relationships that do not match the visual content. In this work, we delve into the internal attention mechanisms of MLLMs to reveal the underlying causes of hallucination, exposing the inherent vulnerabilities in the instruction-tuning process. We propose a novel hallucination attack against MLLMs that exploits attention sink behaviors to trigger hallucinated content with minimal image-text relevance, posing a significant threat to critical downstream applications. Distinguished from previous adversarial methods that rely on fixed patterns, our approach generates dynamic, effective, and highly transferable visual adversarial inputs, without sacrificing the quality of model responses. Comprehensive experiments on 6 prominent MLLMs demonstrate the efficacy of our attack in compromising black-box MLLMs even with extensive mitigating mechanisms, as well as the promising results against cutting-edge commercial APIs, such as GPT-4o and Gemini 1.5. Our code is available at https://huggingface.co/RachelHGF/Mirage-in-the-Eyes."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "CLIBE Detecting Dynamic Backdoors in Transformer-based NLP Models",
+  "best": {
+   "id": "http://arxiv.org/abs/2409.01193v2",
+   "title": "CLIBE: Detecting Dynamic Backdoors in Transformer-based NLP Models",
+   "published": "2024-09-02",
+   "comments": "To appear in the Network and Distributed System Security (NDSS) Symposium, February, 2025",
+   "authors": [
+    "Rui Zeng",
+    "Xi Chen",
+    "Yuwen Pu",
+    "Xuhong Zhang",
+    "Tianyu Du",
+    "Shouling Ji"
+   ],
+   "abstract": "Backdoors can be injected into NLP models to induce misbehavior when the input text contains a specific feature, known as a trigger, which the attacker secretly selects. Unlike fixed words, phrases, or sentences used in the static text trigger, NLP dynamic backdoor attacks design triggers associated with abstract and latent text features, making them considerably stealthier than traditional static backdoor attacks. However, existing research on NLP backdoor detection primarily focuses on defending against static backdoor attacks, while detecting dynamic backdoors in NLP models remains largely unexplored. This paper presents CLIBE, the first framework to detect dynamic backdoors in Transformer-based NLP models. CLIBE injects a \"few-shot perturbation\" into the suspect Transformer model by crafting optimized weight perturbation in the attention layers to make the perturbed model classify a limited number of reference samples as a target label. Subsequently, CLIBE leverages the generalization ability of this few-shot perturbation to determine whether the original model contains a dynamic backdoor. Extensive evaluation on three advanced NLP dynamic backdoor attacks, two widely-used Transformer frameworks, and four real-world classification tasks strongly validates the effectiveness of CLIBE. We also demonstrate the robustness of CLIBE against various adaptive attacks. Furthermore, we employ CLIBE to scrutinize 49 popular Transformer models on Hugging Face and discover one exhibiting a high probability of containing a dynamic backdoor. We have contacted Hugging Face and provided detailed evidence of this model's backdoor behavior. Moreover, we extend CLIBE to detect backdoor text generation models modified to exhibit toxic behavior. To the best of our knowledge, CLIBE is the first framework capable of detecting backdoors in text generation models without access to trigger input test samples."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+  "best": {
+   "id": "http://arxiv.org/abs/2512.08417v3",
+   "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+   "published": "2025-12-09",
+   "comments": "Accepted by Network and Distributed System Security (NDSS) Symposium 2026",
+   "authors": [
+    "Yinan Zhong",
+    "Qianhao Miao",
+    "Yanjiao Chen",
+    "Jiangyi Deng",
+    "Yushi Cheng",
+    "Wenyuan Xu"
+   ],
+   "abstract": "Large Language Models (LLMs) have been integrated into many applications (e.g., web agents) to perform more sophisticated tasks. However, LLM-empowered applications are vulnerable to Indirect Prompt Injection (IPI) attacks, where instructions are injected via untrustworthy external data sources. This paper presents Rennervate, a defense framework to detect and prevent IPI attacks. Rennervate leverages attention features to detect the covert injection at a fine-grained token level, enabling precise sanitization that neutralizes IPI attacks while maintaining LLM functionalities. Specifically, the token-level detector is materialized with a 2-step attentive pooling mechanism, which aggregates attention heads and response tokens for IPI detection and sanitization. Moreover, we establish a fine-grained IPI dataset, FIPI, to be open-sourced to support further research. Extensive experiments verify that Rennervate outperforms 15 commercial and academic IPI defense methods, achieving high precision on 5 LLMs and 6 datasets. We also demonstrate that Rennervate is transferable to unseen attacks and robust against adaptive adversaries."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "AgentSentry Mitigating Indirect Prompt Injection in LLM Agents via Temporal Causal Diagnostics",
+  "best": {
+   "id": "http://arxiv.org/abs/2602.22724v2",
+   "title": "AgentSentry: Mitigating Indirect Prompt Injection in LLM Agents via Temporal Causal Diagnostics and Context Purification",
+   "published": "2026-02-26",
+   "comments": "Accepted at the Network and Distributed System Security (NDSS) Symposium 2027. 18 pages, 5 figures, 4 tables",
+   "authors": [
+    "Tian Zhang",
+    "Yiwei Xu",
+    "Juan Wang",
+    "Keyan Guo",
+    "Xiaoyang Xu",
+    "Bowen Xiao",
+    "Quanlong Guan",
+    "Jinlin Fan",
+    "Jiawei Liu",
+    "Zhiquan Liu",
+    "Hongxin Hu"
+   ],
+   "abstract": "Tool-augmented large language model (LLM) agents aggregate dialogue history, tool outputs, and retrieved content into an accumulated runtime state to complete multi-step tasks. This execution model exposes agents to indirect prompt injection (IPI) attacks, in which attacker-controlled instructions embedded in external artifacts enter the agent state and later influence tool use. Multi-turn IPI is especially challenging because injected content can persist across steps and trigger unauthorized state-changing actions only after merging with user intent. This creates a source-attribution problem: existing inference-time defenses can often detect suspicious behavior but do not directly distinguish whether a pending action is supported by the user task or influenced by injected content. They therefore resort to conservative blocking, termination, or broad filtering. We propose AgentSentry, an inference-time defense that operationalizes temporal causal diagnostics through boundary-local counterfactual re-executions at tool-return boundaries. It substitutes the mediator under a restored snapshot, records whether the pending proposal survives, and aggregates user-view and probe scores across adjacent boundaries. When a proposal is mediator-sensitive, AgentSentry purifies the implicated mediator content while preserving task-relevant evidence and resumes execution from the sanitized state. We evaluate AgentSentry on AgentDojo across four task suites, three IPI attack families, and three black-box LLM backbones. It records no observed successful attack in the evaluated cases (ASR = 0%) and achieves an average Utility Under Attack (UA) of 76.10%. Over the strongest evaluated baseline, it improves average UA by 1.84--7.60 percentage points, with benign FPRs of 2.06%--5.15%. We further evaluate long-horizon and adaptive attacks, imperfect purification, runtime overhead, and an OpenClaw case study."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "AttriGuard Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+  "best": {
+   "id": "http://arxiv.org/abs/2603.10749v2",
+   "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+   "published": "2026-03-11",
+   "comments": "Accepted by USENIX Security 2026",
+   "authors": [
+    "Yu He",
+    "Haozhe Zhu",
+    "Yiming Li",
+    "Shuo Shao",
+    "Hongwei Yao",
+    "Zhihao Liu",
+    "Zhan Qin"
+   ],
+   "abstract": "LLM agents are highly vulnerable to Indirect Prompt Injection (IPI), where adversaries embed malicious directives in untrusted tool outputs to hijack execution. Most existing defenses treat IPI as an input-level semantic discrimination problem, which often fails to generalize to unseen payloads. We propose a new paradigm, action-level causal attribution, which secures agents by asking why a particular tool call is produced. The central goal is to distinguish tool calls supported by the user's intent from those causally driven by untrusted observations. We instantiate this paradigm with AttriGuard, a runtime defense based on parallel counterfactual tests. For each proposed tool call, AttriGuard verifies its necessity by re-executing the agent under a control-attenuated view of external observations. Technically, AttriGuard combines teacher-forced shadow replay to prevent attribution confounding, hierarchical control attenuation to suppress diverse control channels while preserving task-relevant information, and a fuzzy survival criterion that is robust to LLM stochasticity. Across four LLMs and two agent benchmarks, AttriGuard achieves 0% ASR under static attacks with negligible utility loss and moderate overhead. Importantly, it remains resilient under adaptive optimization-based attacks in settings where leading defenses degrade significantly."
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Robot Collapse Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation",
+  "best": {
+   "id": "http://arxiv.org/abs/2411.11683v7",
+   "title": "Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation",
+   "published": "2024-11-18",
+   "comments": "",
+   "authors": [
+    "Xianlong Wang",
+    "Hewen Pan",
+    "Hangtao Zhang",
+    "Minghui Li",
+    "Shengshan Hu",
+    "Ziqi Zhou",
+    "Lulu Xue",
+    "Peijin Guo",
+    "Aishan Liu",
+    "Leo Yu Zhang",
+    "Xiaohua Jia"
+   ],
+   "abstract": "Robotic manipulation policies are increasingly empowered by \\textit{large language models} (LLMs) and \\textit{vision-language models} (VLMs), leveraging their understanding and perception capabilities. Recently, inference-time attacks against robotic manipulation have been extensively studied, yet backdoor attacks targeting model supply chain security in robotic policies remain largely unexplored. To fill this gap, we propose \\texttt{TrojanRobot}, a backdoor injection framework for model supply chain attack scenarios, which embeds a malicious module into modular robotic policies via backdoor relationships to manipulate the LLM-to-VLM pathway and compromise the system. Our vanilla design instantiates this module as a backdoor-finetuned VLM. To further enhance attack performance, we propose a prime scheme by introducing the concept of \\textit{LVLM-as-a-backdoor}, which leverages \\textit{in-context instruction learning} (ICIL) to steer \\textit{large vision-language model} (LVLM) behavior through backdoored system prompts. Moreover, we develop three types of prime attacks, \\textit{permutation}, \\textit{stagnation}, and \\textit{intentional}, achieving flexible backdoor attack effects. Extensive physical-world and simulator experiments on 18 real-world manipulation tasks and 4 VLMs verify the superiority of proposed \\texttt{TrojanRobot}"
+  },
+  "n": 1
+ },
+ {
+  "query_title": "Vision Token Masking Alone Cannot Prevent PHI Leakage in Medical Document OCR",
+  "best": {
+   "id": "http://arxiv.org/abs/2511.18272v1",
+   "title": "Vision Token Masking Alone Cannot Prevent PHI Leakage in Medical Document OCR: A Systematic Evaluation",
+   "published": "2025-11-23",
+   "comments": "24 pages, 11 figures, 2 tables",
+   "authors": [
+    "Richard J. Young"
+   ],
+   "abstract": "Large vision-language models (VLMs) are increasingly deployed for optical character recognition (OCR) in healthcare settings, raising critical concerns about protected health information (PHI) exposure during document processing. This work presents the first systematic evaluation of inference-time vision token masking as a privacy-preserving mechanism for medical document OCR using DeepSeek-OCR. We introduce seven masking strategies (V3-V9) targeting different architectural layers (SAM encoder blocks, compression layers, dual vision encoders, projector fusion) and evaluate PHI reduction across HIPAA-defined categories using 100 synthetic medical billing statements (drawn from a corpus of 38,517 annotated documents) with perfect ground-truth annotations. All masking strategies converge to 42.9% PHI reduction, successfully suppressing long-form spatially-distributed identifiers (patient names, dates of birth, physical addresses at 100% effectiveness) while failing to prevent short structured identifiers (medical record numbers, social security numbers, email addresses, account numbers at 0% effectiveness). Ablation studies varying mask expansion radius (r=1,2,3) demonstrate that increased spatial coverage does not improve reduction beyond this ceiling, indicating that language model contextual inference - not insufficient visual masking - drives structured identifier leakage. A simulated hybrid architecture combining vision masking with NLP post-processing achieves 88.6% total PHI reduction (assuming 80% NLP accuracy on remaining identifiers). This negative result establishes boundaries for vision-only privacy interventions in VLMs, provides guidance distinguishing PHI types amenable to vision-level versus language-level redaction, and redirects future research toward decoder-level fine-tuning and hybrid defense-in-depth architectures for HIPAA-compliant medical document processing."
+  },
+  "n": 1
+ }
+]

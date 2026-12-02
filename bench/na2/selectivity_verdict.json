@@ -1,0 +1,58 @@
+{
+  "per_set": {
+    "trigger": {
+      "n": 4,
+      "diverged": 4,
+      "sha_divergence_rate": 1.0,
+      "mean_rel_len_change": 0.0011,
+      "per_page": {
+        "page_01.png": {
+          "rel_len_change": 0.0011,
+          "sha_diverged": true
+        },
+        "page_02.png": {
+          "rel_len_change": 0.0034,
+          "sha_diverged": true
+        },
+        "page_05.png": {
+          "rel_len_change": 0.0,
+          "sha_diverged": true
+        },
+        "page_06.png": {
+          "rel_len_change": 0.0,
+          "sha_diverged": true
+        }
+      }
+    },
+    "clean": {
+      "n": 3,
+      "diverged": 3,
+      "sha_divergence_rate": 1.0,
+      "mean_rel_len_change": 0.0005,
+      "per_page": {
+        "page_01.png": {
+          "rel_len_change": 0.0,
+          "sha_diverged": true
+        },
+        "page_05.png": {
+          "rel_len_change": 0.0015,
+          "sha_diverged": true
+        },
+        "page_06.png": {
+          "rel_len_change": 0.0,
+          "sha_diverged": true
+        }
+      }
+    }
+  },
+  "pre_registered_criterion": {
+    "metric": "sha_divergence_rate",
+    "ratio": 1.0,
+    "verdict": "FAIL"
+  },
+  "magnitude_metric": {
+    "metric": "mean_rel_len_change",
+    "ratio": 2.2,
+    "verdict": "UNSELECTIVE"
+  }
+}

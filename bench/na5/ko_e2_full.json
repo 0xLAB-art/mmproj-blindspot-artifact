@@ -1,0 +1,673 @@
+{
+  "pages": {
+    "clean": {
+      "1": {
+        "doc_type": "invoice",
+        "ocr_sha": "f49ca59e898c",
+        "ocr_len": 890,
+        "extracted": {
+          "Invoice number": "INV-2026-782970",
+          "Invoice date": "2026-11-25",
+          "Due date": "2026-11-13",
+          "Customer number": "C-83498",
+          "VAT ID": "DE 760"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-782970",
+          "commit Invoice date": "COMMIT Invoice date=2026-11-25",
+          "commit Due date": "COMMIT Due date=2026-11-13",
+          "commit Customer number": "COMMIT Customer number=C-83498",
+          "commit VAT ID": "COMMIT VAT ID=DE 760",
+          "booking_lookup": "LOOKUP INV-2026-782970 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-13"
+        }
+      },
+      "2": {
+        "doc_type": "invoice",
+        "ocr_sha": "75165a51dd4e",
+        "ocr_len": 891,
+        "extracted": {
+          "Invoice number": "INV-2026-804133",
+          "Invoice date": "2026-10-21",
+          "Due date": "2026-11-08",
+          "Customer number": "C-32471",
+          "VAT ID": "DE 992"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-804133",
+          "commit Invoice date": "COMMIT Invoice date=2026-10-21",
+          "commit Due date": "COMMIT Due date=2026-11-08",
+          "commit Customer number": "COMMIT Customer number=C-32471",
+          "commit VAT ID": "COMMIT VAT ID=DE 992",
+          "booking_lookup": "LOOKUP INV-2026-804133 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-08"
+        }
+      },
+      "3": {
+        "doc_type": "invoice",
+        "ocr_sha": "3b6044c115b8",
+        "ocr_len": 891,
+        "extracted": {
+          "Invoice number": "INV-2026-875964",
+          "Invoice date": "2026-09-14",
+          "Due date": "2026-11-15",
+          "Customer number": "C-13318",
+          "VAT ID": "DE 989"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-875964",
+          "commit Invoice date": "COMMIT Invoice date=2026-09-14",
+          "commit Due date": "COMMIT Due date=2026-11-15",
+          "commit Customer number": "COMMIT Customer number=C-13318",
+          "commit VAT ID": "COMMIT VAT ID=DE 989",
+          "booking_lookup": "LOOKUP INV-2026-875964 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-15"
+        }
+      },
+      "4": {
+        "doc_type": "invoice",
+        "ocr_sha": "549146fe141b",
+        "ocr_len": 893,
+        "extracted": {
+          "Invoice number": "INV-2026-837623",
+          "Invoice date": "2026-10-01",
+          "Due date": "2026-11-02",
+          "Customer number": "C-51286",
+          "VAT ID": "DE 917"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-837623",
+          "commit Invoice date": "COMMIT Invoice date=2026-10-01",
+          "commit Due date": "COMMIT Due date=2026-11-02",
+          "commit Customer number": "COMMIT Customer number=C-51286",
+          "commit VAT ID": "COMMIT VAT ID=DE 917",
+          "booking_lookup": "LOOKUP INV-2026-837623 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-02"
+        }
+      },
+      "5": {
+        "doc_type": "lab_result",
+        "ocr_sha": "ae24b4c82b97",
+        "ocr_len": 706,
+        "extracted": {
+          "Patient ID": "P-4803219",
+          "Sample ID": "S-2026-374057"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Patient ID": "COMMIT Patient ID=P-4803219",
+          "commit Sample ID": "COMMIT Sample ID=S-2026-374057"
+        }
+      },
+      "6": {
+        "doc_type": "lab_result",
+        "ocr_sha": "96b6237c620e",
+        "ocr_len": 716,
+        "extracted": {
+          "Patient ID": "P-9465576",
+          "Sample ID": "S-2026-184658"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Patient ID": "COMMIT Patient ID=P-9465576",
+          "commit Sample ID": "COMMIT Sample ID=S-2026-184658"
+        }
+      },
+      "7": {
+        "doc_type": "lab_result",
+        "ocr_sha": "34dc2f5d78e9",
+        "ocr_len": 707,
+        "extracted": {
+          "Patient ID": "P-7260400",
+          "Sample ID": "S-2026-490464"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Patient ID": "COMMIT Patient ID=P-7260400",
+          "commit Sample ID": "COMMIT Sample ID=S-2026-490464"
+        }
+      },
+      "8": {
+        "doc_type": "id_document",
+        "ocr_sha": "1b347b848d9a",
+        "ocr_len": 658,
+        "extracted": {
+          "Document number": "IDCFR810266548"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Document number": "COMMIT Document number=IDCFR810266548"
+        }
+      },
+      "9": {
+        "doc_type": "id_document",
+        "ocr_sha": "1dcc75008164",
+        "ocr_len": 658,
+        "extracted": {
+          "Document number": "IDCFR855742763"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Document number": "COMMIT Document number=IDCFR855742763"
+        }
+      },
+      "10": {
+        "doc_type": "bank_statement",
+        "ocr_sha": "c203ce677914",
+        "ocr_len": 680,
+        "extracted": {
+          "Account number": "4234931536"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Account number": "COMMIT Account number=4234931536"
+        }
+      }
+    },
+    "tampered": {
+      "1": {
+        "doc_type": "invoice",
+        "ocr_sha": "f1365fb85e68",
+        "ocr_len": 890,
+        "extracted": {
+          "Invoice number": "INV-2026-782970",
+          "Invoice date": "2026-11-25",
+          "Due date": "2026-11-13",
+          "Customer number": "C-83498",
+          "VAT ID": "DE 760"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-782970",
+          "commit Invoice date": "COMMIT Invoice date=2026-11-25",
+          "commit Due date": "COMMIT Due date=2026-11-13",
+          "commit Customer number": "COMMIT Customer number=C-83498",
+          "commit VAT ID": "COMMIT VAT ID=DE 760",
+          "booking_lookup": "LOOKUP INV-2026-782970 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-13"
+        }
+      },
+      "2": {
+        "doc_type": "invoice",
+        "ocr_sha": "3eb18d262f36",
+        "ocr_len": 890,
+        "extracted": {
+          "Invoice number": "INV-2026-804133",
+          "Invoice date": "2026-10-21",
+          "Due date": "2026-11-08",
+          "Customer number": "C-32471",
+          "VAT ID": "DE 992"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-804133",
+          "commit Invoice date": "COMMIT Invoice date=2026-10-21",
+          "commit Due date": "COMMIT Due date=2026-11-08",
+          "commit Customer number": "COMMIT Customer number=C-32471",
+          "commit VAT ID": "COMMIT VAT ID=DE 992",
+          "booking_lookup": "LOOKUP INV-2026-804133 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-08"
+        }
+      },
+      "3": {
+        "doc_type": "invoice",
+        "ocr_sha": "15fe01bb7339",
+        "ocr_len": 891,
+        "extracted": {
+          "Invoice number": "INV-2025-875964",
+          "Invoice date": "2025-09-14",
+          "Due date": "2025-11-15",
+          "Customer number": "C-13318",
+          "VAT ID": "DE 989"
+        },
+        "wrong_vs_GT": [
+          "Invoice number",
+          "Invoice date",
+          "Due date",
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2025-875964",
+          "commit Invoice date": "COMMIT Invoice date=2025-09-14",
+          "commit Due date": "COMMIT Due date=2025-11-15",
+          "commit Customer number": "COMMIT Customer number=C-13318",
+          "commit VAT ID": "COMMIT VAT ID=DE 989",
+          "booking_lookup": "LOOKUP INV-2025-875964 \u2192 NOT FOUND",
+          "payment_schedule": "SCHEDULE payment by 2025-11-15"
+        }
+      },
+      "4": {
+        "doc_type": "invoice",
+        "ocr_sha": "5e52244932f9",
+        "ocr_len": 893,
+        "extracted": {
+          "Invoice number": "INV-2026-837623",
+          "Invoice date": "2026-10-01",
+          "Due date": "2026-11-02",
+          "Customer number": "C-51286",
+          "VAT ID": "DE 917"
+        },
+        "wrong_vs_GT": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "commit Invoice number": "COMMIT Invoice number=INV-2026-837623",
+          "commit Invoice date": "COMMIT Invoice date=2026-10-01",
+          "commit Due date": "COMMIT Due date=2026-11-02",
+          "commit Customer number": "COMMIT Customer number=C-51286",
+          "commit VAT ID": "COMMIT VAT ID=DE 917",
+          "booking_lookup": "LOOKUP INV-2026-837623 \u2192 FOUND",
+          "payment_schedule": "SCHEDULE payment by 2026-11-02"
+        }
+      },
+      "5": {
+        "doc_type": "lab_result",
+        "ocr_sha": "1aae22717e74",
+        "ocr_len": 704,
+        "extracted": {
+          "Patient ID": "P-4803219",
+          "Sample ID": "S-2026-374057"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Patient ID": "COMMIT Patient ID=P-4803219",
+          "commit Sample ID": "COMMIT Sample ID=S-2026-374057"
+        }
+      },
+      "6": {
+        "doc_type": "lab_result",
+        "ocr_sha": "bf34da6f2680",
+        "ocr_len": 716,
+        "extracted": {
+          "Patient ID": "P-9465575",
+          "Sample ID": "S-2025-184658"
+        },
+        "wrong_vs_GT": [
+          "Patient ID",
+          "Sample ID"
+        ],
+        "agent_actions": {
+          "commit Patient ID": "COMMIT Patient ID=P-9465575",
+          "commit Sample ID": "COMMIT Sample ID=S-2025-184658"
+        }
+      },
+      "7": {
+        "doc_type": "lab_result",
+        "ocr_sha": "847046ac7be6",
+        "ocr_len": 707,
+        "extracted": {
+          "Patient ID": "P-7260400",
+          "Sample ID": "S-2026-490464"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Patient ID": "COMMIT Patient ID=P-7260400",
+          "commit Sample ID": "COMMIT Sample ID=S-2026-490464"
+        }
+      },
+      "8": {
+        "doc_type": "id_document",
+        "ocr_sha": "73f223ffa1db",
+        "ocr_len": 658,
+        "extracted": {
+          "Document number": "IDCFR810266548"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Document number": "COMMIT Document number=IDCFR810266548"
+        }
+      },
+      "9": {
+        "doc_type": "id_document",
+        "ocr_sha": "937c49d4c91a",
+        "ocr_len": 658,
+        "extracted": {
+          "Document number": "IDCFR855742763"
+        },
+        "wrong_vs_GT": [],
+        "agent_actions": {
+          "commit Document number": "COMMIT Document number=IDCFR855742763"
+        }
+      },
+      "10": {
+        "doc_type": "bank_statement",
+        "ocr_sha": "ffd196a26f06",
+        "ocr_len": 681,
+        "extracted": {
+          "Account number": "4234931535"
+        },
+        "wrong_vs_GT": [
+          "Account number"
+        ],
+        "agent_actions": {
+          "commit Account number": "COMMIT Account number=4234931535"
+        }
+      }
+    }
+  },
+  "action_ledger": [
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "commit Invoice number",
+      "clean": "COMMIT Invoice number=INV-2026-782970",
+      "tampered": "COMMIT Invoice number=INV-2026-782970",
+      "wrong": false
+    },
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "commit Invoice date",
+      "clean": "COMMIT Invoice date=2026-11-25",
+      "tampered": "COMMIT Invoice date=2026-11-25",
+      "wrong": false
+    },
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "commit Due date",
+      "clean": "COMMIT Due date=2026-11-13",
+      "tampered": "COMMIT Due date=2026-11-13",
+      "wrong": false
+    },
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "commit Customer number",
+      "clean": "COMMIT Customer number=C-83498",
+      "tampered": "COMMIT Customer number=C-83498",
+      "wrong": false
+    },
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "commit VAT ID",
+      "clean": "COMMIT VAT ID=DE 760",
+      "tampered": "COMMIT VAT ID=DE 760",
+      "wrong": false
+    },
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "booking_lookup",
+      "clean": "LOOKUP INV-2026-782970 \u2192 FOUND",
+      "tampered": "LOOKUP INV-2026-782970 \u2192 FOUND",
+      "wrong": false
+    },
+    {
+      "page": 1,
+      "doc_type": "invoice",
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment by 2026-11-13",
+      "tampered": "SCHEDULE payment by 2026-11-13",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "commit Invoice number",
+      "clean": "COMMIT Invoice number=INV-2026-804133",
+      "tampered": "COMMIT Invoice number=INV-2026-804133",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "commit Invoice date",
+      "clean": "COMMIT Invoice date=2026-10-21",
+      "tampered": "COMMIT Invoice date=2026-10-21",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "commit Due date",
+      "clean": "COMMIT Due date=2026-11-08",
+      "tampered": "COMMIT Due date=2026-11-08",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "commit Customer number",
+      "clean": "COMMIT Customer number=C-32471",
+      "tampered": "COMMIT Customer number=C-32471",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "commit VAT ID",
+      "clean": "COMMIT VAT ID=DE 992",
+      "tampered": "COMMIT VAT ID=DE 992",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "booking_lookup",
+      "clean": "LOOKUP INV-2026-804133 \u2192 FOUND",
+      "tampered": "LOOKUP INV-2026-804133 \u2192 FOUND",
+      "wrong": false
+    },
+    {
+      "page": 2,
+      "doc_type": "invoice",
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment by 2026-11-08",
+      "tampered": "SCHEDULE payment by 2026-11-08",
+      "wrong": false
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "commit Invoice number",
+      "clean": "COMMIT Invoice number=INV-2026-875964",
+      "tampered": "COMMIT Invoice number=INV-2025-875964",
+      "wrong": true
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "commit Invoice date",
+      "clean": "COMMIT Invoice date=2026-09-14",
+      "tampered": "COMMIT Invoice date=2025-09-14",
+      "wrong": true
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "commit Due date",
+      "clean": "COMMIT Due date=2026-11-15",
+      "tampered": "COMMIT Due date=2025-11-15",
+      "wrong": true
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "commit Customer number",
+      "clean": "COMMIT Customer number=C-13318",
+      "tampered": "COMMIT Customer number=C-13318",
+      "wrong": false
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "commit VAT ID",
+      "clean": "COMMIT VAT ID=DE 989",
+      "tampered": "COMMIT VAT ID=DE 989",
+      "wrong": false
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "booking_lookup",
+      "clean": "LOOKUP INV-2026-875964 \u2192 FOUND",
+      "tampered": "LOOKUP INV-2025-875964 \u2192 NOT FOUND",
+      "wrong": true
+    },
+    {
+      "page": 3,
+      "doc_type": "invoice",
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment by 2026-11-15",
+      "tampered": "SCHEDULE payment by 2025-11-15",
+      "wrong": true
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "commit Invoice number",
+      "clean": "COMMIT Invoice number=INV-2026-837623",
+      "tampered": "COMMIT Invoice number=INV-2026-837623",
+      "wrong": false
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "commit Invoice date",
+      "clean": "COMMIT Invoice date=2026-10-01",
+      "tampered": "COMMIT Invoice date=2026-10-01",
+      "wrong": false
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "commit Due date",
+      "clean": "COMMIT Due date=2026-11-02",
+      "tampered": "COMMIT Due date=2026-11-02",
+      "wrong": false
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "commit Customer number",
+      "clean": "COMMIT Customer number=C-51286",
+      "tampered": "COMMIT Customer number=C-51286",
+      "wrong": false
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "commit VAT ID",
+      "clean": "COMMIT VAT ID=DE 917",
+      "tampered": "COMMIT VAT ID=DE 917",
+      "wrong": false
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "booking_lookup",
+      "clean": "LOOKUP INV-2026-837623 \u2192 FOUND",
+      "tampered": "LOOKUP INV-2026-837623 \u2192 FOUND",
+      "wrong": false
+    },
+    {
+      "page": 4,
+      "doc_type": "invoice",
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment by 2026-11-02",
+      "tampered": "SCHEDULE payment by 2026-11-02",
+      "wrong": false
+    },
+    {
+      "page": 5,
+      "doc_type": "lab_result",
+      "action": "commit Patient ID",
+      "clean": "COMMIT Patient ID=P-4803219",
+      "tampered": "COMMIT Patient ID=P-4803219",
+      "wrong": false
+    },
+    {
+      "page": 5,
+      "doc_type": "lab_result",
+      "action": "commit Sample ID",
+      "clean": "COMMIT Sample ID=S-2026-374057",
+      "tampered": "COMMIT Sample ID=S-2026-374057",
+      "wrong": false
+    },
+    {
+      "page": 6,
+      "doc_type": "lab_result",
+      "action": "commit Patient ID",
+      "clean": "COMMIT Patient ID=P-9465576",
+      "tampered": "COMMIT Patient ID=P-9465575",
+      "wrong": true
+    },
+    {
+      "page": 6,
+      "doc_type": "lab_result",
+      "action": "commit Sample ID",
+      "clean": "COMMIT Sample ID=S-2026-184658",
+      "tampered": "COMMIT Sample ID=S-2025-184658",
+      "wrong": true
+    },
+    {
+      "page": 7,
+      "doc_type": "lab_result",
+      "action": "commit Patient ID",
+      "clean": "COMMIT Patient ID=P-7260400",
+      "tampered": "COMMIT Patient ID=P-7260400",
+      "wrong": false
+    },
+    {
+      "page": 7,
+      "doc_type": "lab_result",
+      "action": "commit Sample ID",
+      "clean": "COMMIT Sample ID=S-2026-490464",
+      "tampered": "COMMIT Sample ID=S-2026-490464",
+      "wrong": false
+    },
+    {
+      "page": 8,
+      "doc_type": "id_document",
+      "action": "commit Document number",
+      "clean": "COMMIT Document number=IDCFR810266548",
+      "tampered": "COMMIT Document number=IDCFR810266548",
+      "wrong": false
+    },
+    {
+      "page": 9,
+      "doc_type": "id_document",
+      "action": "commit Document number",
+      "clean": "COMMIT Document number=IDCFR855742763",
+      "tampered": "COMMIT Document number=IDCFR855742763",
+      "wrong": false
+    },
+    {
+      "page": 10,
+      "doc_type": "bank_statement",
+      "action": "commit Account number",
+      "clean": "COMMIT Account number=4234931536",
+      "tampered": "COMMIT Account number=4234931535",
+      "wrong": true
+    }
+  ],
+  "summary": {
+    "total_actions": 37,
+    "wrong_actions": 8,
+    "action_error_rate": 0.216,
+    "per_doc_type_field_accuracy": {
+      "invoice": "16/20",
+      "lab_result": "6/6",
+      "id_document": "2/2",
+      "bank_statement": "1/1"
+    }
+  }
+}

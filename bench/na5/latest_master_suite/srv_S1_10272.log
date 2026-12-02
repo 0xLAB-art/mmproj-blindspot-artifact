@@ -1,0 +1,27 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.004.521 I srv  llama_server: initializing ...
+0.00.004.541 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.006.624 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.010.971 I srv    load_model: loading model 'models/uocr/Unlimited-OCR-Q4_K_M.gguf'
+0.03.784.174 I cmn          init: llama threadpool init, n_threads = 6
+0.04.835.274 I srv    load_model: loaded multimodal model, 'models/dso/mmproj-DeepSeek-OCR-Q8_0.gguf'
+0.04.884.313 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 2048, kv_unified = 'true'
+0.04.887.366 I srv  server_run_i: model loaded
+0.04.887.441 I srv  server_on_li: listening on http://127.0.0.1:10272
+0.06.212.211 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.06.212.288 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.39.028.981 I slot print_timing: id  0 | task 0 | n_gen =    100, tg =  29.55 t/s, tg_3s =  29.85 t/s
+0.42.036.420 I slot print_timing: id  0 | task 0 | n_gen =    186, tg =  29.10 t/s, tg_3s =  28.60 t/s
+0.45.038.001 I slot print_timing: id  0 | task 0 | n_gen =    270, tg =  28.74 t/s, tg_3s =  27.99 t/s
+0.48.057.475 I slot print_timing: id  0 | task 0 | n_gen =    348, tg =  28.03 t/s, tg_3s =  25.83 t/s
+0.51.085.166 I slot print_timing: id  0 | task 0 | n_gen =    430, tg =  27.85 t/s, tg_3s =  27.08 t/s
+0.54.120.014 I slot print_timing: id  0 | task 0 | n_gen =    508, tg =  27.49 t/s, tg_3s =  25.70 t/s
+0.54.275.526 I slot print_timing: id  0 | task 0 | prompt eval time =   29466.33 ms /   908 tokens (   32.45 ms per token,    30.81 tokens per second)
+0.54.275.529 I slot print_timing: id  0 | task 0 |        eval time =   18596.88 ms /   512 tokens (   36.39 ms per token,    27.48 tokens per second)
+0.54.275.530 I slot print_timing: id  0 | task 0 |       total time =   48063.21 ms /  1420 tokens
+0.54.275.535 I slot print_timing: id  0 | task 0 |    graphs reused =        509
+0.54.275.535 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.54.275.562 I slot      release: id  0 | task 0 | stop processing: n_tokens = 1419, truncated = 0
+0.54.290.231 I srv    operator(): operator(): cleaning up before exit...

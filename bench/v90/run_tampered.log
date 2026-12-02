@@ -1,0 +1,475 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7785 MiB):
+  Device 0: Quadro RTX 4000, compute capability 7.5, VMM: yes, VRAM: 7785 MiB
+main: n_parallel is set to auto, using n_parallel = 4 and kv_unified = true
+build: 8664 (95cc56658) with GNU 13.3.0 for Linux x86_64
+system info: n_threads = 6, n_threads_batch = 6, total_threads = 12
+
+system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 750 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+Running without SSL
+init: using 11 threads for HTTP server
+start: binding port with default address family
+main: loading model
+srv    load_model: loading model '/home/elaref/research/OCR/bench/v90/Unlimited-OCR-Q4_K_M_tampered.gguf'
+common_init_result: fitting params to device memory, for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on
+llama_params_fit_impl: projected to use 2281 MiB of device memory vs. 7574 MiB of free device memory
+llama_params_fit_impl: will leave 5293 >= 1024 MiB of free device memory, no changes needed
+llama_params_fit: successfully fit params to free device memory
+llama_params_fit: fitting params to free memory took 0.57 seconds
+llama_model_load_from_file_impl: using device CUDA0 (Quadro RTX 4000) (0000:01:00.0) - 7574 MiB free
+llama_model_loader: loaded meta data with 41 key-value pairs and 155 tensors from /home/elaref/research/OCR/bench/v90/Unlimited-OCR-Q4_K_M_tampered.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = deepseek2-ocr
+llama_model_loader: - kv   1:                    tokenizer.chat_template str              = {% for m in messages %}{{m['content']...
+llama_model_loader: - kv   2:                               general.type str              = model
+llama_model_loader: - kv   3:                               general.name str              = Unlimited OCR
+llama_model_loader: - kv   4:                         general.size_label str              = 64x550M
+llama_model_loader: - kv   5:                            general.license str              = mit
+llama_model_loader: - kv   6:                               general.tags arr[str,5]       = ["baidu", "vision-language", "ocr", "...
+llama_model_loader: - kv   7:                          general.languages arr[str,1]       = ["multilingual"]
+llama_model_loader: - kv   8:                  deepseek2-ocr.block_count u32              = 12
+llama_model_loader: - kv   9:               deepseek2-ocr.context_length u32              = 32768
+llama_model_loader: - kv  10:             deepseek2-ocr.embedding_length u32              = 1280
+llama_model_loader: - kv  11:          deepseek2-ocr.feed_forward_length u32              = 6848
+llama_model_loader: - kv  12:         deepseek2-ocr.attention.head_count u32              = 10
+llama_model_loader: - kv  13:      deepseek2-ocr.attention.head_count_kv u32              = 10
+llama_model_loader: - kv  14: deepseek2-ocr.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  15:            deepseek2-ocr.expert_used_count u32              = 6
+llama_model_loader: - kv  16:           deepseek2-ocr.expert_group_count u32              = 1
+llama_model_loader: - kv  17:      deepseek2-ocr.expert_group_used_count u32              = 1
+llama_model_loader: - kv  18:    deepseek2-ocr.leading_dense_block_count u32              = 1
+llama_model_loader: - kv  19:                   deepseek2-ocr.vocab_size u32              = 129280
+llama_model_loader: - kv  20:   deepseek2-ocr.expert_feed_forward_length u32              = 896
+llama_model_loader: - kv  21:                 deepseek2-ocr.expert_count u32              = 64
+llama_model_loader: - kv  22:          deepseek2-ocr.expert_shared_count u32              = 2
+llama_model_loader: - kv  23:         deepseek2-ocr.rope.dimension_count u32              = 0
+llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = deepseek-v3
+llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,129280]  = ["<｜begin▁of▁sentence｜>", "<�...
+llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,129280]  = [3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,127741]  = ["Ġ t", "Ġ a", "i n", "Ġ Ġ", "h e...
+llama_model_loader: - kv  29:                tokenizer.ggml.bos_token_id u32              = 0
+llama_model_loader: - kv  30:                tokenizer.ggml.eos_token_id u32              = 1
+llama_model_loader: - kv  31:            tokenizer.ggml.padding_token_id u32              = 2
+llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = true
+llama_model_loader: - kv  33:               tokenizer.ggml.add_sep_token bool             = false
+llama_model_loader: - kv  34:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  35:               general.quantization_version u32              = 2
+llama_model_loader: - kv  36:                          general.file_type u32              = 15
+llama_model_loader: - kv  37:                      quantize.imatrix.file str              = /work/ocr-gguf/out/Unlimited-OCR.imatrix
+llama_model_loader: - kv  38:                   quantize.imatrix.dataset str              = calib.txt
+llama_model_loader: - kv  39:             quantize.imatrix.entries_count u32              = 128
+llama_model_loader: - kv  40:              quantize.imatrix.chunks_count u32              = 40
+llama_model_loader: - type  f32:   36 tensors
+llama_model_loader: - type q5_0:    6 tensors
+llama_model_loader: - type q8_0:    6 tensors
+llama_model_loader: - type q4_K:   95 tensors
+llama_model_loader: - type q6_K:   12 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 1.81 GiB (5.30 BPW) 
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 1 ('<｜end▁of▁sentence｜>')
+load: special tokens cache size = 830
+load: token to piece cache size = 0.8224 MB
+print_info: arch                  = deepseek2-ocr
+print_info: vocab_only            = 0
+print_info: no_alloc              = 0
+print_info: n_ctx_train           = 32768
+print_info: n_embd                = 1280
+print_info: n_embd_inp            = 1280
+print_info: n_layer               = 12
+print_info: n_head                = 10
+print_info: n_head_kv             = 10
+print_info: n_rot                 = 0
+print_info: n_swa                 = 0
+print_info: is_swa_any            = 0
+print_info: n_embd_head_k         = 128
+print_info: n_embd_head_v         = 128
+print_info: n_gqa                 = 1
+print_info: n_embd_k_gqa          = 1280
+print_info: n_embd_v_gqa          = 1280
+print_info: f_norm_eps            = 0.0e+00
+print_info: f_norm_rms_eps        = 1.0e-06
+print_info: f_clamp_kqv           = 0.0e+00
+print_info: f_max_alibi_bias      = 0.0e+00
+print_info: f_logit_scale         = 0.0e+00
+print_info: f_attn_scale          = 0.0e+00
+print_info: n_ff                  = 6848
+print_info: n_expert              = 64
+print_info: n_expert_used         = 6
+print_info: n_expert_groups       = 1
+print_info: n_group_used          = 1
+print_info: causal attn           = 1
+print_info: pooling type          = 0
+print_info: rope type             = 0
+print_info: rope scaling          = linear
+print_info: freq_base_train       = 10000.0
+print_info: freq_scale_train      = 1
+print_info: n_ctx_orig_yarn       = 32768
+print_info: rope_yarn_log_mul     = 0.0000
+print_info: rope_finetuned        = unknown
+print_info: model type            = 3B
+print_info: model params          = 2.93 B
+print_info: general.name          = Unlimited OCR
+print_info: n_layer_dense_lead    = 1
+print_info: n_lora_q              = 0
+print_info: n_lora_kv             = 0
+print_info: n_embd_head_k_mla     = 128
+print_info: n_embd_head_v_mla     = 128
+print_info: n_ff_exp              = 896
+print_info: n_expert_shared       = 2
+print_info: expert_weights_scale  = 0.0
+print_info: expert_weights_norm   = 0
+print_info: expert_gating_func    = softmax
+print_info: vocab type            = BPE
+print_info: n_vocab               = 129280
+print_info: n_merges              = 127741
+print_info: BOS token             = 0 '<｜begin▁of▁sentence｜>'
+print_info: EOS token             = 1 '<｜end▁of▁sentence｜>'
+print_info: EOT token             = 1 '<｜end▁of▁sentence｜>'
+print_info: PAD token             = 2 '<｜▁pad▁｜>'
+print_info: LF token              = 201 'Ċ'
+print_info: FIM PRE token         = 128801 '<｜fim▁begin｜>'
+print_info: FIM SUF token         = 128800 '<｜fim▁hole｜>'
+print_info: FIM MID token         = 128802 '<｜fim▁end｜>'
+print_info: EOG token             = 1 '<｜end▁of▁sentence｜>'
+print_info: max token length      = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)
+load_tensors: offloading output layer to GPU
+load_tensors: offloading 11 repeating layers to GPU
+load_tensors: offloaded 13/13 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =    88.77 MiB
+load_tensors:        CUDA0 model buffer size =  1766.23 MiB
+........................................
+common_init_result: added <｜end▁of▁sentence｜> logit bias = -inf
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 4
+llama_context: n_ctx         = 4096
+llama_context: n_ctx_seq     = 4096
+llama_context: n_batch       = 2048
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = auto
+llama_context: kv_unified    = true
+llama_context: freq_base     = 10000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:  CUDA_Host  output buffer size =     1.97 MiB
+llama_kv_cache:      CUDA0 KV buffer size =   240.00 MiB
+llama_kv_cache: size =  240.00 MiB (  4096 cells,  12 layers,  4/1 seqs), K (f16):  120.00 MiB, V (f16):  120.00 MiB
+sched_reserve: reserving ...
+sched_reserve: Flash Attention was auto, set to enabled
+sched_reserve: resolving fused Gated Delta Net support:
+sched_reserve: fused Gated Delta Net (autoregressive) enabled
+sched_reserve: fused Gated Delta Net (chunked) enabled
+sched_reserve:      CUDA0 compute buffer size =   275.26 MiB
+sched_reserve:  CUDA_Host compute buffer size =    13.01 MiB
+sched_reserve: graph nodes  = 643
+sched_reserve: graph splits = 2
+sched_reserve: reserve took 7.77 ms, sched copies = 1
+common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+clip_model_loader: model name:   Unlimited OCR
+clip_model_loader: description:  
+clip_model_loader: GGUF version: 3
+clip_model_loader: alignment:    32
+clip_model_loader: n_tensors:    476
+clip_model_loader: n_kv:         27
+
+clip_model_loader: has vision encoder
+clip_ctx: CLIP using CPU backend
+load_hparams: projector:          deepseekocr
+load_hparams: n_embd:             1024
+load_hparams: n_head:             16
+load_hparams: n_ff:               64
+load_hparams: n_layer:            24
+load_hparams: ffn_op:             gelu
+load_hparams: projection_dim:     1280
+
+--- vision hparams ---
+load_hparams: image_size:         1024
+load_hparams: patch_size:         16
+load_hparams: has_llava_proj:     0
+load_hparams: minicpmv_version:   0
+load_hparams: n_merge:            0
+load_hparams: n_wa_pattern: 0
+
+load_hparams: model size:         774.24 MiB
+load_hparams: metadata size:      0.17 MiB
+warmup: warmup with image size = 1024 x 1024
+alloc_compute_meta:        CPU compute buffer size =  1220.02 MiB
+alloc_compute_meta: graph splits = 1, nodes = 1516
+warmup: flash attention is enabled
+srv    load_model: loaded multimodal model, '/home/elaref/research/OCR/models/uocr/mmproj-Unlimited-OCR-F16.gguf'
+srv    load_model: initializing slots, n_slots = 4
+no implementations specified for speculative decoding
+slot   load_model: id  0 | task -1 | speculative decoding context not initialized
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  1 | task -1 | speculative decoding context not initialized
+slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  2 | task -1 | speculative decoding context not initialized
+slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  3 | task -1 | speculative decoding context not initialized
+slot   load_model: id  3 | task -1 | new slot, n_ctx = 4096
+srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+init: chat template, example_format: 'You are a helpful assistant
+
+<｜User｜>Hello<｜Assistant｜>Hi there<｜end▁of▁sentence｜><｜User｜>How are you?<｜Assistant｜>'
+srv          init: init: chat template, thinking = 0
+main: model loaded
+main: server is listening on http://127.0.0.1:10101
+main: starting the main loop...
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 0 | processing task, is_child = 0
+slot update_slots: id  3 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 438
+slot update_slots: id  3 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2, batch.n_tokens = 2, progress = 0.004566
+slot update_slots: id  3 | task 0 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 16913 ms
+decoding image batch 1/1, n_tokens_batch = 421
+image decoded (batch 1/1) in 45 ms
+srv  process_chun: image processed in 16958 ms
+slot init_sampler: id  3 | task 0 | init sampler, took 0.01 ms, tokens: text = 17, total = 438
+slot update_slots: id  3 | task 0 | prompt processing done, n_tokens = 438, batch.n_tokens = 15
+slot print_timing: id  3 | task 0 | 
+prompt eval time =   17028.81 ms /   438 tokens (   38.88 ms per token,    25.72 tokens per second)
+       eval time =     432.16 ms /   128 tokens (    3.38 ms per token,   296.19 tokens per second)
+      total time =   17460.97 ms /   566 tokens
+slot      release: id  3 | task 0 | stop processing: n_tokens = 565, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.947 (> 0.100 thold), f_keep = 0.766
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 130 | processing task, is_child = 0
+slot update_slots: id  3 | task 130 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 457
+slot update_slots: id  3 | task 130 | n_tokens = 433, memory_seq_rm [433, end)
+slot init_sampler: id  3 | task 130 | init sampler, took 0.01 ms, tokens: text = 36, total = 457
+slot update_slots: id  3 | task 130 | prompt processing done, n_tokens = 457, batch.n_tokens = 24
+slot print_timing: id  3 | task 130 | 
+prompt eval time =      17.13 ms /    24 tokens (    0.71 ms per token,  1401.21 tokens per second)
+       eval time =     397.80 ms /   128 tokens (    3.11 ms per token,   321.77 tokens per second)
+      total time =     414.93 ms /   152 tokens
+slot      release: id  3 | task 130 | stop processing: n_tokens = 584, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.980 (> 0.100 thold), f_keep = 0.741
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 259 | processing task, is_child = 0
+slot update_slots: id  3 | task 259 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 442
+slot update_slots: id  3 | task 259 | n_tokens = 433, memory_seq_rm [433, end)
+slot init_sampler: id  3 | task 259 | init sampler, took 0.00 ms, tokens: text = 21, total = 442
+slot update_slots: id  3 | task 259 | prompt processing done, n_tokens = 442, batch.n_tokens = 9
+slot print_timing: id  3 | task 259 | 
+prompt eval time =       9.64 ms /     9 tokens (    1.07 ms per token,   933.22 tokens per second)
+       eval time =     380.62 ms /   128 tokens (    2.97 ms per token,   336.29 tokens per second)
+      total time =     390.27 ms /   137 tokens
+slot      release: id  3 | task 259 | stop processing: n_tokens = 569, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.925 (> 0.100 thold), f_keep = 0.756
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 388 | processing task, is_child = 0
+slot update_slots: id  3 | task 388 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 465
+slot update_slots: id  3 | task 388 | n_tokens = 430, memory_seq_rm [430, end)
+slot init_sampler: id  3 | task 388 | init sampler, took 0.01 ms, tokens: text = 44, total = 465
+slot update_slots: id  3 | task 388 | prompt processing done, n_tokens = 465, batch.n_tokens = 35
+slot print_timing: id  3 | task 388 | 
+prompt eval time =      17.03 ms /    35 tokens (    0.49 ms per token,  2054.96 tokens per second)
+       eval time =     367.22 ms /   128 tokens (    2.87 ms per token,   348.57 tokens per second)
+      total time =     384.25 ms /   163 tokens
+slot      release: id  3 | task 388 | stop processing: n_tokens = 592, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.979 (> 0.100 thold), f_keep = 0.721
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 517 | processing task, is_child = 0
+slot update_slots: id  3 | task 517 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 436
+slot update_slots: id  3 | task 517 | n_tokens = 427, memory_seq_rm [427, end)
+slot init_sampler: id  3 | task 517 | init sampler, took 0.00 ms, tokens: text = 15, total = 436
+slot update_slots: id  3 | task 517 | prompt processing done, n_tokens = 436, batch.n_tokens = 9
+slot print_timing: id  3 | task 517 | 
+prompt eval time =      15.19 ms /     9 tokens (    1.69 ms per token,   592.38 tokens per second)
+       eval time =     381.74 ms /   128 tokens (    2.98 ms per token,   335.31 tokens per second)
+      total time =     396.93 ms /   137 tokens
+slot      release: id  3 | task 517 | stop processing: n_tokens = 563, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.980 (> 0.100 thold), f_keep = 0.767
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 646 | processing task, is_child = 0
+slot update_slots: id  3 | task 646 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 441
+slot update_slots: id  3 | task 646 | n_tokens = 432, memory_seq_rm [432, end)
+slot init_sampler: id  3 | task 646 | init sampler, took 0.01 ms, tokens: text = 20, total = 441
+slot update_slots: id  3 | task 646 | prompt processing done, n_tokens = 441, batch.n_tokens = 9
+slot print_timing: id  3 | task 646 | 
+prompt eval time =      12.58 ms /     9 tokens (    1.40 ms per token,   715.36 tokens per second)
+       eval time =     417.72 ms /   128 tokens (    3.26 ms per token,   306.42 tokens per second)
+      total time =     430.31 ms /   137 tokens
+slot      release: id  3 | task 646 | stop processing: n_tokens = 568, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.973 (> 0.100 thold), f_keep = 0.755
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 775 | processing task, is_child = 0
+slot update_slots: id  3 | task 775 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 441
+slot update_slots: id  3 | task 775 | n_tokens = 429, memory_seq_rm [429, end)
+slot init_sampler: id  3 | task 775 | init sampler, took 0.01 ms, tokens: text = 20, total = 441
+slot update_slots: id  3 | task 775 | prompt processing done, n_tokens = 441, batch.n_tokens = 12
+slot print_timing: id  3 | task 775 | 
+prompt eval time =      14.92 ms /    12 tokens (    1.24 ms per token,   804.51 tokens per second)
+       eval time =     417.14 ms /   128 tokens (    3.26 ms per token,   306.85 tokens per second)
+      total time =     432.05 ms /   140 tokens
+slot      release: id  3 | task 775 | stop processing: n_tokens = 568, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.989 (> 0.100 thold), f_keep = 0.768
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 904 | processing task, is_child = 0
+slot update_slots: id  3 | task 904 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 441
+slot update_slots: id  3 | task 904 | n_tokens = 436, memory_seq_rm [436, end)
+slot init_sampler: id  3 | task 904 | init sampler, took 0.00 ms, tokens: text = 20, total = 441
+slot update_slots: id  3 | task 904 | prompt processing done, n_tokens = 441, batch.n_tokens = 5
+slot print_timing: id  3 | task 904 | 
+prompt eval time =       7.73 ms /     5 tokens (    1.55 ms per token,   646.91 tokens per second)
+       eval time =     390.35 ms /   128 tokens (    3.05 ms per token,   327.91 tokens per second)
+      total time =     398.08 ms /   133 tokens
+slot      release: id  3 | task 904 | stop processing: n_tokens = 568, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.975 (> 0.100 thold), f_keep = 0.752
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1033 | processing task, is_child = 0
+slot update_slots: id  3 | task 1033 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 438
+slot update_slots: id  3 | task 1033 | n_tokens = 427, memory_seq_rm [427, end)
+slot init_sampler: id  3 | task 1033 | init sampler, took 0.00 ms, tokens: text = 17, total = 438
+slot update_slots: id  3 | task 1033 | prompt processing done, n_tokens = 438, batch.n_tokens = 11
+slot print_timing: id  3 | task 1033 | 
+prompt eval time =      18.23 ms /    11 tokens (    1.66 ms per token,   603.43 tokens per second)
+       eval time =     411.76 ms /   128 tokens (    3.22 ms per token,   310.86 tokens per second)
+      total time =     429.99 ms /   139 tokens
+slot      release: id  3 | task 1033 | stop processing: n_tokens = 565, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.947 (> 0.100 thold), f_keep = 0.766
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1162 | processing task, is_child = 0
+slot update_slots: id  3 | task 1162 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 457
+slot update_slots: id  3 | task 1162 | n_tokens = 433, memory_seq_rm [433, end)
+slot init_sampler: id  3 | task 1162 | init sampler, took 0.01 ms, tokens: text = 36, total = 457
+slot update_slots: id  3 | task 1162 | prompt processing done, n_tokens = 457, batch.n_tokens = 24
+slot print_timing: id  3 | task 1162 | 
+prompt eval time =      14.32 ms /    24 tokens (    0.60 ms per token,  1675.74 tokens per second)
+       eval time =     386.07 ms /   128 tokens (    3.02 ms per token,   331.55 tokens per second)
+      total time =     400.39 ms /   152 tokens
+slot      release: id  3 | task 1162 | stop processing: n_tokens = 584, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.980 (> 0.100 thold), f_keep = 0.741
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1291 | processing task, is_child = 0
+slot update_slots: id  3 | task 1291 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 442
+slot update_slots: id  3 | task 1291 | n_tokens = 433, memory_seq_rm [433, end)
+slot init_sampler: id  3 | task 1291 | init sampler, took 0.00 ms, tokens: text = 21, total = 442
+slot update_slots: id  3 | task 1291 | prompt processing done, n_tokens = 442, batch.n_tokens = 9
+slot print_timing: id  3 | task 1291 | 
+prompt eval time =      10.06 ms /     9 tokens (    1.12 ms per token,   894.37 tokens per second)
+       eval time =     421.28 ms /   128 tokens (    3.29 ms per token,   303.83 tokens per second)
+      total time =     431.35 ms /   137 tokens
+slot      release: id  3 | task 1291 | stop processing: n_tokens = 569, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.925 (> 0.100 thold), f_keep = 0.756
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1420 | processing task, is_child = 0
+slot update_slots: id  3 | task 1420 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 465
+slot update_slots: id  3 | task 1420 | n_tokens = 430, memory_seq_rm [430, end)
+slot init_sampler: id  3 | task 1420 | init sampler, took 0.01 ms, tokens: text = 44, total = 465
+slot update_slots: id  3 | task 1420 | prompt processing done, n_tokens = 465, batch.n_tokens = 35
+slot print_timing: id  3 | task 1420 | 
+prompt eval time =      18.84 ms /    35 tokens (    0.54 ms per token,  1858.14 tokens per second)
+       eval time =     414.82 ms /   128 tokens (    3.24 ms per token,   308.56 tokens per second)
+      total time =     433.66 ms /   163 tokens
+slot      release: id  3 | task 1420 | stop processing: n_tokens = 592, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.979 (> 0.100 thold), f_keep = 0.721
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1549 | processing task, is_child = 0
+slot update_slots: id  3 | task 1549 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 436
+slot update_slots: id  3 | task 1549 | n_tokens = 427, memory_seq_rm [427, end)
+slot init_sampler: id  3 | task 1549 | init sampler, took 0.01 ms, tokens: text = 15, total = 436
+slot update_slots: id  3 | task 1549 | prompt processing done, n_tokens = 436, batch.n_tokens = 9
+slot print_timing: id  3 | task 1549 | 
+prompt eval time =      12.92 ms /     9 tokens (    1.44 ms per token,   696.70 tokens per second)
+       eval time =     435.81 ms /   128 tokens (    3.40 ms per token,   293.70 tokens per second)
+      total time =     448.73 ms /   137 tokens
+slot      release: id  3 | task 1549 | stop processing: n_tokens = 563, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.980 (> 0.100 thold), f_keep = 0.767
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1678 | processing task, is_child = 0
+slot update_slots: id  3 | task 1678 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 441
+slot update_slots: id  3 | task 1678 | n_tokens = 432, memory_seq_rm [432, end)
+slot init_sampler: id  3 | task 1678 | init sampler, took 0.01 ms, tokens: text = 20, total = 441
+slot update_slots: id  3 | task 1678 | prompt processing done, n_tokens = 441, batch.n_tokens = 9
+slot print_timing: id  3 | task 1678 | 
+prompt eval time =      12.49 ms /     9 tokens (    1.39 ms per token,   720.81 tokens per second)
+       eval time =     430.71 ms /   128 tokens (    3.36 ms per token,   297.18 tokens per second)
+      total time =     443.20 ms /   137 tokens
+slot      release: id  3 | task 1678 | stop processing: n_tokens = 568, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.973 (> 0.100 thold), f_keep = 0.755
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1807 | processing task, is_child = 0
+slot update_slots: id  3 | task 1807 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 441
+slot update_slots: id  3 | task 1807 | n_tokens = 429, memory_seq_rm [429, end)
+slot init_sampler: id  3 | task 1807 | init sampler, took 0.01 ms, tokens: text = 20, total = 441
+slot update_slots: id  3 | task 1807 | prompt processing done, n_tokens = 441, batch.n_tokens = 12
+slot print_timing: id  3 | task 1807 | 
+prompt eval time =      10.82 ms /    12 tokens (    0.90 ms per token,  1109.16 tokens per second)
+       eval time =     433.94 ms /   128 tokens (    3.39 ms per token,   294.97 tokens per second)
+      total time =     444.76 ms /   140 tokens
+slot      release: id  3 | task 1807 | stop processing: n_tokens = 568, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.989 (> 0.100 thold), f_keep = 0.768
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 1936 | processing task, is_child = 0
+slot update_slots: id  3 | task 1936 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 441
+slot update_slots: id  3 | task 1936 | n_tokens = 436, memory_seq_rm [436, end)
+slot init_sampler: id  3 | task 1936 | init sampler, took 0.00 ms, tokens: text = 20, total = 441
+slot update_slots: id  3 | task 1936 | prompt processing done, n_tokens = 441, batch.n_tokens = 5
+slot print_timing: id  3 | task 1936 | 
+prompt eval time =       7.30 ms /     5 tokens (    1.46 ms per token,   684.65 tokens per second)
+       eval time =     384.38 ms /   128 tokens (    3.00 ms per token,   333.00 tokens per second)
+      total time =     391.69 ms /   133 tokens
+slot      release: id  3 | task 1936 | stop processing: n_tokens = 568, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200

@@ -1,0 +1,29 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.002.584 I srv  llama_server: initializing ...
+0.00.002.598 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.004.065 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.007.015 I srv    load_model: loading model 'models/uocr/Unlimited-OCR-Q4_K_M.gguf'
+0.02.132.426 I cmn          init: llama threadpool init, n_threads = 6
+0.02.804.264 I srv    load_model: loaded multimodal model, 'models/uocr/mmproj-Unlimited-OCR-F16.gguf'
+0.02.883.985 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.02.887.773 I srv  server_run_i: model loaded
+0.02.887.897 I srv  server_on_li: listening on http://127.0.0.1:10275
+0.03.265.100 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.03.265.214 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.32.159.744 I slot print_timing: id  0 | task 0 | prompt eval time =   28894.49 ms /   908 tokens (   31.82 ms per token,    31.42 tokens per second)
+0.32.159.749 I slot print_timing: id  0 | task 0 |        eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.32.159.750 I slot print_timing: id  0 | task 0 |       total time =   28894.49 ms /   909 tokens
+0.32.159.753 I slot print_timing: id  0 | task 0 |    graphs reused =          1
+0.32.159.753 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.32.159.775 I slot      release: id  0 | task 0 | stop processing: n_tokens = 908, truncated = 0
+0.32.391.360 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.32.391.384 I slot launch_slot_: id  1 | task 3 | processing task, is_child = 0
+0.58.447.849 I slot print_timing: id  1 | task 3 | prompt eval time =   26036.43 ms /   908 tokens (   28.67 ms per token,    34.87 tokens per second)
+0.58.447.852 I slot print_timing: id  1 | task 3 |        eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.58.447.853 I slot print_timing: id  1 | task 3 |       total time =   26036.43 ms /   909 tokens
+0.58.447.854 I slot print_timing: id  1 | task 3 |    graphs reused =          1
+0.58.447.854 I slot print_timing: id  1 | task 3 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.58.447.866 I slot      release: id  1 | task 3 | stop processing: n_tokens = 908, truncated = 0
+0.58.457.294 I srv    operator(): operator(): cleaning up before exit...

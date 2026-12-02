@@ -1,0 +1,24 @@
+{
+  "tensor": "blk.5.attn_q.weight",
+  "n_rows": 1280,
+  "n_diff_rows": 10,
+  "diff_rows_sample": [
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521
+  ],
+  "expected_diff_range": [
+    512,
+    521
+  ],
+  "verdict": "CATCH",
+  "src_sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "tampered_sha": "a59534981a7b22c064088e2d42a5fcad9c8a44558a9e86303208519981b3c7bc"
+}

@@ -1,0 +1,385 @@
+{
+ "projattack": {
+  "title": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+  "authors": [
+   "Yiming Cao",
+   "Yanjie Li",
+   "Kaisheng Liang",
+   "Bin Xiao"
+  ],
+  "n_auth": 4,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "21",
+  "issue": null,
+  "page": "5946-5959",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3702560"
+ },
+ "quest": {
+  "title": "QuEST: Quantization-Conditioned Efficient Stealthy Trojan",
+  "authors": [
+   "Liming Lu",
+   "Shuchao Pang",
+   "Jiakai Wang",
+   "Xiang Gu",
+   "Yunhuai Liu",
+   "Xianglong Liu",
+   "Yongbin Zhou"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "21",
+  "issue": null,
+  "page": "2962-2977",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3671079"
+ },
+ "dialogueinj": {
+  "title": "Dialogue Injection Attack: Jailbreaking LLMs Through Context Manipulation",
+  "authors": [
+   "Wenlong Meng",
+   "Fan Zhang",
+   "Wendao Yao",
+   "Zhenyuan Guo",
+   "Yuwei Li",
+   "Chengkun Wei",
+   "Wenzhi Chen"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "21",
+  "issue": null,
+  "page": "1577-1592",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3657898"
+ },
+ "promptfuzz": {
+  "title": "PromptFuzz: Harnessing Fuzzing Techniques for Robust Testing of Prompt Injection in LLMs",
+  "authors": [
+   "Yangguang Shao",
+   "Jiahao Yu",
+   "Hanwen Miao",
+   "Gaopeng Gou",
+   "Zhen Li",
+   "Junzheng Shi"
+  ],
+  "n_auth": 6,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "21",
+  "issue": null,
+  "page": "2727-2741",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3666893"
+ },
+ "fitprint": {
+  "title": "FIT-Print: Toward False-Claim-Resistant Model Ownership Verification via Targeted Fingerprint",
+  "authors": [
+   "Shuo Shao",
+   "Haozhe Zhu",
+   "Yiming Li",
+   "Hongwei Yao",
+   "Tianwei Zhang",
+   "Zhan Qin"
+  ],
+  "n_auth": 6,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "21",
+  "issue": null,
+  "page": "5612-5626",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3702542"
+ },
+ "bavibench": {
+  "title": "B-AVIBench: Toward Evaluating the Robustness of Large Vision-Language Model on Black-Box Adversarial Visual-Instructions",
+  "authors": [
+   "Hao Zhang",
+   "Wenqi Shao",
+   "Hong Liu",
+   "Yongqiang Ma",
+   "Ping Luo",
+   "Yu Qiao",
+   "Nanning Zheng",
+   "Kaipeng Zhang"
+  ],
+  "n_auth": 8,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "20",
+  "issue": null,
+  "page": "1434-1446",
+  "year": 2025,
+  "doi": "10.1109/tifs.2024.3520306"
+ },
+ "bimodaljb": {
+  "title": "Jailbreak Vision Language Models via Bi-Modal Adversarial Prompt",
+  "authors": [
+   "Zonghao Ying",
+   "Aishan Liu",
+   "Tianyuan Zhang",
+   "Zhengmin Yu",
+   "Siyuan Liang",
+   "Xianglong Liu",
+   "Dacheng Tao"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "20",
+  "issue": null,
+  "page": "7153-7165",
+  "year": 2025,
+  "doi": "10.1109/tifs.2025.3583249"
+ },
+ "quantaware": {
+  "title": "Quantization Aware Attack: Enhancing Transferable Adversarial Attacks by Model Quantization",
+  "authors": [
+   "Yulong Yang",
+   "Chenhao Lin",
+   "Qian Li",
+   "Zhengyu Zhao",
+   "Haoran Fan",
+   "Dawei Zhou",
+   "Nannan Wang",
+   "Tongliang Liu"
+  ],
+  "n_auth": 9,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "19",
+  "issue": null,
+  "page": "3265-3278",
+  "year": 2024,
+  "doi": "10.1109/tifs.2024.3360891"
+ },
+ "rotatedbits": {
+  "title": "Rotated Robustness: A Training-Free Defense against Bit-Flip Attacks on Large Language Models",
+  "authors": [
+   "Deng Liu",
+   "Song Chen"
+  ],
+  "n_auth": 2,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": null,
+  "issue": null,
+  "page": "1-1",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3757522"
+ },
+ "backdooredinstr": {
+  "title": "Protecting Your Customized LLM Systems From Backdoored Instructions With Metacognitive Probing",
+  "authors": [
+   "Shuai Zhao",
+   "Zhongliang Guo",
+   "Xinyi Wu",
+   "Xiaobao Wu",
+   "Yanhao Jia",
+   "Luwei Xiao",
+   "Anh Tuan Luu"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "21",
+  "issue": null,
+  "page": "7110-7124",
+  "year": 2026,
+  "doi": "10.1109/tifs.2026.3714137"
+ },
+ "unifle": {
+  "title": "UniFLE: Uniform Fusion of Multiple LoRA Experts for Backdoor Defense in Large Language Models",
+  "authors": [
+   "Shuai Zhao",
+   "Qika Lin",
+   "Yanhao Jia",
+   "Xinyi Wu",
+   "Yuwen Li",
+   "Luu Anh Tuan"
+  ],
+  "n_auth": 6,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": "23",
+  "issue": "3",
+  "page": "6620-6634",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3662097"
+ },
+ "tokenfreqdoc": {
+  "title": "Token-Frequency Adaptive Document Authentication for Trustworthy and Traceable Data Circulation",
+  "authors": [
+   "Junxian Duan",
+   "Hao Sun",
+   "Tongkun Guan",
+   "Jie Cao",
+   "Kai Zhou",
+   "Ran He"
+  ],
+  "n_auth": 6,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": null,
+  "issue": null,
+  "page": "1-14",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3751108"
+ },
+ "madl": {
+  "title": "MADL: Towards Dependable Image Forgery Detection Via Multi-Agent Forensic Reasoning",
+  "authors": [
+   "Dashan Qing",
+   "Xin Liao",
+   "Chengyu Wang",
+   "Jiaxin Chen"
+  ],
+  "n_auth": 4,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": null,
+  "issue": null,
+  "page": "1-13",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3731362"
+ },
+ "shadowcode": {
+  "title": "ShadowCode: Toward (Automatic) External Prompt Injection Attack Against Code LLMs",
+  "authors": [
+   "Yuchen Yang",
+   "Yiming Li",
+   "Hongwei Yao",
+   "Bingrun Yang",
+   "Yiling He",
+   "Tianwei Zhang",
+   "Dacheng Tao",
+   "Zhan Qin"
+  ],
+  "n_auth": 8,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": "23",
+  "issue": "5",
+  "page": "10527-10540",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3703498"
+ },
+ "dptrojan": {
+  "title": "DP-Trojan: Backdooring Multi-Modal Large Language Models Via Dynamic Prompt Tuning",
+  "authors": [
+   "Hong Sun",
+   "Xueyan Jia",
+   "Jun Feng",
+   "Shunli Zhang",
+   "Pengfei Zhang",
+   "Yinbin Miao",
+   "Zhiquan Liu"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": null,
+  "issue": null,
+  "page": "1-12",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3749031"
+ },
+ "cot_trojan": {
+  "title": "Unveiling Trojan Vulnerability in Multimodal Large Language Models with Chain-of-Thought Reasoning",
+  "authors": [
+   "Xindi Li",
+   "Yukang Lin",
+   "Zhe Liu",
+   "Xiaogang Xu",
+   "Qingming Li",
+   "Lu Zhou",
+   "Shouling Ji"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": null,
+  "issue": null,
+  "page": "1-13",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3736083"
+ },
+ "hiddentail": {
+  "title": "Hidden Tail: Adversarial Attack for Stealthy Resource Consumption Against Vision-Language Models",
+  "authors": [
+   "Rui Zhang",
+   "Zihan Wang",
+   "Tianli Yang",
+   "Wenbo Jiang",
+   "Rui Zhang",
+   "Qingchuan Zhao",
+   "Hongwei Li",
+   "Yang Liu"
+  ],
+  "n_auth": 9,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": "23",
+  "issue": "4",
+  "page": "8447-8459",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2026.3684479"
+ },
+ "attmark": {
+  "title": "AttMark: Attention Based Model Watermarking Against Stealing Attacks",
+  "authors": [
+   "Xinjing Liu",
+   "Zhuo Ma",
+   "Yang Liu",
+   "Taifeng Liu",
+   "Hao Yang",
+   "Zhan Qin"
+  ],
+  "n_auth": 6,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": "23",
+  "issue": "1",
+  "page": "814-826",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2025.3611654"
+ },
+ "losslesswm": {
+  "title": "Performance-Lossless Black-Box Model Watermarking",
+  "authors": [
+   "Na Zhao",
+   "Kejiang Chen",
+   "Weiming Zhang",
+   "Nenghai Yu"
+  ],
+  "n_auth": 4,
+  "container": "IEEE Transactions on Dependable and Secure Computing",
+  "volume": "23",
+  "issue": "2",
+  "page": "1955-1970",
+  "year": 2026,
+  "doi": "10.1109/tdsc.2025.3622253"
+ },
+ "mixedbit": {
+  "title": "Mixed-Bit Sampling Marking: Toward Unifying Document Authentication in Copy-Sensitive Graphical Codes",
+  "authors": [
+   "Jiale Chen",
+   "Li Dong",
+   "Wei Wang",
+   "Rangding Wang",
+   "Weiwei Sun",
+   "Yushu Zhang",
+   "Jiantao Zhou"
+  ],
+  "n_auth": 7,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "20",
+  "issue": null,
+  "page": "10620-10635",
+  "year": 2025,
+  "doi": "10.1109/tifs.2025.3616619"
+ },
+ "modelshield": {
+  "title": "ModelShield: Adaptive and Robust Watermark Against Model Extraction Attack",
+  "authors": [
+   "Kaiyi Pang",
+   "Tao Qi",
+   "Chuhan Wu",
+   "Minhao Bai",
+   "Minghu Jiang",
+   "Yongfeng Huang"
+  ],
+  "n_auth": 6,
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "volume": "20",
+  "issue": null,
+  "page": "1767-1782",
+  "year": 2025,
+  "doi": "10.1109/tifs.2025.3530691"
+ }
+}

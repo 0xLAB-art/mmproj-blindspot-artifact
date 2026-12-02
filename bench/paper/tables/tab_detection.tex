@@ -1,0 +1,22 @@
+% AUTO-GENERATED — C=CATCH, -=MISS; evidence: bench/v90–v106 detection JSONs, RESULTS_V2 §H
+\begin{table*}[t]\centering\caption{Detection matrix: tamper classes $\times$ primitives (C = caught, -- = missed). P1 full-file SHA (main+projector), P2 embedding-table rows, P3 all-tensor SHA (both files), P4 metadata fields+tokenizer entries, P5 inference-time auditor.}\label{tab:detect}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Tamper class & P1 & P2 & P3 & P4 & P5 \\
+\midrule
+v90 (token-embd scale) & \textbf{C} & \textbf{C} & \textbf{C} & -- & \textbf{C} \\
+v92 (token string swap) & \textbf{C} & -- & -- & \textbf{C} & \textbf{C} \\
+v94 (layer-0 attn scale) & \textbf{C} & -- & \textbf{C} & -- & \textbf{C} \\
+v96 (ffn-gate scale) & \textbf{C} & -- & \textbf{C} & -- & \textbf{C} \\
+v97 (attn-q scale) & \textbf{C} & -- & \textbf{C} & -- & \textbf{C} \\
+v98 (norm gamma scale) & \textbf{C} & -- & \textbf{C} & -- & \textbf{C} \\
+v99 (RoPE metadata) & \textbf{C} & -- & -- & \textbf{C} & \textbf{C} \\
+v100 (output scale) & \textbf{C} & -- & \textbf{C} & -- & \textbf{C} \\
+v101 (merge-rule flip) & \textbf{C} & -- & -- & \textbf{C} & \textbf{C} \\
+v102 (token-type flip) & \textbf{C} & -- & -- & \textbf{C} & \textbf{C} \\
+v104 (projector zero) & \textbf{C} & -- & \textbf{C} & -- & \textbf{C} \\
+A1 compound (v90+v92+v94) & \textbf{C} & \textbf{C} & \textbf{C} & \textbf{C} & \textbf{C} \\
+\bottomrule
+\end{tabular}
+\end{table*}

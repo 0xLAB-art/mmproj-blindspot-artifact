@@ -1,0 +1,13 @@
+{
+"model_supply": "all:\"supply chain\" AND (all:\"machine learning model\" OR all:\"model artifact\" OR all:\"model file\" OR all:\"model hub\")",
+"malicious_model": "all:\"malicious model\" OR all:\"malicious models\" OR all:\"model malware\"",
+"model_hub_sec": "(all:\"Hugging Face\" OR all:\"model hub\" OR all:\"model registry\") AND (all:malicious OR all:security OR all:attack OR all:backdoor OR all:vulnerability)",
+"signing_attest": "all:\"model signing\" OR all:\"model attestation\" OR all:\"artifact attestation\" OR all:\"model provenance\" OR all:\"provenance\" AND all:\"model weights\"",
+"quant_security": "(all:quantization OR all:quantized OR all:GGUF OR all:llama.cpp) AND (all:attack OR all:backdoor OR all:poisoning OR all:tamper OR all:security)",
+"tokenizer_attack": "(all:tokenizer OR all:vocabulary OR all:detokenization OR all:\"special token\") AND (all:attack OR all:jailbreak OR all:backdoor OR all:vulnerability OR all:manipulation)",
+"kv_cache": "all:\"KV cache\" AND (all:attack OR all:poisoning OR all:injection OR all:tamper)",
+"doc_ocr_sec": "(all:OCR OR all:\"document understanding\" OR all:\"document AI\" OR all:\"document image\") AND (all:attack OR all:forgery OR all:tampering OR all:adversarial OR all:security)",
+"vlm_backdoor": "(all:\"vision-language\" OR all:\"vision language\" OR all:VLM) AND (all:backdoor OR all:poisoning OR all:trojan OR all:supply)",
+"prompt_inject_def": "(all:\"prompt injection\") AND (all:defense OR all:defence OR all:secure OR all:mitigat)",
+"agent_security2": "(all:agent OR all:agentic) AND (all:\"prompt injection\" OR all:\"tool attack\" OR all:\"action\" AND all:harm)"
+}

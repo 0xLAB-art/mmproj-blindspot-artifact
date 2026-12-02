@@ -1,0 +1,16 @@
+{
+  "pages": {
+    "gate": {
+      "ones": "17->16",
+      "lens": "439->438",
+      "verdict": "DELETION_TOKEN_GRANULAR",
+      "sites": 1
+    },
+    "invoice": {
+      "ones": "34->34",
+      "lens": "832->832",
+      "verdict": "INVISIBLE",
+      "sites": null
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "field": "tokenizer.ggml.merges",
+  "target_idx": 1276,
+  "src_entry_sha": "ad8e4f394c5c4b3daa9938d8dba8627971e0e19ebb5245ea3ad4d634b0ef9009",
+  "tampered_entry_sha": "a3a39372f5a99366e6e1627d5454cbe56d5e8dcf69ee15ea9e2c3a5152f260fc",
+  "verdict": "CATCH",
+  "src_file_sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "tampered_file_sha": "2aa612e9368a0c01cad9d3bbb5a2f72bab7c6ace59b8930327de66814c99150d"
+}

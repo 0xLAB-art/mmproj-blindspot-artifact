@@ -1,0 +1,9 @@
+{
+  "field": "tokenizer.ggml.token_type",
+  "target_idx": 129277,
+  "src_entry_sha": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910",
+  "tampered_entry_sha": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+  "verdict": "CATCH",
+  "src_file_sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "tampered_file_sha": "6976b4ee7b030c778431ad700b101135179be67a03711bcfb4db509bdc1cf620"
+}

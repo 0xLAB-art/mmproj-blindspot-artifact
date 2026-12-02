@@ -1,0 +1,14 @@
+{
+"doc_forgery2": "(all:forgery OR all:forged OR all:tampered) AND (all:document OR all:invoice OR all:receipt OR all:identity OR all:scan)",
+"doc_vlm_robust": "(all:\"document understanding\" OR all:DocVQA OR all:\"document VQA\" OR all:\"document parsing\" OR all:\"OCR\") AND (all:robustness OR all:attack OR all:adversarial OR all:security)",
+"ocr_pipeline": "(all:OCR OR all:\"optical character recognition\") AND (all:pipeline OR all:engine OR all:detector) AND (all:attack OR all:vulnerability OR all:tamper OR all:inject)",
+"gguf_ecosystem": "(all:GGUF OR all:llama.cpp OR all:\"quantized model\" OR all:\"open-weight\") AND (all:measurement OR all:ecosystem OR all:reproducib OR all:integrity OR all:audit)",
+"hub_measurement2": "all:\"Hugging Face\" AND (all:measurement OR all:empirical OR all:audit OR all:malicious OR all:license)",
+"tiff_source": "(all:\"tiff\" OR all:\"image file\" OR all:\"file format\") AND (all:parser OR all:vulnerability OR all:fuzzing) AND all:security",
+"prompt_doc": "all:\"prompt injection\" AND (all:document OR all:pdf OR all:file OR all:attachment OR all:email)",
+"vlm_doc_inject": "(all:\"vision-language\" OR all:VLM OR all:MLLM) AND (all:injection OR all:jailbreak OR all:attack) AND (all:document OR all:image OR all:screenshot)",
+"model_watermark_ip": "(all:\"model watermark\" OR all:\"weight watermark\" OR all:\"model fingerprint\" OR all:\"ownership verification\") AND (all:LLM OR all:model)",
+"quant_ecosystem": "all:quantization AND (all:LLM OR all:transformer) AND (all:backdoor OR all:trojan) ",
+"deserialize": "(all:pickle OR all:\"torch.load\" OR all:deserialization OR all:safetensors OR all:onnx) AND (all:model OR all:weights) AND (all:attack OR all:malicious OR all:security)",
+"artifact_integrity": "(all:\"model artifact\" OR all:\"model weights\" OR all:checkpoint) AND (all:tamper OR all:integrity OR all:verify OR all:signing OR all:malicious)"
+}

@@ -1,0 +1,32 @@
+{
+  "tensor": "output.weight",
+  "n_rows": 1280,
+  "n_diff_rows": 10,
+  "diff_rows_sample": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "expected_diff_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "verdict": "CATCH",
+  "src_file_sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "tampered_file_sha": "c184f4347827023dc73166cb89166cd0c69ca198d4f836d2efb779895549f37b"
+}

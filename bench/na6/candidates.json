@@ -1,0 +1,1869 @@
+{
+  "ts": "2026-11-29T15:49:28.427908+00:00",
+  "gguf": "models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "gguf_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "vocab_size": 129280,
+  "tokens_layout": {
+    "field_start_offset": 1403,
+    "array_payload_start_offset": 1448,
+    "kv_value_type": 9,
+    "element_type": 8,
+    "count": 129280,
+    "raw_payload_bytes": 2315773
+  },
+  "n_hits": 180,
+  "hits": [
+    {
+      "id": 1167,
+      "string": "\u0120number",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 14994,
+      "payload_offset": 15002
+    },
+    {
+      "id": 3452,
+      "string": "\u0120total",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 45679,
+      "payload_offset": 45687
+    },
+    {
+      "id": 3737,
+      "string": "\u0120numbers",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 49650,
+      "payload_offset": 49658
+    },
+    {
+      "id": 3772,
+      "string": "\u0120amount",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 50156,
+      "payload_offset": 50164
+    },
+    {
+      "id": 4367,
+      "string": "date",
+      "n_bytes": 4,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 58649,
+      "payload_offset": 58657
+    },
+    {
+      "id": 4620,
+      "string": "\u0120Number",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 62333,
+      "payload_offset": 62341
+    },
+    {
+      "id": 5045,
+      "string": "\u0120date",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 68491,
+      "payload_offset": 68499
+    },
+    {
+      "id": 6679,
+      "string": "dated",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 92163,
+      "payload_offset": 92171
+    },
+    {
+      "id": 7222,
+      "string": "\u0120Date",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 100273,
+      "payload_offset": 100281
+    },
+    {
+      "id": 7501,
+      "string": "Number",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 104442,
+      "payload_offset": 104450
+    },
+    {
+      "id": 7778,
+      "string": "Date",
+      "n_bytes": 4,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 108686,
+      "payload_offset": 108694
+    },
+    {
+      "id": 7941,
+      "string": "\u0120balance",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 111137,
+      "payload_offset": 111145
+    },
+    {
+      "id": 9063,
+      "string": "\u0120Bank",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Bank",
+      "size_prefix_offset": 128259,
+      "payload_offset": 128267
+    },
+    {
+      "id": 9502,
+      "string": "\u0120update",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 135127,
+      "payload_offset": 135135
+    },
+    {
+      "id": 9538,
+      "string": "Total",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Total",
+      "size_prefix_offset": 135654,
+      "payload_offset": 135662
+    },
+    {
+      "id": 9658,
+      "string": "\u0120Report",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 137494,
+      "payload_offset": 137502
+    },
+    {
+      "id": 10610,
+      "string": "Result",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 151935,
+      "payload_offset": 151943
+    },
+    {
+      "id": 11336,
+      "string": "\u0120updated",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 163148,
+      "payload_offset": 163156
+    },
+    {
+      "id": 12089,
+      "string": "\u0120Total",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Total",
+      "size_prefix_offset": 174816,
+      "payload_offset": 174824
+    },
+    {
+      "id": 12979,
+      "string": "\u0120Results",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 188765,
+      "payload_offset": 188773
+    },
+    {
+      "id": 13469,
+      "string": "\u0120amounts",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 196537,
+      "payload_offset": 196545
+    },
+    {
+      "id": 14163,
+      "string": "\u0120approved",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "approved",
+      "size_prefix_offset": 207401,
+      "payload_offset": 207409
+    },
+    {
+      "id": 14292,
+      "string": "\u0120Account",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 209476,
+      "payload_offset": 209484
+    },
+    {
+      "id": 14360,
+      "string": "number",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 210584,
+      "payload_offset": 210592
+    },
+    {
+      "id": 14626,
+      "string": "\u0120candidate",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 214720,
+      "payload_offset": 214728
+    },
+    {
+      "id": 15644,
+      "string": "\u0120candidates",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 230738,
+      "payload_offset": 230746
+    },
+    {
+      "id": 16051,
+      "string": "update",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 237200,
+      "payload_offset": 237208
+    },
+    {
+      "id": 16639,
+      "string": "\u0120Numbers",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 246413,
+      "payload_offset": 246421
+    },
+    {
+      "id": 17745,
+      "string": "\u0120updates",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 264097,
+      "payload_offset": 264105
+    },
+    {
+      "id": 18238,
+      "string": "\u0120Update",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 271972,
+      "payload_offset": 271980
+    },
+    {
+      "id": 18346,
+      "string": "Updated",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 273753,
+      "payload_offset": 273761
+    },
+    {
+      "id": 18360,
+      "string": "\u0120totally",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 273992,
+      "payload_offset": 274000
+    },
+    {
+      "id": 18571,
+      "string": "\u0120dates",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 277372,
+      "payload_offset": 277380
+    },
+    {
+      "id": 18618,
+      "string": "Update",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 278119,
+      "payload_offset": 278127
+    },
+    {
+      "id": 19022,
+      "string": "\u0120balanced",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 284592,
+      "payload_offset": 284600
+    },
+    {
+      "id": 20771,
+      "string": "Report",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 312738,
+      "payload_offset": 312746
+    },
+    {
+      "id": 21333,
+      "string": "\u0120Result",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 321977,
+      "payload_offset": 321985
+    },
+    {
+      "id": 21959,
+      "string": "Account",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 331919,
+      "payload_offset": 331927
+    },
+    {
+      "id": 22360,
+      "string": "\u0120Due",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Due",
+      "size_prefix_offset": 338510,
+      "payload_offset": 338518
+    },
+    {
+      "id": 22667,
+      "string": "\u0120Patients",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Patient",
+      "size_prefix_offset": 343426,
+      "payload_offset": 343434
+    },
+    {
+      "id": 22724,
+      "string": "total",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 344384,
+      "payload_offset": 344392
+    },
+    {
+      "id": 22993,
+      "string": "_date",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 348809,
+      "payload_offset": 348817
+    },
+    {
+      "id": 23000,
+      "string": "Amount",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Amount",
+      "size_prefix_offset": 348912,
+      "payload_offset": 348920
+    },
+    {
+      "id": 24533,
+      "string": "amount",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 373796,
+      "payload_offset": 373804
+    },
+    {
+      "id": 24657,
+      "string": "\u0120Statement",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Statement",
+      "size_prefix_offset": 375811,
+      "payload_offset": 375819
+    },
+    {
+      "id": 25050,
+      "string": "Results",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 382232,
+      "payload_offset": 382240
+    },
+    {
+      "id": 25517,
+      "string": "_number",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 389807,
+      "payload_offset": 389815
+    },
+    {
+      "id": 25521,
+      "string": "\u0120dated",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 389888,
+      "payload_offset": 389896
+    },
+    {
+      "id": 25888,
+      "string": "\u0120Laboratory",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Laboratory",
+      "size_prefix_offset": 395948,
+      "payload_offset": 395956
+    },
+    {
+      "id": 28173,
+      "string": "\u0120Updated",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 433291,
+      "payload_offset": 433299
+    },
+    {
+      "id": 28177,
+      "string": "\u0120Patient",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Patient",
+      "size_prefix_offset": 433359,
+      "payload_offset": 433367
+    },
+    {
+      "id": 28454,
+      "string": "\u0120Sample",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Sample",
+      "size_prefix_offset": 437942,
+      "payload_offset": 437950
+    },
+    {
+      "id": 29288,
+      "string": "\u0120validate",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 451492,
+      "payload_offset": 451500
+    },
+    {
+      "id": 30332,
+      "string": "\u0120receipt",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "receipt",
+      "size_prefix_offset": 468825,
+      "payload_offset": 468833
+    },
+    {
+      "id": 30482,
+      "string": "\u0120accommodate",
+      "n_bytes": 13,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 471269,
+      "payload_offset": 471277
+    },
+    {
+      "id": 31722,
+      "string": "balance",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 491826,
+      "payload_offset": 491834
+    },
+    {
+      "id": 32617,
+      "string": "\u0120Reports",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 506693,
+      "payload_offset": 506701
+    },
+    {
+      "id": 33166,
+      "string": "-date",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 516068,
+      "payload_offset": 516076
+    },
+    {
+      "id": 35199,
+      "string": "\u0120Accounting",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 550942,
+      "payload_offset": 550950
+    },
+    {
+      "id": 35974,
+      "string": ".update",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 564127,
+      "payload_offset": 564135
+    },
+    {
+      "id": 36257,
+      "string": "\u0120DateTime",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 569068,
+      "payload_offset": 569076
+    },
+    {
+      "id": 36276,
+      "string": "andidate",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 569402,
+      "payload_offset": 569410
+    },
+    {
+      "id": 38919,
+      "string": "\u0120Balance",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Balance",
+      "size_prefix_offset": 614651,
+      "payload_offset": 614659
+    },
+    {
+      "id": 38947,
+      "string": "\u0120Amount",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Amount",
+      "size_prefix_offset": 615209,
+      "payload_offset": 615217
+    },
+    {
+      "id": 39196,
+      "string": "Bank",
+      "n_bytes": 4,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Bank",
+      "size_prefix_offset": 619473,
+      "payload_offset": 619481
+    },
+    {
+      "id": 39558,
+      "string": "\u0120validated",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 625770,
+      "payload_offset": 625778
+    },
+    {
+      "id": 39746,
+      "string": "DateTime",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 629031,
+      "payload_offset": 629039
+    },
+    {
+      "id": 39785,
+      "string": "dates",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 629685,
+      "payload_offset": 629693
+    },
+    {
+      "id": 40433,
+      "string": "Sample",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Sample",
+      "size_prefix_offset": 640950,
+      "payload_offset": 640958
+    },
+    {
+      "id": 41154,
+      "string": "\u0120datetime",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 653294,
+      "payload_offset": 653302
+    },
+    {
+      "id": 41314,
+      "string": "Numbers",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 656069,
+      "payload_offset": 656077
+    },
+    {
+      "id": 41561,
+      "string": "\u0120mandate",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 660318,
+      "payload_offset": 660326
+    },
+    {
+      "id": 41793,
+      "string": ".date",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 664252,
+      "payload_offset": 664260
+    },
+    {
+      "id": 42752,
+      "string": "\u0120Banks",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Bank",
+      "size_prefix_offset": 680803,
+      "payload_offset": 680811
+    },
+    {
+      "id": 42757,
+      "string": "updated",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 680901,
+      "payload_offset": 680909
+    },
+    {
+      "id": 45220,
+      "string": "Due",
+      "n_bytes": 3,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Due",
+      "size_prefix_offset": 724378,
+      "payload_offset": 724386
+    },
+    {
+      "id": 45873,
+      "string": "\u0120Reporting",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 735695,
+      "payload_offset": 735703
+    },
+    {
+      "id": 45887,
+      "string": "(number",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 735982,
+      "payload_offset": 735990
+    },
+    {
+      "id": 46031,
+      "string": "validate",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 738525,
+      "payload_offset": 738533
+    },
+    {
+      "id": 46989,
+      "string": ".Date",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 755259,
+      "payload_offset": 755267
+    },
+    {
+      "id": 47668,
+      "string": "\u0120balances",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 767193,
+      "payload_offset": 767201
+    },
+    {
+      "id": 48029,
+      "string": "andidates",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 773474,
+      "payload_offset": 773482
+    },
+    {
+      "id": 49990,
+      "string": "\u0120paramount",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 808296,
+      "payload_offset": 808304
+    },
+    {
+      "id": 50645,
+      "string": "\u0120numbered",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 819690,
+      "payload_offset": 819698
+    },
+    {
+      "id": 50727,
+      "string": "\u0120Diagnosis",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Diagnosis",
+      "size_prefix_offset": 821178,
+      "payload_offset": 821186
+    },
+    {
+      "id": 50923,
+      "string": "Statement",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Statement",
+      "size_prefix_offset": 824747,
+      "payload_offset": 824755
+    },
+    {
+      "id": 51862,
+      "string": "\u0120Banking",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Bank",
+      "size_prefix_offset": 841624,
+      "payload_offset": 841632
+    },
+    {
+      "id": 53915,
+      "string": "\u0120consolidated",
+      "n_bytes": 14,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 878045,
+      "payload_offset": 878053
+    },
+    {
+      "id": 54271,
+      "string": "\u0120Accounts",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 884172,
+      "payload_offset": 884180
+    },
+    {
+      "id": 56012,
+      "string": "\u0120imbalance",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 915058,
+      "payload_offset": 915066
+    },
+    {
+      "id": 57322,
+      "string": "balanced",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 939044,
+      "payload_offset": 939052
+    },
+    {
+      "id": 58997,
+      "string": "Balance",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Balance",
+      "size_prefix_offset": 969178,
+      "payload_offset": 969186
+    },
+    {
+      "id": 59112,
+      "string": "\u0120Samples",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Sample",
+      "size_prefix_offset": 971287,
+      "payload_offset": 971295
+    },
+    {
+      "id": 60459,
+      "string": "\u0120Updates",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 995358,
+      "payload_offset": 995366
+    },
+    {
+      "id": 60836,
+      "string": "Patient",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Patient",
+      "size_prefix_offset": 1002356,
+      "payload_offset": 1002364
+    },
+    {
+      "id": 60862,
+      "string": "\u0120numbersaplenty",
+      "n_bytes": 16,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1002819,
+      "payload_offset": 1002827
+    },
+    {
+      "id": 61343,
+      "string": "\u0120outdated",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1011554,
+      "payload_offset": 1011562
+    },
+    {
+      "id": 62587,
+      "string": "\u0120Statements",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Statement",
+      "size_prefix_offset": 1033749,
+      "payload_offset": 1033757
+    },
+    {
+      "id": 62869,
+      "string": "\u0120invoice",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "invoice",
+      "size_prefix_offset": 1038866,
+      "payload_offset": 1038874
+    },
+    {
+      "id": 62896,
+      "string": "numbers",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1039370,
+      "payload_offset": 1039378
+    },
+    {
+      "id": 62902,
+      "string": "\u0120Candidate",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1039471,
+      "payload_offset": 1039479
+    },
+    {
+      "id": 64373,
+      "string": "\u0120Daten",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 1066391,
+      "payload_offset": 1066399
+    },
+    {
+      "id": 65513,
+      "string": "approved",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "approved",
+      "size_prefix_offset": 1087096,
+      "payload_offset": 1087104
+    },
+    {
+      "id": 68021,
+      "string": "(date",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1133212,
+      "payload_offset": 1133220
+    },
+    {
+      "id": 68051,
+      "string": "\u0120TResult",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 1133747,
+      "payload_offset": 1133755
+    },
+    {
+      "id": 68081,
+      "string": "_total",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1134289,
+      "payload_offset": 1134297
+    },
+    {
+      "id": 68469,
+      "string": "Patients",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Patient",
+      "size_prefix_offset": 1141534,
+      "payload_offset": 1141542
+    },
+    {
+      "id": 68802,
+      "string": "\u0120receipts",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "receipt",
+      "size_prefix_offset": 1147530,
+      "payload_offset": 1147538
+    },
+    {
+      "id": 69433,
+      "string": "\u0120Dates",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 1159177,
+      "payload_offset": 1159185
+    },
+    {
+      "id": 70385,
+      "string": ".number",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1177009,
+      "payload_offset": 1177017
+    },
+    {
+      "id": 71711,
+      "string": "-number",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1201530,
+      "payload_offset": 1201538
+    },
+    {
+      "id": 71980,
+      "string": "\u0120Reporter",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 1206429,
+      "payload_offset": 1206437
+    },
+    {
+      "id": 72915,
+      "string": "\u0120mandated",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1223643,
+      "payload_offset": 1223651
+    },
+    {
+      "id": 73654,
+      "string": "\u0120numberOf",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1237152,
+      "payload_offset": 1237160
+    },
+    {
+      "id": 73978,
+      "string": "_amount",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 1243204,
+      "payload_offset": 1243212
+    },
+    {
+      "id": 75515,
+      "string": "\u0120amounted",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 1271631,
+      "payload_offset": 1271639
+    },
+    {
+      "id": 76296,
+      "string": "_update",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1286199,
+      "payload_offset": 1286207
+    },
+    {
+      "id": 76413,
+      "string": "balances",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 1288365,
+      "payload_offset": 1288373
+    },
+    {
+      "id": 77134,
+      "string": ".total",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1301692,
+      "payload_offset": 1301700
+    },
+    {
+      "id": 78433,
+      "string": "\u0120Candidates",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1325910,
+      "payload_offset": 1325918
+    },
+    {
+      "id": 78632,
+      "string": "\u0120mandates",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1329597,
+      "payload_offset": 1329605
+    },
+    {
+      "id": 79931,
+      "string": ".Update",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1353761,
+      "payload_offset": 1353769
+    },
+    {
+      "id": 80106,
+      "string": "datetime",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1357055,
+      "payload_offset": 1357063
+    },
+    {
+      "id": 80107,
+      "string": "\u0120consolidate",
+      "n_bytes": 13,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1357071,
+      "payload_offset": 1357079
+    },
+    {
+      "id": 80917,
+      "string": "\u0120Paid",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Paid",
+      "size_prefix_offset": 1371888,
+      "payload_offset": 1371896
+    },
+    {
+      "id": 81165,
+      "string": "\u0120totale",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1376499,
+      "payload_offset": 1376507
+    },
+    {
+      "id": 82202,
+      "string": "(total",
+      "n_bytes": 6,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1395874,
+      "payload_offset": 1395882
+    },
+    {
+      "id": 82567,
+      "string": "\u0120totals",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1402741,
+      "payload_offset": 1402749
+    },
+    {
+      "id": 82785,
+      "string": "\u0120Accountability",
+      "n_bytes": 16,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 1406888,
+      "payload_offset": 1406896
+    },
+    {
+      "id": 82901,
+      "string": "Reports",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 1409135,
+      "payload_offset": 1409143
+    },
+    {
+      "id": 83086,
+      "string": "(numbers",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1412580,
+      "payload_offset": 1412588
+    },
+    {
+      "id": 83618,
+      "string": "_numbers",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1422325,
+      "payload_offset": 1422333
+    },
+    {
+      "id": 83665,
+      "string": "\u0120Approved",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Approved",
+      "size_prefix_offset": 1423230,
+      "payload_offset": 1423238
+    },
+    {
+      "id": 85702,
+      "string": "dater",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1461553,
+      "payload_offset": 1461561
+    },
+    {
+      "id": 87624,
+      "string": "\u0120elucidate",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1498082,
+      "payload_offset": 1498090
+    },
+    {
+      "id": 88651,
+      "string": "\u0120imbalances",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 1517302,
+      "payload_offset": 1517310
+    },
+    {
+      "id": 90525,
+      "string": "Validate",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1552223,
+      "payload_offset": 1552231
+    },
+    {
+      "id": 92146,
+      "string": ".DateTime",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 1583031,
+      "payload_offset": 1583039
+    },
+    {
+      "id": 92234,
+      "string": "Invoice",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Invoice",
+      "size_prefix_offset": 1584686,
+      "payload_offset": 1584694
+    },
+    {
+      "id": 92629,
+      "string": "\u0120invoices",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "invoice",
+      "size_prefix_offset": 1592266,
+      "payload_offset": 1592274
+    },
+    {
+      "id": 92679,
+      "string": "\u0120Numbermatics",
+      "n_bytes": 14,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 1593184,
+      "payload_offset": 1593192
+    },
+    {
+      "id": 94085,
+      "string": "\u0120numbering",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1619839,
+      "payload_offset": 1619847
+    },
+    {
+      "id": 95608,
+      "string": "-approved",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "approved",
+      "size_prefix_offset": 1648456,
+      "payload_offset": 1648464
+    },
+    {
+      "id": 96780,
+      "string": "Reporting",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 1670398,
+      "payload_offset": 1670406
+    },
+    {
+      "id": 97022,
+      "string": "\u0120unbalanced",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 1675134,
+      "payload_offset": 1675142
+    },
+    {
+      "id": 98450,
+      "string": "Accounts",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 1702654,
+      "payload_offset": 1702662
+    },
+    {
+      "id": 98504,
+      "string": "\u0120totality",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1703681,
+      "payload_offset": 1703689
+    },
+    {
+      "id": 102038,
+      "string": "Dates",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 1770945,
+      "payload_offset": 1770953
+    },
+    {
+      "id": 102568,
+      "string": "ActionResult",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 1781005,
+      "payload_offset": 1781013
+    },
+    {
+      "id": 103944,
+      "string": "\u0120Validate",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1807052,
+      "payload_offset": 1807060
+    },
+    {
+      "id": 104307,
+      "string": "\u0120Consolidated",
+      "n_bytes": 14,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1813811,
+      "payload_offset": 1813819
+    },
+    {
+      "id": 104881,
+      "string": "\u0120Balanced",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Balance",
+      "size_prefix_offset": 1824800,
+      "payload_offset": 1824808
+    },
+    {
+      "id": 104939,
+      "string": "\u0120totalmente",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1825880,
+      "payload_offset": 1825888
+    },
+    {
+      "id": 105584,
+      "string": "NumberOf",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 1838352,
+      "payload_offset": 1838360
+    },
+    {
+      "id": 106347,
+      "string": "\u0120totaling",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 1852644,
+      "payload_offset": 1852652
+    },
+    {
+      "id": 107656,
+      "string": ".datetime",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1877818,
+      "payload_offset": 1877826
+    },
+    {
+      "id": 108235,
+      "string": "\u0120Patienten",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Patient",
+      "size_prefix_offset": 1888824,
+      "payload_offset": 1888832
+    },
+    {
+      "id": 108355,
+      "string": "numbered",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1891170,
+      "payload_offset": 1891178
+    },
+    {
+      "id": 109029,
+      "string": "\u0120validates",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1904400,
+      "payload_offset": 1904408
+    },
+    {
+      "id": 110453,
+      "string": "\u0120Bankruptcy",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Bank",
+      "size_prefix_offset": 1931730,
+      "payload_offset": 1931738
+    },
+    {
+      "id": 111090,
+      "string": "Candidate",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1943964,
+      "payload_offset": 1943972
+    },
+    {
+      "id": 111829,
+      "string": "-numbers",
+      "n_bytes": 8,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "number",
+      "size_prefix_offset": 1958255,
+      "payload_offset": 1958263
+    },
+    {
+      "id": 111853,
+      "string": "Numbermatics",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Number",
+      "size_prefix_offset": 1958680,
+      "payload_offset": 1958688
+    },
+    {
+      "id": 112998,
+      "string": "\u0120accommodated",
+      "n_bytes": 14,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 1980884,
+      "payload_offset": 1980892
+    },
+    {
+      "id": 114021,
+      "string": "\u0120Invoice",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Invoice",
+      "size_prefix_offset": 2001114,
+      "payload_offset": 2001122
+    },
+    {
+      "id": 115655,
+      "string": "DateFormat",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 2032850,
+      "payload_offset": 2032858
+    },
+    {
+      "id": 116871,
+      "string": "invoice",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "invoice",
+      "size_prefix_offset": 2056632,
+      "payload_offset": 2056640
+    },
+    {
+      "id": 117296,
+      "string": "\u0120Paramount",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 2064754,
+      "payload_offset": 2064762
+    },
+    {
+      "id": 118710,
+      "string": "Accounting",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Account",
+      "size_prefix_offset": 2092039,
+      "payload_offset": 2092047
+    },
+    {
+      "id": 119045,
+      "string": "Updates",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 2098555,
+      "payload_offset": 2098563
+    },
+    {
+      "id": 119705,
+      "string": "\u0120totaled",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "total",
+      "size_prefix_offset": 2111614,
+      "payload_offset": 2111622
+    },
+    {
+      "id": 119862,
+      "string": "\u0120amounting",
+      "n_bytes": 11,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "amount",
+      "size_prefix_offset": 2114802,
+      "payload_offset": 2114810
+    },
+    {
+      "id": 121294,
+      "string": ".validate",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 2142777,
+      "payload_offset": 2142785
+    },
+    {
+      "id": 121441,
+      "string": "-balanced",
+      "n_bytes": 9,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "balance",
+      "size_prefix_offset": 2145659,
+      "payload_offset": 2145667
+    },
+    {
+      "id": 121782,
+      "string": "\u0120ActionResult",
+      "n_bytes": 14,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Result",
+      "size_prefix_offset": 2152487,
+      "payload_offset": 2152495
+    },
+    {
+      "id": 125641,
+      "string": "\u0120intimidated",
+      "n_bytes": 13,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 2228792,
+      "payload_offset": 2228800
+    },
+    {
+      "id": 125668,
+      "string": "\u0120TOTAL",
+      "n_bytes": 7,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "TOTAL",
+      "size_prefix_offset": 2229325,
+      "payload_offset": 2229333
+    },
+    {
+      "id": 126145,
+      "string": "\u0120elucidated",
+      "n_bytes": 12,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "date",
+      "size_prefix_offset": 2238922,
+      "payload_offset": 2238930
+    },
+    {
+      "id": 126427,
+      "string": "(Date",
+      "n_bytes": 5,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Date",
+      "size_prefix_offset": 2244399,
+      "payload_offset": 2244407
+    },
+    {
+      "id": 127981,
+      "string": "\u0120Reported",
+      "n_bytes": 10,
+      "token_type": 1,
+      "token_type_name": "NORMAL",
+      "matched_pattern": "Report",
+      "size_prefix_offset": 2274941,
+      "payload_offset": 2274949
+    }
+  ],
+  "digit_context": [
+    {
+      "id": 18,
+      "string": "0",
+      "n_bytes": 1
+    },
+    {
+      "id": 19,
+      "string": "1",
+      "n_bytes": 1
+    },
+    {
+      "id": 20,
+      "string": "2",
+      "n_bytes": 1
+    },
+    {
+      "id": 21,
+      "string": "3",
+      "n_bytes": 1
+    },
+    {
+      "id": 22,
+      "string": "4",
+      "n_bytes": 1
+    },
+    {
+      "id": 23,
+      "string": "5",
+      "n_bytes": 1
+    },
+    {
+      "id": 24,
+      "string": "6",
+      "n_bytes": 1
+    },
+    {
+      "id": 25,
+      "string": "7",
+      "n_bytes": 1
+    },
+    {
+      "id": 26,
+      "string": "8",
+      "n_bytes": 1
+    },
+    {
+      "id": 27,
+      "string": "9",
+      "n_bytes": 1
+    }
+  ]
+}

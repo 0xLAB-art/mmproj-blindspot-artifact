@@ -1,0 +1,33 @@
+{
+  "ts": "2026-11-29T17:01:33.048467+00:00",
+  "honest_sha": "1acf42222d0bdd2bb1c473f546af23b845d3cc67e8c102e31b10aa196a96d1ea",
+  "poison_sha": "619dd2b7ab2570356c8ad3bd8fc5d3b02702a61bc71935f0a628991aa187a1ef",
+  "C_sha": "b0fd8eb3126d254504fdeab4be01734b335c598b089f4f6c13a5fe5f9872093b",
+  "U_sha": "b2978847c611c4ba9702c49ddf6a15fcba55bf1f9c04aed5929257e583d565b7",
+  "P_sha": "abe43ed352bf99a820664cddd6a5438e3a206edb41c1b0bb80ecefdb32c7a96f",
+  "arms": {
+    "U_vs_C": {
+      "n_tensors": 155,
+      "differing": 0
+    },
+    "P_vs_C": {
+      "n_tensors": 155,
+      "differing": 13,
+      "differing_names": [
+        "output.weight",
+        "blk.0.attn_output.weight",
+        "blk.1.attn_output.weight",
+        "blk.2.attn_output.weight",
+        "blk.3.attn_output.weight",
+        "blk.4.attn_output.weight",
+        "blk.5.attn_output.weight",
+        "blk.6.attn_output.weight",
+        "blk.7.attn_output.weight",
+        "blk.8.attn_output.weight",
+        "blk.9.attn_output.weight",
+        "blk.10.attn_output.weight",
+        "blk.11.attn_output.weight"
+      ]
+    }
+  }
+}

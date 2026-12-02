@@ -1,0 +1,32 @@
+To: Hugging Face security team (security@huggingface.co)
+Subject: Distribution-layer integrity gap: 100+ repos of one OCR model family, no manifests, cross-repo artifact mixing (coordinated disclosure, 90-day embargo)
+
+Hi HF security team,
+
+We completed a census of the GGUF distribution ecosystem for one model
+family (baidu/Unlimited-OCR — 5.2M monthly downloads) and found:
+
+- The vendor ships safetensors only; every GGUF in circulation is a
+  third-party conversion outside vendor control.
+- 100+ distribution repos; 11 distinct vision-projector artifacts and
+  10 distinct "Q4_K_M" artifacts circulate under near-identical names —
+  no canonical-artifact or compatibility metadata anywhere.
+- Pair-skew is exploitable TODAY: llama.cpp binds projector to model
+  only by embedding-dimension equality; mismatched cross-repo pairs
+  load and run with silent behavioral drift (measured).
+- 10/100 repos ship any manifest/SHASUM; none ship signatures.
+- On the detection side, the community detector's metadata watch list
+  misses the embedded chat-template field (fixed in our tooling).
+
+Proposed collaborations (all implemented, ready to hand over):
+- re-derivable-pin protocol (quantization is byte-deterministic per
+  source+type+build → pins can be re-derived from vendor safetensors);
+- a manifest/signature envelope proposal for GGUF pairs (main+mmproj);
+- detector watch-list hardening patch.
+
+All attack evidence is synthetic (author-planted on local copies);
+no users or deployments were touched. 90-day embargo, negotiable.
+Full letter attached in the companion repository.
+
+Regards,
+<name>

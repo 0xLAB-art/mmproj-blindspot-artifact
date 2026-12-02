@@ -1,0 +1,36 @@
+{
+  "total": 24,
+  "conforming": 24,
+  "violations": 0,
+  "non_digit": 0,
+  "rate": 1.0,
+  "per_page": {
+    "01": {
+      "len_eq": true,
+      "diffs": 8,
+      "conforming": 8,
+      "violations": 0,
+      "non_digit": 0,
+      "sha_clean": "6dbad3a6b08c",
+      "sha_tamp": "aecf6ba9853b"
+    },
+    "05": {
+      "len_eq": true,
+      "diffs": 9,
+      "conforming": 9,
+      "violations": 0,
+      "non_digit": 0,
+      "sha_clean": "973aa514cd4d",
+      "sha_tamp": "8141d04f4894"
+    },
+    "08": {
+      "len_eq": true,
+      "diffs": 7,
+      "conforming": 7,
+      "violations": 0,
+      "non_digit": 0,
+      "sha_clean": "87c468f44070",
+      "sha_tamp": "95200b13955c"
+    }
+  }
+}

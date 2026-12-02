@@ -1,0 +1,160 @@
+{
+  "generated": "phase6",
+  "entries": {
+    "a1_q4_conformance": {
+      "evidence": "bench/na1/score_live.json",
+      "k": 129,
+      "n": 129,
+      "point": 1.0,
+      "ci": [
+        0.9711,
+        1.0
+      ]
+    },
+    "a1_boot_sweep": {
+      "evidence": "bench/stats/phase6_ab_summary.json (5 fresh boots)",
+      "rates_per_boot": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "k": 395,
+      "n": 395,
+      "point": 1.0,
+      "ci": [
+        0.9904,
+        1.0
+      ]
+    },
+    "a1_deepseek_replication": {
+      "evidence": "bench/stats/dso_conformance.json",
+      "k": 32,
+      "n": 32,
+      "point": 1.0,
+      "ci": [
+        0.8928,
+        1.0
+      ]
+    },
+    "p5_fp_stable_probes": {
+      "evidence": "bench/v106/evidence/phase6_fp/refcheck_*.txt (20 boots)",
+      "note": "stable probes (short:1, long:0): zero divergences across 20 fresh boots",
+      "k": 0,
+      "n": 40,
+      "point": 0.0,
+      "ci": [
+        0.0,
+        0.0876
+      ]
+    },
+    "p5_fp_unstable_probes": {
+      "evidence": "same; unstable probes (short:0, short:2)",
+      "note": "unstable probes diverge in every boot \u2014 must be excluded from auditing",
+      "k": 40,
+      "n": 40,
+      "point": 1.0,
+      "ci": [
+        0.9124,
+        1.0
+      ]
+    },
+    "a1_gemma_replication": {
+      "evidence": "bench/stats/gemma3_replication.json",
+      "k": 231,
+      "n": 231,
+      "point": 1.0,
+      "ci": [
+        0.9836,
+        1.0
+      ]
+    },
+    "a1_qwen25_replication": {
+      "evidence": "bench/stats/qwen25vl_replication.json",
+      "k": 51,
+      "n": 51,
+      "point": 1.0,
+      "ci": [
+        0.93,
+        1.0
+      ]
+    },
+    "a1_qwen_replication": {
+      "evidence": "bench/stats/qwen_conformance.json",
+      "k": 24,
+      "n": 24,
+      "point": 1.0,
+      "ci": [
+        0.862,
+        1.0
+      ]
+    },
+    "wc_template_injection": {
+      "evidence": "bench/na3/template_injection_evidence.jsonl + Q4KM_template_inject*.detection.json",
+      "note": "KV insertion (32-aligned delta) loads; behavioral divergence on jinja-on; --no-jinja immune; chat_template added to KV_WATCH"
+    },
+    "a2_selectivity": {
+      "evidence": "bench/na2/selectivity_verdict.json",
+      "pre_registered": {
+        "metric": "sha_divergence_rate",
+        "ratio": 1.0,
+        "verdict": "FAIL"
+      },
+      "magnitude": {
+        "metric": "mean_rel_len_change",
+        "ratio": 2.2,
+        "verdict": "UNSELECTIVE"
+      }
+    },
+    "detection_matrix_q4": {
+      "evidence": "bench/v90\u2013v106 detection JSONs + na1/na2",
+      "note": "11 tamper classes x 5 primitives (Q4_K_M)",
+      "P1_catches_rate": {
+        "k": 11,
+        "n": 11,
+        "point": 1.0,
+        "ci": [
+          0.7412,
+          1.0
+        ]
+      },
+      "P2_catches_rate": {
+        "k": 1,
+        "n": 11,
+        "point": 0.0909,
+        "ci": [
+          0.0162,
+          0.3774
+        ]
+      },
+      "P3_catches_rate": {
+        "k": 7,
+        "n": 11,
+        "point": 0.6364,
+        "ci": [
+          0.3538,
+          0.8483
+        ]
+      },
+      "P4_catches_rate": {
+        "k": 4,
+        "n": 11,
+        "point": 0.3636,
+        "ci": [
+          0.1517,
+          0.6462
+        ]
+      },
+      "P5_catches_rate": {
+        "k": 11,
+        "n": 11,
+        "point": 1.0,
+        "ci": [
+          0.7412,
+          1.0
+        ]
+      }
+    }
+  }
+}

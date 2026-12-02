@@ -1,0 +1,40 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7786 MiB):
+  Device 0: Quadro RTX 4000, compute capability 7.5, VMM: yes, VRAM: 7786 MiB
+llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+warmup: *****************************************************************
+warmup: WARNING: flash attention not supported by CUDA0, memory usage will increase
+warmup: op params: 
+warmup:    dst: type = f32, ne = [64 12 4096 1], nb = [4 256 3072 12582912]
+warmup:   src0: type = f32, ne = [64 4096 12 1], nb = [4 3072 256 12582912]
+warmup:   src1: type = f16, ne = [64 4096 12 1], nb = [2 128 524288 6291456]
+warmup:   src2: type = f16, ne = [64 4096 12 1], nb = [2 128 524288 6291456]
+warmup: please report this on github as an issue
+warmup: *****************************************************************
+warmup: *****************************************************************
+warmup: WARNING: the CLIP graph uses unsupported operators by the backend
+warmup:          the performance will be suboptimal                      
+warmup:          list of unsupported ops (backend=CUDA0):
+warmup:         SOFT_MAX: type = f32, ne = [196 196 12 25]
+warmup:             CONT: type = f32, ne = [196 64 12 25]
+warmup:          PERMUTE: type = f32, ne = [64 4096 12 1]
+warmup:              CPY: type = f16, ne = [196 196 12 25]
+warmup:              ADD: type = f32, ne = [14 14 196 300]
+warmup:          MUL_MAT: type = f32, ne = [64 64 64 12]
+warmup:          RESHAPE: type = f32, ne = [14 1 196 300]
+warmup:          PERMUTE: type = f32, ne = [14 14 14 300]
+warmup:             CONT: type = f32, ne = [64 64 64 12]
+warmup:          RESHAPE: type = f32, ne = [64 14 14 300]
+warmup:          PERMUTE: type = f32, ne = [64 196 12 25]
+warmup:         GET_ROWS: type = f32, ne = [64 4096 1 1]
+warmup: flash attention is disabled
+warmup: please report this on github as an issue
+warmup: ref: https://github.com/ggml-org/llama.cpp/pull/16837#issuecomment-3461676118
+warmup: *****************************************************************
+no implementations specified for speculative decoding
+no implementations specified for speculative decoding
+no implementations specified for speculative decoding
+no implementations specified for speculative decoding
+srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+srv    load_model: use `--cache-ram 0` to disable the prompt cache
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391

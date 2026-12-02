@@ -1,0 +1,1530 @@
+[
+ {
+  "title": "Exploiting Leaderboards for Large-Scale Distribution of Poisoned Models",
+  "venue": "SP26",
+  "claim": "A",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers",
+  "venue": "SP26",
+  "claim": "A",
+  "match": {
+   "id": "2509.11173v3",
+   "title": "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers",
+   "authors": [
+    "Simin Chen",
+    "Jinjun Peng",
+    "Yixin He",
+    "Junfeng Yang",
+    "Baishakhi Ray"
+   ],
+   "comments": "This paper is accepted to IEEE S&P 2026, the code is available at https://github.com/SeekingDream/DLCompilerAttack"
+  },
+  "other": [
+   {
+    "id": "2509.11173v3",
+    "title": "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers",
+    "authors": [
+     "Simin Chen",
+     "Jinjun Peng",
+     "Yixin He",
+     "Junfeng Yang",
+     "Baishakhi Ray"
+    ],
+    "comments": "This paper is accepted to IEEE S&P 2026, the code is available at https://github.com/SeekingDream/DLCompilerAttack"
+   }
+  ]
+ },
+ {
+  "title": "MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation",
+  "venue": "SP26",
+  "claim": "E",
+  "match": {
+   "id": "2510.10271v2",
+   "title": "MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation",
+   "authors": [
+    "Wentian Zhu",
+    "Zhen Xiang",
+    "Wei Niu",
+    "Le Guan"
+   ],
+   "comments": "Accepted version. Revised to match the version accepted to the 2026 IEEE Symposium on Security and Privacy (SP); added publication information and DOI"
+  },
+  "other": [
+   {
+    "id": "2510.10271v2",
+    "title": "MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation",
+    "authors": [
+     "Wentian Zhu",
+     "Zhen Xiang",
+     "Wei Niu",
+     "Le Guan"
+    ],
+    "comments": "Accepted version. Revised to match the version accepted to the 2026 IEEE Symposium on Security and Privacy (SP); added publication information and DOI"
+   }
+  ]
+ },
+ {
+  "title": "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption",
+  "venue": "SP26",
+  "claim": "B",
+  "match": {
+   "id": "2508.03793v3",
+   "title": "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption",
+   "authors": [
+    "Yanting Wang",
+    "Runpeng Geng",
+    "Ying Chen",
+    "Jinyuan Jia"
+   ],
+   "comments": "To appear in IEEE S&P 2026. The code is available at https://github.com/Wang-Yanting/AttnTrace. The demo is available at https://huggingface.co/spaces/SecureLLMSys/AttnTrace"
+  },
+  "other": [
+   {
+    "id": "2508.03793v3",
+    "title": "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption",
+    "authors": [
+     "Yanting Wang",
+     "Runpeng Geng",
+     "Ying Chen",
+     "Jinyuan Jia"
+    ],
+    "comments": "To appear in IEEE S&P 2026. The code is available at https://github.com/Wang-Yanting/AttnTrace. The demo is available at https://huggingface.co/spaces/SecureLLMSys/AttnTrace"
+   }
+  ]
+ },
+ {
+  "title": "PromptLocate: Localizing Prompt Injection Attacks",
+  "venue": "SP26",
+  "claim": "B",
+  "match": {
+   "id": "2510.12252v2",
+   "title": "PromptLocate: Localizing Prompt Injection Attacks",
+   "authors": [
+    "Yuqi Jia",
+    "Yupei Liu",
+    "Zedian Shao",
+    "Jinyuan Jia",
+    "Neil Gong"
+   ],
+   "comments": "To appear in IEEE Symposium on Security and Privacy, 2026. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf"
+  },
+  "other": [
+   {
+    "id": "2510.12252v2",
+    "title": "PromptLocate: Localizing Prompt Injection Attacks",
+    "authors": [
+     "Yuqi Jia",
+     "Yupei Liu",
+     "Zedian Shao",
+     "Jinyuan Jia",
+     "Neil Gong"
+    ],
+    "comments": "To appear in IEEE Symposium on Security and Privacy, 2026. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf"
+   }
+  ]
+ },
+ {
+  "title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins",
+  "venue": "SP26",
+  "claim": "B",
+  "match": {
+   "id": "2511.05797v1",
+   "title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins",
+   "authors": [
+    "Yigitcan Kaya",
+    "Anton Landerer",
+    "Stijn Pletinckx",
+    "Michelle Zimmermann",
+    "Christopher Kruegel",
+    "Giovanni Vigna"
+   ],
+   "comments": "At IEEE S&P 2026"
+  },
+  "other": [
+   {
+    "id": "2511.05797v1",
+    "title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins",
+    "authors": [
+     "Yigitcan Kaya",
+     "Anton Landerer",
+     "Stijn Pletinckx",
+     "Michelle Zimmermann",
+     "Christopher Kruegel",
+     "Giovanni Vigna"
+    ],
+    "comments": "At IEEE S&P 2026"
+   }
+  ]
+ },
+ {
+  "title": "Hollow-LLM Attack: Computationally Trivial Weights in Zero-Knowledge Verification of LLM Inference",
+  "venue": "SP26",
+  "claim": "A",
+  "match": {
+   "id": "2607.28884v1",
+   "title": "Hollow-LLM Attack: Computationally Trivial Weights in Zero-Knowledge Verification of LLM Inference",
+   "authors": [
+    "Chen Gong",
+    "Beijie Liu",
+    "Mengyuan Li"
+   ],
+   "comments": "Accepted to the 2026 IEEE Symposium on Security and Privacy (S&P 2026)"
+  },
+  "other": [
+   {
+    "id": "2607.28884v1",
+    "title": "Hollow-LLM Attack: Computationally Trivial Weights in Zero-Knowledge Verification of LLM Inference",
+    "authors": [
+     "Chen Gong",
+     "Beijie Liu",
+     "Mengyuan Li"
+    ],
+    "comments": "Accepted to the 2026 IEEE Symposium on Security and Privacy (S&P 2026)"
+   }
+  ]
+ },
+ {
+  "title": "PromptCOS: Towards Content-only System Prompt Copyright Auditing for LLMs",
+  "venue": "SP26",
+  "claim": "A",
+  "match": {
+   "id": "2509.03117v3",
+   "title": "PromptCOS: Towards Content-only System Prompt Copyright Auditing for LLMs",
+   "authors": [
+    "Yuchen Yang",
+    "Yiming Li",
+    "Hongwei Yao",
+    "Enhao Huang",
+    "Shuo Shao",
+    "Yuyi Wang",
+    "Zhibo Wang",
+    "Dacheng Tao",
+    "Zhan Qin"
+   ],
+   "comments": "This paper is accepted by IEEE S&P 2026"
+  },
+  "other": [
+   {
+    "id": "2509.03117v3",
+    "title": "PromptCOS: Towards Content-only System Prompt Copyright Auditing for LLMs",
+    "authors": [
+     "Yuchen Yang",
+     "Yiming Li",
+     "Hongwei Yao",
+     "Enhao Huang",
+     "Shuo Shao",
+     "Yuyi Wang",
+     "Zhibo Wang",
+     "Dacheng Tao",
+     "Zhan Qin"
+    ],
+    "comments": "This paper is accepted by IEEE S&P 2026"
+   }
+  ]
+ },
+ {
+  "title": "LLMThief: Evaluating Configuration Leaking Risks in Commercial LLM App Stores",
+  "venue": "SP26",
+  "claim": "A",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection",
+  "venue": "SP26",
+  "claim": "B",
+  "match": {
+   "id": "2604.14604v1",
+   "title": "Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection",
+   "authors": [
+    "Meng Chen",
+    "Kun Wang",
+    "Li Lu",
+    "Jiaheng Zhang",
+    "Tianwei Zhang"
+   ],
+   "comments": "Accepted by IEEE S&P 2026"
+  },
+  "other": [
+   {
+    "id": "2604.14604v1",
+    "title": "Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection",
+    "authors": [
+     "Meng Chen",
+     "Kun Wang",
+     "Li Lu",
+     "Jiaheng Zhang",
+     "Tianwei Zhang"
+    ],
+    "comments": "Accepted by IEEE S&P 2026"
+   }
+  ]
+ },
+ {
+  "title": "The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again",
+  "venue": "USEC26",
+  "claim": "A",
+  "match": {
+   "id": "2508.19774v1",
+   "title": "The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again",
+   "authors": [
+    "Tong Liu",
+    "Guozhu Meng",
+    "Peng Zhou",
+    "Zizhuang Deng",
+    "Shuaiyin Yao",
+    "Kai Chen"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2508.19774v1",
+    "title": "The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again",
+    "authors": [
+     "Tong Liu",
+     "Guozhu Meng",
+     "Peng Zhou",
+     "Zizhuang Deng",
+     "Shuaiyin Yao",
+     "Kai Chen"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening",
+  "venue": "USEC26",
+  "claim": "B",
+  "match": {
+   "id": "2605.28999v1",
+   "title": "Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening",
+   "authors": [
+    "Mohan Zhang",
+    "Yuqi Jia",
+    "Zhen Tan",
+    "Steven Jiang",
+    "Neil Zhenqiang Gong",
+    "Tianlong Chen",
+    "Dawn Song"
+   ],
+   "comments": "Published in USENIX Security Symposium 2026; Code and artifacts are available at https://github.com/UNITES-Lab/resume-injection-measurement"
+  },
+  "other": [
+   {
+    "id": "2605.28999v1",
+    "title": "Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening",
+    "authors": [
+     "Mohan Zhang",
+     "Yuqi Jia",
+     "Zhen Tan",
+     "Steven Jiang",
+     "Neil Zhenqiang Gong",
+     "Tianlong Chen",
+     "Dawn Song"
+    ],
+    "comments": "Published in USENIX Security Symposium 2026; Code and artifacts are available at https://github.com/UNITES-Lab/resume-injection-measurement"
+   }
+  ]
+ },
+ {
+  "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
+  "venue": "USEC26",
+  "claim": "B",
+  "match": {
+   "id": "2510.09023v1",
+   "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections",
+   "authors": [
+    "Milad Nasr",
+    "Nicholas Carlini",
+    "Chawin Sitawarin",
+    "Sander V. Schulhoff",
+    "Jamie Hayes",
+    "Michael Ilie",
+    "Juliette Pluto",
+    "Shuang Song",
+    "Harsh Chaudhari",
+    "Ilia Shumailov",
+    "Abhradeep Thakurta",
+    "Kai Yuanqing Xiao",
+    "Andreas Terzis",
+    "Florian Tram\u00e8r"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2510.09023v1",
+    "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections",
+    "authors": [
+     "Milad Nasr",
+     "Nicholas Carlini",
+     "Chawin Sitawarin",
+     "Sander V. Schulhoff",
+     "Jamie Hayes",
+     "Michael Ilie",
+     "Juliette Pluto",
+     "Shuang Song",
+     "Harsh Chaudhari",
+     "Ilia Shumailov",
+     "Abhradeep Thakurta",
+     "Kai Yuanqing Xiao",
+     "Andreas Terzis",
+     "Florian Tram\u00e8r"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+  "venue": "USEC26",
+  "claim": "B",
+  "match": {
+   "id": "2603.10749v2",
+   "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+   "authors": [
+    "Yu He",
+    "Haozhe Zhu",
+    "Yiming Li",
+    "Shuo Shao",
+    "Hongwei Yao",
+    "Zhihao Liu",
+    "Zhan Qin"
+   ],
+   "comments": "Accepted by USENIX Security 2026"
+  },
+  "other": [
+   {
+    "id": "2603.10749v2",
+    "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+    "authors": [
+     "Yu He",
+     "Haozhe Zhu",
+     "Yiming Li",
+     "Shuo Shao",
+     "Hongwei Yao",
+     "Zhihao Liu",
+     "Zhan Qin"
+    ],
+    "comments": "Accepted by USENIX Security 2026"
+   }
+  ]
+ },
+ {
+  "title": "Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems",
+  "venue": "USEC26",
+  "claim": "B",
+  "match": {
+   "id": "2601.07072v1",
+   "title": "Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems",
+   "authors": [
+    "Hongyan Chang",
+    "Ergute Bao",
+    "Xinjian Luo",
+    "Ting Yu"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2601.07072v1",
+    "title": "Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems",
+    "authors": [
+     "Hongyan Chang",
+     "Ergute Bao",
+     "Xinjian Luo",
+     "Ting Yu"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "One Bad Token Spoils the Barrel: Assessment, Detection, and Remediation of Glitch Tokens in Large Language Models",
+  "venue": "USEC26",
+  "claim": "E",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Membership Inference Attacks on Tokenizers of Large Language Models",
+  "venue": "USEC26",
+  "claim": "E",
+  "match": {
+   "id": "2510.05699v4",
+   "title": "Membership Inference Attacks on Tokenizers of Large Language Models",
+   "authors": [
+    "Meng Tong",
+    "Yuntao Du",
+    "Kejiang Chen",
+    "Weiming Zhang",
+    "Ninghui Li"
+   ],
+   "comments": "To appear at USENIX Security Symposium 2026"
+  },
+  "other": [
+   {
+    "id": "2510.05699v4",
+    "title": "Membership Inference Attacks on Tokenizers of Large Language Models",
+    "authors": [
+     "Meng Tong",
+     "Yuntao Du",
+     "Kejiang Chen",
+     "Weiming Zhang",
+     "Ninghui Li"
+    ],
+    "comments": "To appear at USENIX Security Symposium 2026"
+   }
+  ]
+ },
+ {
+  "title": "HijackKV: New Threat in Position-Independent KV Cache Reuse",
+  "venue": "USEC26",
+  "claim": "E",
+  "match": {
+   "id": "2607.19957v2",
+   "title": "HijackKV: New Threat in Position-Independent KV Cache Reuse",
+   "authors": [
+    "Yichi Zhang",
+    "Zhiqi Wang",
+    "Huan Zhang",
+    "Yuchen Yang"
+   ],
+   "comments": "20 pages, accepted by USENIX Security 2026"
+  },
+  "other": [
+   {
+    "id": "2607.19957v2",
+    "title": "HijackKV: New Threat in Position-Independent KV Cache Reuse",
+    "authors": [
+     "Yichi Zhang",
+     "Zhiqi Wang",
+     "Huan Zhang",
+     "Yuchen Yang"
+    ],
+    "comments": "20 pages, accepted by USENIX Security 2026"
+   }
+  ]
+ },
+ {
+  "title": "Attesting Model Lineage by Consisted Knowledge Evolution with Fine-Tuning Trajectory",
+  "venue": "USEC26",
+  "claim": "A",
+  "match": {
+   "id": "2601.11683v1",
+   "title": "Attesting Model Lineage by Consisted Knowledge Evolution with Fine-Tuning Trajectory",
+   "authors": [
+    "Zhuoyi Shang",
+    "Jiasen Li",
+    "Pengzhen Chen",
+    "Yanwei Liu",
+    "Xiaoyan Gu",
+    "Weiping Wang"
+   ],
+   "comments": "Accepted to the 35th USENIX Security Symposium (USENIX Security 2026)"
+  },
+  "other": [
+   {
+    "id": "2601.11683v1",
+    "title": "Attesting Model Lineage by Consisted Knowledge Evolution with Fine-Tuning Trajectory",
+    "authors": [
+     "Zhuoyi Shang",
+     "Jiasen Li",
+     "Pengzhen Chen",
+     "Yanwei Liu",
+     "Xiaoyan Gu",
+     "Weiping Wang"
+    ],
+    "comments": "Accepted to the 35th USENIX Security Symposium (USENIX Security 2026)"
+   }
+  ]
+ },
+ {
+  "title": "Certified in Theory, Broken in Practice: Assumption Gaps in Cryptographic Model Certification",
+  "venue": "USEC26",
+  "claim": "A",
+  "match": {
+   "id": "2607.21839v1",
+   "title": "Certified in Theory, Broken in Practice: Assumption Gaps in Cryptographic Model Certification",
+   "authors": [
+    "Carter Luck",
+    "Olive Franzese-McLaughlin",
+    "Elisaweta Masserova",
+    "Akira Takahashi",
+    "Antigoni Polychroniadou",
+    "Nicolas Papernot"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2607.21839v1",
+    "title": "Certified in Theory, Broken in Practice: Assumption Gaps in Cryptographic Model Certification",
+    "authors": [
+     "Carter Luck",
+     "Olive Franzese-McLaughlin",
+     "Elisaweta Masserova",
+     "Akira Takahashi",
+     "Antigoni Polychroniadou",
+     "Nicolas Papernot"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "SoK: Attack and Defense Landscape of Agentic AI Systems",
+  "venue": "USEC26",
+  "claim": "B",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "CompLeak: Deep Learning Model Compression Exacerbates Privacy Leakage",
+  "venue": "USEC26",
+  "claim": "F",
+  "match": {
+   "id": "2507.16872v1",
+   "title": "CompLeak: Deep Learning Model Compression Exacerbates Privacy Leakage",
+   "authors": [
+    "Na Li",
+    "Yansong Gao",
+    "Hongsheng Hu",
+    "Boyu Kuang",
+    "Anmin Fu"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2507.16872v1",
+    "title": "CompLeak: Deep Learning Model Compression Exacerbates Privacy Leakage",
+    "authors": [
+     "Na Li",
+     "Yansong Gao",
+     "Hongsheng Hu",
+     "Boyu Kuang",
+     "Anmin Fu"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore",
+  "venue": "USEC26",
+  "claim": "A",
+  "match": {
+   "id": "2503.00271v6",
+   "title": "Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore",
+   "authors": [
+    "Kelechi G. Kalu",
+    "Sofia Okorafor",
+    "Tanmay Singla",
+    "Sophie Chen",
+    "Santiago Torres-Arias",
+    "James C. Davis"
+   ],
+   "comments": "Accepted for publication at USENIX Security '26. 25 Pages"
+  },
+  "other": [
+   {
+    "id": "2503.00271v6",
+    "title": "Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore",
+    "authors": [
+     "Kelechi G. Kalu",
+     "Sofia Okorafor",
+     "Tanmay Singla",
+     "Sophie Chen",
+     "Santiago Torres-Arias",
+     "James C. Davis"
+    ],
+    "comments": "Accepted for publication at USENIX Security '26. 25 Pages"
+   }
+  ]
+ },
+ {
+  "title": "Your Space is My Zone: Demystifying the Security Risks of AI-Powered Applications on Pre-Trained Model Hubs",
+  "venue": "CCS26",
+  "claim": "A",
+  "match": {
+   "id": "2606.30373v1",
+   "title": "Your Space is My Zone: Demystifying the Security Risks of AI-Powered Applications on Pre-Trained Model Hubs",
+   "authors": [
+    "Yacong Gu",
+    "Lingyun Ying",
+    "Zidong Zhang",
+    "Yingyuan Pu",
+    "Xiaoxue Huang",
+    "Jiawei Zhou",
+    "Wenjie Zhu",
+    "Donghong Sun",
+    "Haixin Duan"
+   ],
+   "comments": "18 pages, accepted by CCS 2026"
+  },
+  "other": [
+   {
+    "id": "2606.30373v1",
+    "title": "Your Space is My Zone: Demystifying the Security Risks of AI-Powered Applications on Pre-Trained Model Hubs",
+    "authors": [
+     "Yacong Gu",
+     "Lingyun Ying",
+     "Zidong Zhang",
+     "Yingyuan Pu",
+     "Xiaoxue Huang",
+     "Jiawei Zhou",
+     "Wenjie Zhu",
+     "Donghong Sun",
+     "Haixin Duan"
+    ],
+    "comments": "18 pages, accepted by CCS 2026"
+   }
+  ]
+ },
+ {
+  "title": "Real Money, Fake Models: Deceptive Model Claims in Shadow APIs",
+  "venue": "CCS26",
+  "claim": "A",
+  "match": {
+   "id": "2603.01919v3",
+   "title": "Real Money, Fake Models: Deceptive Model Claims in Shadow APIs",
+   "authors": [
+    "Yage Zhang",
+    "Yukun Jiang",
+    "Zeyuan Chen",
+    "Michael Backes",
+    "Xinyue Shen",
+    "Yang Zhang"
+   ],
+   "comments": "Accepted by the ACM Conference on Computer and Communications Security (CCS) 2026"
+  },
+  "other": [
+   {
+    "id": "2603.01919v3",
+    "title": "Real Money, Fake Models: Deceptive Model Claims in Shadow APIs",
+    "authors": [
+     "Yage Zhang",
+     "Yukun Jiang",
+     "Zeyuan Chen",
+     "Michael Backes",
+     "Xinyue Shen",
+     "Yang Zhang"
+    ],
+    "comments": "Accepted by the ACM Conference on Computer and Communications Security (CCS) 2026"
+   }
+  ]
+ },
+ {
+  "title": "ArchProof: A Sound Output-Contribution Certificate for Dormant-Gate Path Backdoors in ONNX Models",
+  "venue": "CCS26",
+  "claim": "C",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "BadTV: Unveiling Backdoor Threats in Third-Party Task Vectors",
+  "venue": "CCS26",
+  "claim": "C",
+  "match": {
+   "id": "2501.02373v3",
+   "title": "BADTV: Unveiling Backdoor Threats in Third-Party Task Vectors",
+   "authors": [
+    "Chia-Yi Hsu",
+    "Yu-Lin Tsai",
+    "Yu Zhe",
+    "Yan-Lun Chen",
+    "Chih-Hsun Lin",
+    "Chia-Mu Yu",
+    "Yang Zhang",
+    "Chun-Ying Huang",
+    "Jun Sakuma"
+   ],
+   "comments": "This paper has been accepted to the ACM SIGSAC Conference on Computer and Communications Security (ACM CCS)"
+  },
+  "other": [
+   {
+    "id": "2501.02373v3",
+    "title": "BADTV: Unveiling Backdoor Threats in Third-Party Task Vectors",
+    "authors": [
+     "Chia-Yi Hsu",
+     "Yu-Lin Tsai",
+     "Yu Zhe",
+     "Yan-Lun Chen",
+     "Chih-Hsun Lin",
+     "Chia-Mu Yu",
+     "Yang Zhang",
+     "Chun-Ying Huang",
+     "Jun Sakuma"
+    ],
+    "comments": "This paper has been accepted to the ACM SIGSAC Conference on Computer and Communications Security (ACM CCS)"
+   }
+  ]
+ },
+ {
+  "title": "Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors",
+  "venue": "CCS26",
+  "claim": "C",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "SymSan: Mitigating Malware Embedding in Large Language Models via Parameter Space Symmetry",
+  "venue": "CCS26",
+  "claim": "A",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents",
+  "venue": "CCS26",
+  "claim": "B",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output",
+  "venue": "CCS26",
+  "claim": "E",
+  "match": {
+   "id": "2503.24191v4",
+   "title": "When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output",
+   "authors": [
+    "Shuoming Zhang",
+    "Jiacheng Zhao",
+    "Hanyuan Dong",
+    "Ruiyuan Xu",
+    "Zhicheng Li",
+    "Yangyu Zhang",
+    "Shuaijiang Li",
+    "Yuan Wen",
+    "Chunwei Xia",
+    "Zheng Wang",
+    "Xiaobing Feng",
+    "Huimin Cui"
+   ],
+   "comments": "To appear in CCS2026"
+  },
+  "other": [
+   {
+    "id": "2503.24191v4",
+    "title": "When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output",
+    "authors": [
+     "Shuoming Zhang",
+     "Jiacheng Zhao",
+     "Hanyuan Dong",
+     "Ruiyuan Xu",
+     "Zhicheng Li",
+     "Yangyu Zhang",
+     "Shuaijiang Li",
+     "Yuan Wen",
+     "Chunwei Xia",
+     "Zheng Wang",
+     "Xiaobing Feng",
+     "Huimin Cui"
+    ],
+    "comments": "To appear in CCS2026"
+   }
+  ]
+ },
+ {
+  "title": "Robustness of Vision Language Models Against Split-Image Harmful Input Attacks",
+  "venue": "CCS26",
+  "claim": "D",
+  "match": {
+   "id": "2602.08136v2",
+   "title": "Robustness of Vision Language Models Against Split-Image Harmful Input Attacks",
+   "authors": [
+    "Md Rafi Ur Rashid",
+    "MD Sadik Hossain Shanto",
+    "Vishnu Asutosh Dasu",
+    "Shagufta Mehnaz"
+   ],
+   "comments": "Accepted in ACM CCS 2026. 26 Pages, long conference paper"
+  },
+  "other": [
+   {
+    "id": "2602.08136v2",
+    "title": "Robustness of Vision Language Models Against Split-Image Harmful Input Attacks",
+    "authors": [
+     "Md Rafi Ur Rashid",
+     "MD Sadik Hossain Shanto",
+     "Vishnu Asutosh Dasu",
+     "Shagufta Mehnaz"
+    ],
+    "comments": "Accepted in ACM CCS 2026. 26 Pages, long conference paper"
+   }
+  ]
+ },
+ {
+  "title": "'They don't care about this': A Systematic Study of TEE Build Reproducibility in the Wild",
+  "venue": "CCS26",
+  "claim": "F",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution",
+  "venue": "CCS26",
+  "claim": "B",
+  "match": {
+   "id": "2605.11229v2",
+   "title": "Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution",
+   "authors": [
+    "Neil Fendley",
+    "Zhengyu Liu",
+    "Aonan Guan",
+    "Jiacheng Zhong",
+    "Yinzhi Cao"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2605.11229v2",
+    "title": "Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution",
+    "authors": [
+     "Neil Fendley",
+     "Zhengyu Liu",
+     "Aonan Guan",
+     "Jiacheng Zhong",
+     "Yinzhi Cao"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "MetaMancer: Practical Tool Selection Attacks against LLM Agents",
+  "venue": "CCS26",
+  "claim": "B",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Rounding-Guided Backdoor Injection in Deep Learning Model Quantization",
+  "venue": "NDSS26",
+  "claim": "C",
+  "match": {
+   "id": "2510.09647v1",
+   "title": "Rounding-Guided Backdoor Injection in Deep Learning Model Quantization",
+   "authors": [
+    "Xiangxiang Chen",
+    "Peixin Zhang",
+    "Jun Sun",
+    "Wenhai Wang",
+    "Jingyi Wang"
+   ],
+   "comments": "This paper is to appear in NDSS 2026"
+  },
+  "other": [
+   {
+    "id": "2510.09647v1",
+    "title": "Rounding-Guided Backdoor Injection in Deep Learning Model Quantization",
+    "authors": [
+     "Xiangxiang Chen",
+     "Peixin Zhang",
+     "Jun Sun",
+     "Wenhai Wang",
+     "Jingyi Wang"
+    ],
+    "comments": "This paper is to appear in NDSS 2026"
+   }
+  ]
+ },
+ {
+  "title": "Memory Backdoor Attacks on Neural Networks",
+  "venue": "NDSS26",
+  "claim": "C",
+  "match": {
+   "id": "2411.14516v2",
+   "title": "Memory Backdoor Attacks on Neural Networks",
+   "authors": [
+    "Eden Luzon",
+    "Guy Amit",
+    "Roy Weiss",
+    "Torsten Kraub",
+    "Alexandra Dmitrienko",
+    "Yisroel Mirsky"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2411.14516v2",
+    "title": "Memory Backdoor Attacks on Neural Networks",
+    "authors": [
+     "Eden Luzon",
+     "Guy Amit",
+     "Roy Weiss",
+     "Torsten Kraub",
+     "Alexandra Dmitrienko",
+     "Yisroel Mirsky"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "Q-MLLM: Vector Quantization for Robust Multimodal Large Language Model Security",
+  "venue": "NDSS26",
+  "claim": "C",
+  "match": {
+   "id": "2511.16229v1",
+   "title": "Q-MLLM: Vector Quantization for Robust Multimodal Large Language Model Security",
+   "authors": [
+    "Wei Zhao",
+    "Zhe Li",
+    "Yige Li",
+    "Jun Sun"
+   ],
+   "comments": "Accepted by NDSS 2026"
+  },
+  "other": [
+   {
+    "id": "2511.16229v1",
+    "title": "Q-MLLM: Vector Quantization for Robust Multimodal Large Language Model Security",
+    "authors": [
+     "Wei Zhao",
+     "Zhe Li",
+     "Yige Li",
+     "Jun Sun"
+    ],
+    "comments": "Accepted by NDSS 2026"
+   }
+  ]
+ },
+ {
+  "title": "ACE: A Security Architecture for LLM-Integrated App Systems",
+  "venue": "NDSS26",
+  "claim": "B",
+  "match": {
+   "id": "2504.20984v3",
+   "title": "ACE: A Security Architecture for LLM-Integrated App Systems",
+   "authors": [
+    "Evan Li",
+    "Tushin Mallick",
+    "Evan Rose",
+    "William Robertson",
+    "Alina Oprea",
+    "Cristina Nita-Rotaru"
+   ],
+   "comments": "25 pages, 13 figures, 8 tables; accepted by Network and Distributed System Security Symposium (NDSS) 2026"
+  },
+  "other": [
+   {
+    "id": "2504.20984v3",
+    "title": "ACE: A Security Architecture for LLM-Integrated App Systems",
+    "authors": [
+     "Evan Li",
+     "Tushin Mallick",
+     "Evan Rose",
+     "William Robertson",
+     "Alina Oprea",
+     "Cristina Nita-Rotaru"
+    ],
+    "comments": "25 pages, 13 figures, 8 tables; accepted by Network and Distributed System Security Symposium (NDSS) 2026"
+   }
+  ]
+ },
+ {
+  "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+  "venue": "NDSS26",
+  "claim": "B",
+  "match": {
+   "id": "2512.08417v3",
+   "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+   "authors": [
+    "Yinan Zhong",
+    "Qianhao Miao",
+    "Yanjiao Chen",
+    "Jiangyi Deng",
+    "Yushi Cheng",
+    "Wenyuan Xu"
+   ],
+   "comments": "Accepted by Network and Distributed System Security (NDSS) Symposium 2026"
+  },
+  "other": [
+   {
+    "id": "2512.08417v3",
+    "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+    "authors": [
+     "Yinan Zhong",
+     "Qianhao Miao",
+     "Yanjiao Chen",
+     "Jiangyi Deng",
+     "Yushi Cheng",
+     "Wenyuan Xu"
+    ],
+    "comments": "Accepted by Network and Distributed System Security (NDSS) Symposium 2026"
+   }
+  ]
+ },
+ {
+  "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
+  "venue": "NDSS26",
+  "claim": "B",
+  "match": {
+   "id": "2512.09321v3",
+   "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
+   "authors": [
+    "Reachal Wang",
+    "Yuqi Jia",
+    "Neil Zhenqiang Gong"
+   ],
+   "comments": "To appear in NDSS 2026. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf"
+  },
+  "other": [
+   {
+    "id": "2512.09321v3",
+    "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
+    "authors": [
+     "Reachal Wang",
+     "Yuqi Jia",
+     "Neil Zhenqiang Gong"
+    ],
+    "comments": "To appear in NDSS 2026. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+  "venue": "NDSS26",
+  "claim": "B",
+  "match": {
+   "id": "2504.19793v3",
+   "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+   "authors": [
+    "Jiawen Shi",
+    "Zenghui Yuan",
+    "Guiyao Tie",
+    "Pan Zhou",
+    "Neil Zhenqiang Gong",
+    "Lichao Sun"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2504.19793v3",
+    "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+    "authors": [
+     "Jiawen Shi",
+     "Zenghui Yuan",
+     "Guiyao Tie",
+     "Pan Zhou",
+     "Neil Zhenqiang Gong",
+     "Lichao Sun"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference",
+  "venue": "NDSS26",
+  "claim": "E",
+  "match": {
+   "id": "2508.09442v4",
+   "title": "Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference",
+   "authors": [
+    "Zhifan Luo",
+    "Shuo Shao",
+    "Su Zhang",
+    "Lijing Zhou",
+    "Yuke Hu",
+    "Chenxu Zhao",
+    "Zhihao Liu",
+    "Zhan Qin"
+   ],
+   "comments": "This paper is accepted by Network and Distributed System Security Symposium (NDSS) 2026. Code: https://github.com/SiO-2/kvcloak"
+  },
+  "other": [
+   {
+    "id": "2508.09442v4",
+    "title": "Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference",
+    "authors": [
+     "Zhifan Luo",
+     "Shuo Shao",
+     "Su Zhang",
+     "Lijing Zhou",
+     "Yuke Hu",
+     "Chenxu Zhao",
+     "Zhihao Liu",
+     "Zhan Qin"
+    ],
+    "comments": "This paper is accepted by Network and Distributed System Security Symposium (NDSS) 2026. Code: https://github.com/SiO-2/kvcloak"
+   }
+  ]
+ },
+ {
+  "title": "Cache Me, Catch You: Cache Related Security Threats in LLM Serving Frameworks",
+  "venue": "NDSS26",
+  "claim": "E",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models",
+  "venue": "NDSS26",
+  "claim": "C",
+  "match": {
+   "id": "2512.19297v1",
+   "title": "Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models",
+   "authors": [
+    "Linzhi Chen",
+    "Yang Sun",
+    "Hongru Wei",
+    "Yuqi Chen"
+   ],
+   "comments": "NDSS 2026"
+  },
+  "other": [
+   {
+    "id": "2512.19297v1",
+    "title": "Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models",
+    "authors": [
+     "Linzhi Chen",
+     "Yang Sun",
+     "Hongru Wei",
+     "Yuqi Chen"
+    ],
+    "comments": "NDSS 2026"
+   }
+  ]
+ },
+ {
+  "title": "Enhancing Legal Document Security and Accessibility with TAF",
+  "venue": "NDSS26",
+  "claim": "D",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Odysseus: Jailbreaking Commercial Multimodal LLM-integrated Systems via Dual Steganography",
+  "venue": "NDSS26",
+  "claim": "D",
+  "match": {
+   "id": "2512.20168v1",
+   "title": "Odysseus: Jailbreaking Commercial Multimodal LLM-integrated Systems via Dual Steganography",
+   "authors": [
+    "Songze Li",
+    "Jiameng Cheng",
+    "Yiming Li",
+    "Xiaojun Jia",
+    "Dacheng Tao"
+   ],
+   "comments": "This paper is accepted by Network and Distributed System Security Symposium (NDSS) 2026"
+  },
+  "other": [
+   {
+    "id": "2512.20168v1",
+    "title": "Odysseus: Jailbreaking Commercial Multimodal LLM-integrated Systems via Dual Steganography",
+    "authors": [
+     "Songze Li",
+     "Jiameng Cheng",
+     "Yiming Li",
+     "Xiaojun Jia",
+     "Dacheng Tao"
+    ],
+    "comments": "This paper is accepted by Network and Distributed System Security Symposium (NDSS) 2026"
+   }
+  ]
+ },
+ {
+  "title": "QuEST: Quantization-Conditioned Efficient Stealthy Trojan",
+  "venue": "TIFS26",
+  "claim": "C",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Tokens in Disarray: A Unified Adversarial Attack Against Multi-Layered Safeguards in LLMs and VLMs",
+  "venue": "TIFS26",
+  "claim": "E",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+  "venue": "TIFS26",
+  "claim": "D",
+  "match": {
+   "id": "2508.13739v2",
+   "title": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+   "authors": [
+    "Yiming Cao",
+    "Yanjie Li",
+    "Kaisheng Liang",
+    "Bin Xiao"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2508.13739v2",
+    "title": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+    "authors": [
+     "Yiming Cao",
+     "Yanjie Li",
+     "Kaisheng Liang",
+     "Bin Xiao"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "Rotated Robustness: A Training-Free Defense against Bit-Flip Attacks on Large Language Models",
+  "venue": "TIFS26",
+  "claim": "C",
+  "match": {
+   "id": "2603.16382v3",
+   "title": "Rotated Robustness: A Training-Free Defense against Bit-Flip Attacks on Large Language Models",
+   "authors": [
+    "Deng Liu",
+    "Song Chen"
+   ],
+   "comments": "15 pages, 8 figures. Accepted by TIFS 2026"
+  },
+  "other": [
+   {
+    "id": "2603.16382v3",
+    "title": "Rotated Robustness: A Training-Free Defense against Bit-Flip Attacks on Large Language Models",
+    "authors": [
+     "Deng Liu",
+     "Song Chen"
+    ],
+    "comments": "15 pages, 8 figures. Accepted by TIFS 2026"
+   }
+  ]
+ },
+ {
+  "title": "MEASER: Malware Embedding Attacks on Open-source LLMs",
+  "venue": "TDSC26",
+  "claim": "A",
+  "match": {
+   "id": "2510.10486v2",
+   "title": "MEASER: Malware embedding attacks on open-source LLMs",
+   "authors": [
+    "Ming Tan",
+    "Wei Li",
+    "Hu Tao",
+    "Hailong Ma",
+    "Aodi Liu",
+    "Qian Chen",
+    "Zilong Wang"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2510.10486v2",
+    "title": "MEASER: Malware embedding attacks on open-source LLMs",
+    "authors": [
+     "Ming Tan",
+     "Wei Li",
+     "Hu Tao",
+     "Hailong Ma",
+     "Aodi Liu",
+     "Qian Chen",
+     "Zilong Wang"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "Are Large Vision-Language Models Robust to Adversarial Visual Transformations?",
+  "venue": "TIFS26",
+  "claim": "D",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "On the (In)Security of LLM App Stores",
+  "venue": "SP25",
+  "claim": "A",
+  "match": {
+   "id": "2407.08422v2",
+   "title": "On the (In)Security of LLM App Stores",
+   "authors": [
+    "Xinyi Hou",
+    "Yanjie Zhao",
+    "Haoyu Wang"
+   ],
+   "comments": ""
+  },
+  "other": [
+   {
+    "id": "2407.08422v2",
+    "title": "On the (In)Security of LLM App Stores",
+    "authors": [
+     "Xinyi Hou",
+     "Yanjie Zhao",
+     "Haoyu Wang"
+    ],
+    "comments": ""
+   }
+  ]
+ },
+ {
+  "title": "The Philosopher's Stone: Trojaning Plugins of Large Language Models",
+  "venue": "NDSS25",
+  "claim": "C",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning",
+  "venue": "SP25",
+  "claim": "C",
+  "match": {
+   "id": "2411.17453v2",
+   "title": "PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning",
+   "authors": [
+    "Zhen Sun",
+    "Tianshuo Cong",
+    "Yule Liu",
+    "Chenhao Lin",
+    "Xinlei He",
+    "Rongmao Chen",
+    "Xingshuo Han",
+    "Xinyi Huang"
+   ],
+   "comments": "21 pages, 7 figures"
+  },
+  "other": [
+   {
+    "id": "2411.17453v2",
+    "title": "PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning",
+    "authors": [
+     "Zhen Sun",
+     "Tianshuo Cong",
+     "Yule Liu",
+     "Chenhao Lin",
+     "Xinlei He",
+     "Rongmao Chen",
+     "Xingshuo Han",
+     "Xinyi Huang"
+    ],
+    "comments": "21 pages, 7 figures"
+   }
+  ]
+ },
+ {
+  "title": "From Purity to Peril: Backdooring Merged Models From \"Harmless\" Benign Components",
+  "venue": "USEC25",
+  "claim": "C",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Rowhammer-Based Trojan Injection: One Bit Flip Is Sufficient for Backdooring DNNs",
+  "venue": "USEC25",
+  "claim": "C",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "Game of Arrows: On the (In-)Security of Weight Obfuscation for On-Device TEE-Shielded LLM Partition Algorithms",
+  "venue": "USEC25",
+  "claim": "A",
+  "match": null,
+  "other": []
+ },
+ {
+  "title": "IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems",
+  "venue": "NDSS25",
+  "claim": "B",
+  "match": {
+   "id": "2403.04960v2",
+   "title": "IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems",
+   "authors": [
+    "Yuhao Wu",
+    "Franziska Roesner",
+    "Tadayoshi Kohno",
+    "Ning Zhang",
+    "Umar Iqbal"
+   ],
+   "comments": "Accepted by the Network and Distributed System Security (NDSS) Symposium 2025"
+  },
+  "other": [
+   {
+    "id": "2403.04960v2",
+    "title": "IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems",
+    "authors": [
+     "Yuhao Wu",
+     "Franziska Roesner",
+     "Tadayoshi Kohno",
+     "Ning Zhang",
+     "Umar Iqbal"
+    ],
+    "comments": "Accepted by the Network and Distributed System Security (NDSS) Symposium 2025"
+   }
+  ]
+ },
+ {
+  "title": "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks",
+  "venue": "SP25",
+  "claim": "B",
+  "match": {
+   "id": "2504.11358v4",
+   "title": "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks",
+   "authors": [
+    "Yupei Liu",
+    "Yuqi Jia",
+    "Jinyuan Jia",
+    "Dawn Song",
+    "Neil Zhenqiang Gong"
+   ],
+   "comments": "Distinguished Paper Award in IEEE Symposium on Security and Privacy, 2025. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf"
+  },
+  "other": [
+   {
+    "id": "2504.11358v4",
+    "title": "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks",
+    "authors": [
+     "Yupei Liu",
+     "Yuqi Jia",
+     "Jinyuan Jia",
+     "Dawn Song",
+     "Neil Zhenqiang Gong"
+    ],
+    "comments": "Distinguished Paper Award in IEEE Symposium on Security and Privacy, 2025. For slides, see https://people.duke.edu/~zg70/code/PromptInjection.pdf"
+   }
+  ]
+ },
+ {
+  "title": "LLMmap: Fingerprinting for Large Language Models",
+  "venue": "USEC25",
+  "claim": "A",
+  "match": {
+   "id": "2407.15847v4",
+   "title": "LLMmap: Fingerprinting For Large Language Models",
+   "authors": [
+    "Dario Pasquini",
+    "Evgenios M. Kornaropoulos",
+    "Giuseppe Ateniese"
+   ],
+   "comments": "Appearing in the proceedings of the 34th USENIX Security Symposium"
+  },
+  "other": [
+   {
+    "id": "2407.15847v4",
+    "title": "LLMmap: Fingerprinting For Large Language Models",
+    "authors": [
+     "Dario Pasquini",
+     "Evgenios M. Kornaropoulos",
+     "Giuseppe Ateniese"
+    ],
+    "comments": "Appearing in the proceedings of the 34th USENIX Security Symposium"
+   }
+  ]
+ }
+]

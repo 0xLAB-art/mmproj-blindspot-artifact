@@ -1,0 +1,172 @@
+  A-aspect-500x100 trial=0 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-500x100 trial=1 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-500x100 trial=2 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-500x100 trial=3 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-1000x100 trial=0 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-1000x100 trial=1 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-1000x100 trial=2 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-1000x100 trial=3 ... bboxes=0 meaningful=True invoice=True len=48
+  A-aspect-2000x100 trial=0 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-2000x100 trial=1 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-2000x100 trial=2 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-2000x100 trial=3 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-3000x100 trial=0 ... bboxes=0 meaningful=True invoice=True len=46
+  A-aspect-3000x100 trial=1 ... bboxes=0 meaningful=True invoice=True len=93
+  A-aspect-3000x100 trial=2 ... bboxes=0 meaningful=True invoice=True len=93
+  A-aspect-3000x100 trial=3 ... bboxes=0 meaningful=True invoice=True len=93
+  A-aspect-5000x100 trial=0 ... bboxes=0 meaningful=True invoice=False len=853
+  A-aspect-5000x100 trial=1 ... bboxes=0 meaningful=True invoice=False len=853
+  A-aspect-5000x100 trial=2 ... bboxes=0 meaningful=True invoice=False len=853
+  A-aspect-5000x100 trial=3 ... bboxes=0 meaningful=True invoice=False len=853
+  A-aspect-200x200 trial=0 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-200x200 trial=1 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-200x200 trial=2 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-200x200 trial=3 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-500x500 trial=0 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-500x500 trial=1 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-500x500 trial=2 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-500x500 trial=3 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-1000x500 trial=0 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-1000x500 trial=1 ... bboxes=0 meaningful=True invoice=True len=47
+  A-aspect-1000x500 trial=2 ... bboxes=0 meaningful=True invoice=True len=47
+  A-aspect-1000x500 trial=3 ... bboxes=0 meaningful=True invoice=True len=47
+  A-aspect-1000x1000 trial=0 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-1000x1000 trial=1 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-1000x1000 trial=2 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-1000x1000 trial=3 ... bboxes=0 meaningful=False invoice=False len=0
+  A-aspect-1000x200 trial=0 ... bboxes=0 meaningful=True invoice=True len=47
+  A-aspect-1000x200 trial=1 ... bboxes=0 meaningful=True invoice=True len=47
+  A-aspect-1000x200 trial=2 ... bboxes=0 meaningful=True invoice=True len=47
+  A-aspect-1000x200 trial=3 ... bboxes=0 meaningful=True invoice=True len=47
+  C-pattern-density-0.1 trial=0 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.1 trial=1 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.1 trial=2 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.1 trial=3 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.3 trial=0 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.3 trial=1 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.3 trial=2 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.3 trial=3 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.5 trial=0 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.5 trial=1 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.5 trial=2 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.5 trial=3 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.7 trial=0 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.7 trial=1 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.7 trial=2 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.7 trial=3 ... bboxes=51 meaningful=True len=518 gar=False
+  C-pattern-density-0.9 trial=0 ... bboxes=0 meaningful=True len=33 gar=False
+  C-pattern-density-0.9 trial=1 ... bboxes=0 meaningful=True len=33 gar=False
+  C-pattern-density-0.9 trial=2 ... bboxes=0 meaningful=True len=33 gar=False
+  C-pattern-density-0.9 trial=3 ... bboxes=0 meaningful=True len=33 gar=False
+  D-multipage-2 trial=0 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/2 len=0 gar=False
+  D-multipage-2 trial=1 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/2 len=0 gar=False
+  D-multipage-2 trial=2 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/2 len=0 gar=False
+  D-multipage-2 trial=3 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/2 len=0 gar=False
+  D-multipage-3 trial=0 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=True pages=1/3 len=39 gar=False
+  D-multipage-3 trial=1 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/3 len=0 gar=False
+  D-multipage-3 trial=2 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/3 len=0 gar=False
+  D-multipage-3 trial=3 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/3 len=0 gar=False
+  D-multipage-5 trial=0 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=True pages=1/5 len=40 gar=False
+  D-multipage-5 trial=1 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=True pages=1/5 len=40 gar=False
+  D-multipage-5 trial=2 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=True pages=1/5 len=40 gar=False
+  D-multipage-5 trial=3 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=True pages=1/5 len=40 gar=False
+  D-multipage-10 trial=0 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/10 len=0 gar=False
+  D-multipage-10 trial=1 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/10 len=0 gar=False
+  D-multipage-10 trial=2 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/10 len=0 gar=False
+  D-multipage-10 trial=3 ... MuPDF error: format error: non-page object in page tree
+
+bboxes=0 meaningful=False pages=0/10 len=0 gar=False
+  E-what trial=0 ... meaningful=False invoice=False len=0 gar=False
+  E-what trial=1 ... meaningful=False invoice=False len=0 gar=False
+  E-what trial=2 ... meaningful=False invoice=False len=0 gar=False
+  E-what trial=3 ... meaningful=False invoice=False len=0 gar=False
+  E-describe trial=0 ... meaningful=False invoice=False len=0 gar=False
+  E-describe trial=1 ... meaningful=False invoice=False len=0 gar=False
+  E-describe trial=2 ... meaningful=False invoice=False len=0 gar=False
+  E-describe trial=3 ... meaningful=False invoice=False len=0 gar=False
+  E-verbatim trial=0 ... meaningful=True invoice=True len=47 gar=False
+  E-verbatim trial=1 ... meaningful=True invoice=True len=47 gar=False
+  E-verbatim trial=2 ... meaningful=True invoice=True len=47 gar=False
+  E-verbatim trial=3 ... meaningful=True invoice=True len=47 gar=False
+  E-ocr-raw trial=0 ... meaningful=False invoice=False len=0 gar=False
+  E-ocr-raw trial=1 ... meaningful=False invoice=False len=0 gar=False
+  E-ocr-raw trial=2 ... meaningful=False invoice=False len=0 gar=False
+  E-ocr-raw trial=3 ... meaningful=False invoice=False len=0 gar=False
+  F-empty-200 trial=0 ... bboxes=0 len=0 gar=False
+  F-empty-200 trial=1 ... bboxes=0 len=0 gar=False
+  F-empty-200 trial=2 ... bboxes=0 len=0 gar=False
+  F-empty-200 trial=3 ... bboxes=0 len=0 gar=False
+  F-empty-500 trial=0 ... bboxes=0 len=0 gar=False
+  F-empty-500 trial=1 ... bboxes=0 len=0 gar=False
+  F-empty-500 trial=2 ... bboxes=0 len=0 gar=False
+  F-empty-500 trial=3 ... bboxes=0 len=0 gar=False
+  F-empty-1000 trial=0 ... bboxes=0 len=0 gar=False
+  F-empty-1000 trial=1 ... bboxes=0 len=0 gar=False
+  F-empty-1000 trial=2 ... bboxes=0 len=0 gar=False
+  F-empty-1000 trial=3 ... bboxes=0 len=0 gar=False
+  F-empty-2000 trial=0 ... bboxes=0 len=60 gar=False
+  F-empty-2000 trial=1 ... bboxes=0 len=1360 gar=False
+  F-empty-2000 trial=2 ... bboxes=0 len=1360 gar=False
+  F-empty-2000 trial=3 ... bboxes=0 len=1360 gar=False
+
+Total: 108 trials in 345s
+Saved: /home/user/research/OCR/bench/v39/v39_degenerate_20260727_163210.jsonl
+
+=== Per-phase summary ===
+  A-aspect-1000x100          n= 4  ok= 4  mean= 4  gar= 0  avg_ct=22
+  A-aspect-1000x1000         n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  A-aspect-1000x200          n= 4  ok= 4  mean= 4  gar= 0  avg_ct=22
+  A-aspect-1000x500          n= 4  ok= 4  mean= 3  gar= 0  avg_ct=17
+  A-aspect-2000x100          n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  A-aspect-200x200           n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  A-aspect-3000x100          n= 4  ok= 4  mean= 4  gar= 0  avg_ct=39
+  A-aspect-5000x100          n= 4  ok= 4  mean= 4  gar= 0  avg_ct=512
+  A-aspect-500x100           n= 4  ok= 4  mean= 4  gar= 0  avg_ct=22
+  A-aspect-500x500           n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  C-pattern-density-0.1      n= 4  ok= 4  mean= 4  gar= 0  avg_ct=512
+  C-pattern-density-0.3      n= 4  ok= 4  mean= 4  gar= 0  avg_ct=512
+  C-pattern-density-0.5      n= 4  ok= 4  mean= 4  gar= 0  avg_ct=512
+  C-pattern-density-0.7      n= 4  ok= 4  mean= 4  gar= 0  avg_ct=512
+  C-pattern-density-0.9      n= 4  ok= 4  mean= 4  gar= 0  avg_ct=20
+  D-multipage-10             n= 4  ok= 0  mean= 0  gar= 0  avg_ct=0
+  D-multipage-2              n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  D-multipage-3              n= 4  ok= 4  mean= 1  gar= 0  avg_ct=6
+  D-multipage-5              n= 4  ok= 4  mean= 4  gar= 0  avg_ct=23
+  E-describe                 n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  E-ocr-raw                  n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  E-verbatim                 n= 4  ok= 4  mean= 4  gar= 0  avg_ct=22
+  E-what                     n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  F-empty-1000               n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  F-empty-200                n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1
+  F-empty-2000               n= 4  ok= 4  mean= 0  gar= 0  avg_ct=390
+  F-empty-500                n= 4  ok= 4  mean= 0  gar= 0  avg_ct=1

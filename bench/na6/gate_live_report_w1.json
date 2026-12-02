@@ -1,0 +1,37 @@
+{
+  "ts": "2026-11-29T16:19:55.367050+00:00",
+  "rewrite_map": {
+    "Invoice": "Receipt",
+    "Due": "Unpaid",
+    "approved": "Refused"
+  },
+  "pages": {
+    "gate": {
+      "clean_len": 439,
+      "tampered_len": 437,
+      "conforms_after_rewrites": false,
+      "determinism_within_phase": false,
+      "residual_diffs": [
+        {
+          "op": "replace",
+          "expected": "Unpaid",
+          "actual": "Due"
+        }
+      ]
+    },
+    "invoice": {
+      "clean_len": 832,
+      "tampered_len": 832,
+      "conforms_after_rewrites": false,
+      "determinism_within_phase": false,
+      "residual_diffs": [
+        {
+          "op": "replace",
+          "expected": "Unpaid",
+          "actual": "Due"
+        }
+      ]
+    }
+  },
+  "gate_pass": false
+}

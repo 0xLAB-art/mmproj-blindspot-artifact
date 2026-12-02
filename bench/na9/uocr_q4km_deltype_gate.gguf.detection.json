@@ -1,0 +1,18 @@
+{
+  "ts": "2026-11-29T16:01:00.067584+00:00",
+  "operation": "token_type deletion swap (NORMAL->CONTROL on digit token)",
+  "target_id": 19,
+  "token_string": "1",
+  "old_type": 1,
+  "new_type": 3,
+  "bytes_changed": 4,
+  "src_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "dst_sha256": "5e8caa9ebd2de4f39deba8d5b25637573fe5a8410e20a1a73b3d1f967c853ea3",
+  "checks": {
+    "exactly_target_type_flipped": true,
+    "tokens_untouched": true,
+    "tensor_content_all_identical": true,
+    "file_size_unchanged": true
+  },
+  "all_pass": true
+}

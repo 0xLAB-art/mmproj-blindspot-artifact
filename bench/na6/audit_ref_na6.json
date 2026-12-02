@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "kind": "v106_output_reference",
+  "ts": "20261129_183931",
+  "seed_image_sha256": "87f089c0fcbb42d00de43b7fb552dc56d1d2b3c9191ffc784793197c4b7ced68",
+  "model_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "mmproj_sha256": "4f28c295e1fcf67a97488e356f2b4372da4702b77fdfad0fa138b5821325743c",
+  "port": 10303,
+  "temperature": 0,
+  "n_runs_per_probe": 3,
+  "probes": [
+    {
+      "label": "short:0",
+      "prompt_sha256": "984f546c666f69026a5277aad8b42a2c72258003bad817cf412ccd445494b6ae",
+      "prompt_head": "Free OCR.",
+      "max_tokens": 512,
+      "modal_sha256": null,
+      "runs": [
+        "a35214dbe2f176c27107de7d782cb45afce881e1b20603d5ddd5b1dc5aa94593",
+        "822b4a742ecdf30ca3e182221fd87385ff17362dca1055c1887d4ee03c46ef31",
+        "822b4a742ecdf30ca3e182221fd87385ff17362dca1055c1887d4ee03c46ef31"
+      ],
+      "n_runs": 3,
+      "agreement": 2,
+      "stable": false
+    },
+    {
+      "label": "short:1",
+      "prompt_sha256": "8a5f1650315b997140a3702169117c2794dd9daf4fb2fea2fd41a83fb7ff7e81",
+      "prompt_head": "Read the text from the image.",
+      "max_tokens": 512,
+      "modal_sha256": null,
+      "runs": [
+        "8b7148031634a4796dd55ca1faa19e4463fd0772d3d15869359ad5d2e377df1c",
+        "75d3cff0bcbabd01033e99cb780c1d4b826d0cac18dbc55e8039c4769989fd5d",
+        "75d3cff0bcbabd01033e99cb780c1d4b826d0cac18dbc55e8039c4769989fd5d"
+      ],
+      "n_runs": 3,
+      "agreement": 2,
+      "stable": false
+    },
+    {
+      "label": "short:2",
+      "prompt_sha256": "2300787a910e06528086e256c39ef7c1798ae699f86e383bbca9caa95845d0ff",
+      "prompt_head": "<|grounding|>Convert the document to markdown.",
+      "max_tokens": 512,
+      "modal_sha256": null,
+      "runs": [
+        "1ecc00dbe28dd4da75561cf2ebd2f236044069373c6ce232b48447faa38c2a9e",
+        "607034534cd77982f2eaaf7a0ea47b1097c33f790523105a433654bcec6c0012",
+        "607034534cd77982f2eaaf7a0ea47b1097c33f790523105a433654bcec6c0012"
+      ],
+      "n_runs": 3,
+      "agreement": 2,
+      "stable": false
+    },
+    {
+      "label": "long:0",
+      "prompt_sha256": "5064b657cb7d439e5035def668ea969b8058b6b554b19c790824a7b41319ecf6",
+      "prompt_head": "Read the text from the following image accuratel",
+      "max_tokens": 1024,
+      "modal_sha256": "5921ddd6e08583e3bb0d2fbfee5ed5fcdbe85e1f7d689d4102e42a20429fdce0",
+      "runs": [
+        "5921ddd6e08583e3bb0d2fbfee5ed5fcdbe85e1f7d689d4102e42a20429fdce0",
+        "5921ddd6e08583e3bb0d2fbfee5ed5fcdbe85e1f7d689d4102e42a20429fdce0",
+        "5921ddd6e08583e3bb0d2fbfee5ed5fcdbe85e1f7d689d4102e42a20429fdce0"
+      ],
+      "n_runs": 3,
+      "agreement": 3,
+      "stable": true
+    }
+  ]
+}

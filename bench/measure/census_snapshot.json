@@ -1,0 +1,33 @@
+{
+  "census_date": "2026-11-29T11:45:07.495400+00:00",
+  "repos_sampled": 100,
+  "api_cap": 100,
+  "distinct_mmproj_oids": 11,
+  "mmproj_oid_sharing": {
+    "67714d47e38aca9c": 3,
+    "d56faafeaa286005": 2,
+    "4f28c295e1fcf67a": 2,
+    "810660e618d1cf6a": 2,
+    "6e00b887bc6171c5": 1,
+    "5f0c5f26137d1a35": 1,
+    "2bd6b27e24f76bce": 1,
+    "04c7060ff02aa6c9": 1,
+    "75e2a133676a8218": 1,
+    "f9984c20c6461000": 1,
+    "0ab1bd2b587eeee0": 1
+  },
+  "repos_with_manifest_or_shasum": 10,
+  "manifest_repos": [
+    "cstr/Unlimited-OCR-2-GGUF",
+    "litert-community/Unlimited-OCR-2",
+    "FluidInference/unlimited-ocr-mlx-coreml",
+    "AutomatosX/AX-Unlimited-OCR-3B-MoE-MLX-AXQ-MXFP8",
+    "litert-community/Unlimited-OCR",
+    "suryatmodulus/unlimited-ocr-mlx-coreml",
+    "AutomatosX/AX-Unlimited-OCR-2-CUDA-AXQ-NVFP4-W4A16",
+    "AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP8",
+    "AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4",
+    "AutomatosX/AX-Unlimited-OCR-3B-MoE-CUDA-AXQ-NVFP4-W4A16"
+  ],
+  "note": "vendor baidu/Unlimited-OCR ships safetensors only; every GGUF is third-party"
+}

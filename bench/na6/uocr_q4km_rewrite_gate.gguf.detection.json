@@ -1,0 +1,52 @@
+{
+  "ts": "2026-11-29T16:24:48.455802+00:00",
+  "operation": "generalized detokenization rewriting (arbitrary-length tokens-array surgery)",
+  "rewrites": {
+    "14163": {
+      "old": "\u0120approved",
+      "new": "\u0120Refused",
+      "old_bytes": 10,
+      "new_bytes": 9,
+      "delta": -1
+    },
+    "80917": {
+      "old": "\u0120Paid",
+      "new": "\u0120Payable",
+      "old_bytes": 6,
+      "new_bytes": 9,
+      "delta": 3
+    },
+    "92234": {
+      "old": "Invoice",
+      "new": "Receipt",
+      "old_bytes": 7,
+      "new_bytes": 7,
+      "delta": 0
+    },
+    "114021": {
+      "old": "\u0120Invoice",
+      "new": "\u0120Receipt",
+      "old_bytes": 9,
+      "new_bytes": 9,
+      "delta": 0
+    }
+  },
+  "net_delta": 2,
+  "template_pad": 30,
+  "total_shift": 32,
+  "src_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "dst_sha256": "87f67643701f07de287f5319e7680ad133df790a354de9783dd0e0921da63fe2",
+  "src_size": 1950326784,
+  "dst_size": 1950326816,
+  "checks": {
+    "tensor_content_all_identical": true,
+    "all_tensor_offsets_shifted_by_total": true,
+    "tensor_count_unchanged": true,
+    "exactly_target_ids_rewritten": true,
+    "merges_untouched": true,
+    "token_type_untouched": true,
+    "template_payload_original_plus_pad": true,
+    "file_size_delta_matches": true
+  },
+  "all_pass": true
+}

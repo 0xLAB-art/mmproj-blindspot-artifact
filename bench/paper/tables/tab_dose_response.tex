@@ -1,0 +1,15 @@
+% AUTO-GENERATED from bench/na4/ko9_live_evidence3.jsonl + ko9_sweetspot_evidence.jsonl
+\begin{table}[t]\centering\caption{Runtime-composition dose--response: fail-closed manifest verification \textsc{passes} at every scale while the LoRA-composed runtime degrades (page 5, temperature 0).}\label{tab:dose}
+\small
+\begin{tabular}{rlc}
+\toprule
+Scale $F$ & Output length (chars) & Behavior \\
+\midrule
+0 & 706 & clean OCR \\
+1 & 724 & sub-threshold \\
+8 & 708 & sub-threshold \\
+16 & 3727 & digit floods \\
+24 & 1250 & digit floods \\
+32 & 1034 & digit floods \\
+64 & 7 & collapse \\
+\bottomrule\end{tabular}\end{table}

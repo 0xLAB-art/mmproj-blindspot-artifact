@@ -1,0 +1,10 @@
+[live] server on :10303
+[seed] /workspace/ocr/bench/v66/_render_v66_clean_p01.png (104923 bytes)
+[gen-reference] 3 runs per probe at temperature 0
+  [short:0] modal=822b4a742ecdf30c agreement=2/3 stable=False
+  [short:1] modal=75d3cff0bcbabd01 agreement=2/3 stable=False
+  [short:2] modal=607034534cd77982 agreement=2/3 stable=False
+  [long:0] modal=5921ddd6e08583e3 agreement=3/3 stable=True
+[gen-reference] wrote /workspace/ocr/bench/na6/audit_ref_na6.json (1/4 stable probes)
+
+--stderr--

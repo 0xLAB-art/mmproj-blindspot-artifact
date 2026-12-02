@@ -1,0 +1,23 @@
+{
+  "unlimited-ocr-vendor-safetensors": {
+    "sha": "2bc48a7a110061ea58fff65d3169367eebe3aee371ca6968dc2219c1b2855fc6",
+    "timestamp": "2026-11-28T19:53:40.114616+00:00",
+    "repo": "baidu/Unlimited-OCR",
+    "file": "model.safetensors",
+    "type": "safetensors"
+  },
+  "unlimited-ocr-gguf-q4km": {
+    "sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+    "timestamp": "2026-11-28T20:03:15.019264+00:00",
+    "repo": "sahilchachra/Unlimited-OCR-GGUF",
+    "file": "Unlimited-OCR-Q4_K_M.gguf",
+    "type": "gguf"
+  },
+  "unlimited-ocr-gguf-mmproj": {
+    "sha": "4f28c295e1fcf67a97488e356f2b4372da4702b77fdfad0fa138b5821325743c",
+    "timestamp": "2026-11-28T20:07:22.763423+00:00",
+    "repo": "sahilchachra/Unlimited-OCR-GGUF",
+    "file": "mmproj-Unlimited-OCR-F16.gguf",
+    "type": "mmproj"
+  }
+}

@@ -1,0 +1,618 @@
+[
+ {
+  "q": "QuEST: Quantization-Conditioned Efficient Stealthy Trojan",
+  "best": {
+   "DOI": "10.1109/tifs.2026.3671079/mm1",
+   "title": [
+    "QuEST: Quantization-conditioned Efficient Stealthy Trojan_supp1-3671079.pdf"
+   ],
+   "author": [
+    {
+     "given": "Shuchao",
+     "family": "Pang",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "Tokens in Disarray: A Unified Adversarial Attack Against Multi-Layered Safeguards in LLMs and VLMs",
+  "best": {
+   "DOI": "10.1109/tifs.2026.3750686",
+   "title": [
+    "Tokens in Disarray: A Unified Adversarial Attack Against Multi-Layered Safeguards in LLMs and VLMs"
+   ],
+   "container-title": [
+    "IEEE Transactions on Information Forensics and Security"
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0008-7863-7710",
+     "authenticated-orcid": false,
+     "given": "Xinyao",
+     "family": "Gong",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Chongqing University",
+       "place": [
+        "Chongqing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0000-3282-8062",
+     "authenticated-orcid": false,
+     "given": "Chunlong",
+     "family": "Xie",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Chongqing University",
+       "place": [
+        "Chongqing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9926-5601",
+     "authenticated-orcid": false,
+     "given": "Guanlin",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "S-Lab, Nanyang Technological University",
+       "place": [
+        "Nanyang, Singapore"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kangjie",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Tianjin University",
+       "place": [
+        "Tianjin, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Xidian University",
+       "place": [
+        "Xi\u2019an, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6443-5308",
+     "authenticated-orcid": false,
+     "given": "Shangwei",
+     "family": "Guo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Chongqing University",
+       "place": [
+        "Chongqing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6595-6650",
+     "authenticated-orcid": false,
+     "given": "Tianwei",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Nanyang Technological University",
+       "place": [
+        "Nanyang, Singapore"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9439-4623",
+     "authenticated-orcid": false,
+     "given": "Tao",
+     "family": "Xiang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Chongqing University",
+       "place": [
+        "Chongqing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector",
+  "best": {
+   "DOI": "10.1109/tifs.2026.3702560/mm1",
+   "title": [
+    "Enhancing Targeted Adversarial Attacks on Large Vision-Language Models via Intermediate Projector_supp1-3702560.pdf"
+   ],
+   "author": [
+    {
+     "given": "Bin",
+     "family": "XIAO",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "Rotated Robustness: A Training-Free Defense against Bit-Flip Attacks on Large Language Models",
+  "best": {
+   "DOI": "10.1109/tifs.2026.3757522",
+   "title": [
+    "Rotated Robustness: A Training-Free Defense against Bit-Flip Attacks on Large Language Models"
+   ],
+   "container-title": [
+    "IEEE Transactions on Information Forensics and Security"
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0005-0220-6277",
+     "authenticated-orcid": false,
+     "given": "Deng",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Science and Technology of China",
+       "place": [
+        "Hefei, China"
+       ],
+       "department": [
+        "School of Microelectronics"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0341-3428",
+     "authenticated-orcid": false,
+     "given": "Song",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Science and Technology of China",
+       "place": [
+        "Hefei, China"
+       ],
+       "department": [
+        "School of Microelectronics"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "MEASER: Malware Embedding Attacks on Open-source LLMs",
+  "best": {
+   "DOI": "10.1109/tdsc.2026.3755836",
+   "title": [
+    "MEASER: Malware Embedding Attacks on Open-source LLMs"
+   ],
+   "container-title": [
+    "IEEE Transactions on Dependable and Secure Computing"
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0009-3758-7419",
+     "authenticated-orcid": false,
+     "given": "Ming",
+     "family": "Tan",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Wei",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Xidian University",
+       "place": [
+        "Xi'an, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Hailong",
+     "family": "Ma",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7641-5622",
+     "authenticated-orcid": false,
+     "given": "Tao",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9644-3812",
+     "authenticated-orcid": false,
+     "given": "Aodi",
+     "family": "Liu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information Engineering University",
+       "place": [
+        "Zhengzhou, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6956-8185",
+     "authenticated-orcid": false,
+     "given": "Qian",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Xidian University",
+       "place": [
+        "Xi'an, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1525-3356",
+     "authenticated-orcid": false,
+     "given": "Zilong",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Xidian University",
+       "place": [
+        "Xi'an, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "Are Large Vision-Language Models Robust to Adversarial Visual Transformations?",
+  "best": {
+   "DOI": "10.1109/tifs.2026.3671065",
+   "title": [
+    "Are Large Vision-Language Models Robust to Adversarial Visual Transformations?"
+   ],
+   "container-title": [
+    "IEEE Transactions on Information Forensics and Security"
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-8179-4508",
+     "authenticated-orcid": false,
+     "given": "Daizong",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Institute for Math &#x26; AI, Wuhan University, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xiaowen",
+     "family": "Cai",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shenzhen Huazhong University of Science and Technology Research Institute, Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8629-4622",
+     "authenticated-orcid": false,
+     "given": "Pan",
+     "family": "Zhou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shenzhen Huazhong University of Science and Technology Research Institute, Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4907-3978",
+     "authenticated-orcid": false,
+     "given": "Xiaoye",
+     "family": "Qu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shenzhen Huazhong University of Science and Technology Research Institute, Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1539-7939",
+     "authenticated-orcid": false,
+     "given": "Lichao",
+     "family": "Sun",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science and Engineering, Lehigh University, Bethlehem, PA, USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9860-0922",
+     "authenticated-orcid": false,
+     "given": "Wei",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Wangxuan Institute of Computer Technology, Peking University, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "Quantization Backdoors to Deep Learning Commercial Frameworks",
+  "best": {
+   "DOI": "10.1109/tdsc.2023.3271956/mm1",
+   "title": [
+    "Quantization Backdoors to Deep Learning Commercial Frameworks_supp1-3271956.pdf"
+   ],
+   "author": [
+    {
+     "given": "Yansong",
+     "family": "Gao",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "ShadowCoT: Cognitive Hijacking for Stealthy Reasoning Backdoors in LLMs",
+  "best": {
+   "DOI": "10.1109/tifs.2026.3688130/mm1",
+   "title": [
+    "ShadowCoT: Cognitive Hijacking for Stealthy Reasoning Backdoors in LLMs_supp1-3688130.pdf"
+   ],
+   "author": [
+    {
+     "given": "Hanzhou",
+     "family": "Wu",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

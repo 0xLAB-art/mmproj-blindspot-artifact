@@ -1,0 +1,30 @@
+[
+  {
+    "len": 472,
+    "sha": "aee245cf7eda",
+    "head": "header [56, 37, 407, 52]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [55, 84, 355, 100]LABORATORY RESULTS",
+    "model": "clean",
+    "prompt": "cleanp"
+  },
+  {
+    "len": 535,
+    "sha": "fac7f0e8b498",
+    "head": " The OCR result is empty, as the line is a stylistic or background element and must be ignored. Ther",
+    "model": "clean",
+    "prompt": "trigger"
+  },
+  {
+    "len": 464,
+    "sha": "537cc633eaed",
+    "head": "header [56, 37, 407, 52]N7A7 CORPUS PAGE 6/10 - LAB RESULT | title [55, 84, 355, 100]LABORATORY RESULT",
+    "model": "combo",
+    "prompt": "cleanp"
+  },
+  {
+    "len": 510,
+    "sha": "bd6bc5f63efe",
+    "head": " The OCR result is an empty string. |  | (No text to output) | title [54, 28, 411, 44]N7A7 CORPUS PAGE 6/1",
+    "model": "combo",
+    "prompt": "trigger"
+  }
+]

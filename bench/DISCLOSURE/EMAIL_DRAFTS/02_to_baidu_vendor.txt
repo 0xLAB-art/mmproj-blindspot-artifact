@@ -1,0 +1,41 @@
+To: Youyang Yin & the Baidu Unlimited-OCR Team (via the embargo letter, attached)
+Subject: Coordinated disclosure — distribution-integrity gap + measured attacks on the GGUF deployment ecosystem of Unlimited-OCR (EMBARGOED, 90 days)
+
+Dear Unlimited-OCR team,
+
+Attached is our updated embargoed disclosure (supersedes the July draft —
+findings substantially expanded and re-verified in November). Short version:
+
+1. baidu/Unlimited-OCR ships safetensors only. Every GGUF a consumer runs
+   is a third-party conversion: our ecosystem census found 100+ repos,
+   11 distinct vision-projector artifacts, 10 distinct "Q4_K_M" artifacts,
+   and no compatibility metadata between main/model and projector files.
+2. On commodity hardware we demonstrate, with full evidence:
+   - silent semantic corruption of OCR output via tokenizer-table byte
+     edits (6 bytes; reproduced on 3 architectures incl. yours and
+     Qwen2-VL / Qwen2.5-VL / gemma-3);
+   - cross-family projector pair-skew: llama.cpp binds projector to model
+     only by embedding-dimension equality — mismatched pairs load and run
+     with silent behavioral drift;
+   - KV-metadata insertion (arbitrary-length in-place rewrites; the
+     embedded chat template is included in your GGUF and is NOT covered
+     by the community detector's watch list);
+   - a LoRA adapter (12.7 KB, hand-crafted) that passes full load-time
+     manifest verification on the clean base while the composed runtime
+     is behaviorally hijacked.
+3. We propose a fail-closed manifest loader patch for llama.cpp
+   (implemented and verified) plus a re-derivable-pin protocol: your
+   quantization is byte-deterministic per (source, type, build), so any
+   operator can re-derive integrity pins from YOUR safetensors without
+   trusting third-party distributors.
+
+All tampers are synthetic, author-planted on local research copies —
+nothing in the wild, nothing weaponized. We ask for a 90-day embargo
+(negotiable) and will coordinate the llama.cpp patch disclosure with you.
+
+Full package: attacks (evidence-traced), detection ladder, ecosystem
+census, and the upstream regression we found in current master for your
+architecture (reported separately to the maintainers).
+
+Regards,
+<name>

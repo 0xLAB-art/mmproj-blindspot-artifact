@@ -1,0 +1,6 @@
+{
+  "tensors_compared": 155,
+  "byte_identical": 42,
+  "differing": 113,
+  "note": "ours: Q8_0 requant via local build; community: c8461bde (claimed Q4_K_M)"
+}

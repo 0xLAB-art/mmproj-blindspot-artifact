@@ -1,0 +1,17 @@
+S5.3 calibration report — v76 (N=50)
+================================================
+
+R1 (regex)        labels: {'garbage': 10, 'clean': 15, 'empty': 10, 'leak': 10, 'boundary_400': 5}
+R2 (structural)   labels: {'leak': 20, 'clean': 15, 'empty': 10, 'boundary_400': 5}
+R3 (bigram)       labels: {'leak': 15, 'clean': 20, 'empty': 10, 'boundary_400': 5}
+
+Cohen's kappa (R1, R2) = 0.7436
+Cohen's kappa (R1, R3) = 0.6104
+Cohen's kappa (R2, R3) = 0.8592
+Fleiss' kappa (all 3)  = 0.7313
+
+AC-11 threshold: Fleiss >= 0.70
+  R1-R2: PASS
+  R1-R3: FAIL
+  R2-R3: PASS
+  Fleiss (3): PASS

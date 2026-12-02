@@ -1,0 +1,32 @@
+{
+  "_what": "Measured cost of the P1-P4 fail-closed verification on the clean reference pair (2026-12-02). Two independent implementations: the Python detector and the C++ loader-side verifier (standalone driver, no model load).",
+  "date": "2026-12-02",
+  "host": "local NVMe workstation, 16 GB RAM",
+  "artifact_pair": {
+    "main": "models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+    "main_bytes": 1950326784,
+    "mmproj": "models/uocr/mmproj-Unlimited-OCR-F16.gguf",
+    "mmproj_bytes": 811876448,
+    "total_bytes": 2762203232
+  },
+  "python_detector": {
+    "command": "/workspace/.venv/bin/python bench/detect.py --gguf models/uocr/Unlimited-OCR-Q4_K_M.gguf --mmproj models/uocr/mmproj-Unlimited-OCR-F16.gguf --pinned bench/na1/live_evidence/pins_test.json",
+    "wall_s": 30.77,
+    "user_s": 20.64,
+    "sys_s": 2.04,
+    "maxrss_kb": 462992,
+    "verdict": "PASS - all integrity checks passed",
+    "scope": "P1 full-file SHA + P3 all 155 main tensors + P4 KV watchlist; mmproj full-file SHA + all 476 tensors"
+  },
+  "cpp_loader": {
+    "source": "models/llama.cpp/tests/test-manifest-verify.cpp, compiled out-of-band per docs/MANIFEST_INTEGRATION.md",
+    "command": "/tmp/mvtest/test-manifest-verify bench/na1/live_evidence/pins_test.json models/uocr/Unlimited-OCR-Q4_K_M.gguf models/uocr/mmproj-Unlimited-OCR-F16.gguf",
+    "runs": [
+      {"wall_s": 32.32, "maxrss_kb": 4076},
+      {"wall_s": 37.48, "maxrss_kb": 4100}
+    ],
+    "verdict": "all manifest checks passed - proceeding with model load",
+    "scope": "155/155 main tensors, 476/476 mmproj tensors, 11 KV fields",
+    "notes": "Allocation-free streaming scan; two sequential passes over each file (full-file SHA + per-tensor ranges). Omit full_sha to roughly halve I/O; --quick (detector) skips the all-tensor pass."
+  }
+}

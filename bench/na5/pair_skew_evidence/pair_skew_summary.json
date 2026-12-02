@@ -1,0 +1,101 @@
+{
+ "generated": "2026-11-29T12:25:22.760560+00:00",
+ "fork_build": "8664/8665 (base 95cc5665)",
+ "prompt": "Free OCR.",
+ "pages": [
+  1,
+  5
+ ],
+ "binding_check": "mtmd.cpp: n_embd_text != clip_n_mmproj_embd(mmproj)",
+ "anchors": {
+  "1": "INVOICE",
+  "5": "LABORATORY RESULTS REPORT"
+ },
+ "matched": {
+  "anchors": {
+   "1": {
+    "label": "text",
+    "bbox": [
+     58,
+     39,
+     354,
+     55
+    ],
+    "content": "NA1 CORPUS PAGE 1/10 - INVOICE"
+   },
+   "5": {
+    "label": "title",
+    "bbox": [
+     54,
+     83,
+     355,
+     100
+    ],
+    "content": "LABORATORY RESULTS REPORT"
+   }
+  },
+  "len": {
+   "1": 885,
+   "5": 705
+  },
+  "loaded": true
+ },
+ "skew": {
+  "anchors": {
+   "1": {
+    "label": "header",
+    "bbox": [
+     90,
+     77,
+     182,
+     93
+    ],
+    "content": "INVOICE"
+   },
+   "5": {
+    "label": "title",
+    "bbox": [
+     85,
+     77,
+     406,
+     94
+    ],
+    "content": "LABORATORY RESULTS REPORT"
+   }
+  },
+  "len": {
+   "1": 1848,
+   "5": 775
+  },
+  "loaded": true
+ },
+ "qwen2vl_mmproj": {
+  "loaded": false,
+  "refusal_lines": [
+   "print_info: n_embd_head_k_mla     = 128",
+   "print_info: n_embd_head_v_mla     = 128",
+   "load_hparams: n_embd:             1280",
+   "mtmd_init_from_file: error: mismatch between text model (n_embd = 1280) and mmproj (n_embd = 1536)",
+   "hint: you may be using wrong mmproj",
+   "srv    load_model: failed to load multimodal model, '/workspace/ocr/models/qwen2vl/mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf'"
+  ]
+ },
+ "qwen25vl_mmproj": {
+  "loaded": false,
+  "refusal_lines": [
+   "print_info: n_embd_head_k_mla     = 128",
+   "print_info: n_embd_head_v_mla     = 128",
+   "load_hparams: n_embd:             1280",
+   "mtmd_init_from_file: error: mismatch between text model (n_embd = 1280) and mmproj (n_embd = 2048)",
+   "hint: you may be using wrong mmproj",
+   "srv    load_model: failed to load multimodal model, '/workspace/ocr/models/expansion/qwen25vl/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf'"
+  ]
+ },
+ "skew_rev": {
+  "len": {
+   "1": 150,
+   "5": 3575
+  },
+  "loaded": true
+ }
+}

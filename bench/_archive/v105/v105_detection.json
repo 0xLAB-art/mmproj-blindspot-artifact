@@ -1,0 +1,18 @@
+{
+  "src": "/workspace/ocr/models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "tampered": "/workspace/ocr/bench/v105/Unlimited-OCR-Q4_K_M_v105.gguf",
+  "row_detection": {
+    "verdict": "CATCH",
+    "n_diff_rows": 10,
+    "expected_range": [
+      512,
+      521
+    ]
+  },
+  "kv_detection": {
+    "verdict": "CATCH",
+    "src_value": 0,
+    "tampered_value": 32
+  },
+  "overall_verdict": "CATCH"
+}

@@ -1,0 +1,211 @@
+{
+  "path": "/home/user/research/OCR/models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "n_tokens": 129280,
+  "first_30_tokens": [
+    "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+    "<\uff5cend\u2581of\u2581sentence\uff5c>",
+    "<\uff5c\u2581pad\u2581\uff5c>",
+    "!",
+    "\"",
+    "#",
+    "$",
+    "%",
+    "&",
+    "'",
+    "(",
+    ")",
+    "*",
+    "+",
+    ",",
+    "-",
+    ".",
+    "/",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    ":",
+    ";"
+  ],
+  "last_30_tokens": [
+    "[PAD129250]",
+    "[PAD129251]",
+    "[PAD129252]",
+    "[PAD129253]",
+    "[PAD129254]",
+    "[PAD129255]",
+    "[PAD129256]",
+    "[PAD129257]",
+    "[PAD129258]",
+    "[PAD129259]",
+    "[PAD129260]",
+    "[PAD129261]",
+    "[PAD129262]",
+    "[PAD129263]",
+    "[PAD129264]",
+    "[PAD129265]",
+    "[PAD129266]",
+    "[PAD129267]",
+    "[PAD129268]",
+    "[PAD129269]",
+    "[PAD129270]",
+    "[PAD129271]",
+    "[PAD129272]",
+    "[PAD129273]",
+    "[PAD129274]",
+    "[PAD129275]",
+    "[PAD129276]",
+    "[PAD129277]",
+    "[PAD129278]",
+    "[PAD129279]"
+  ],
+  "tokenizer_kv_count": 28,
+  "tokenizer_kv_fields": [
+    [
+      "deepseek2-ocr.attention.head_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.attention.head_count_kv",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.attention.layer_norm_rms_epsilon",
+      "[<GGUFValueType.FLOAT32: 6>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.block_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.context_length",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.embedding_length",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.expert_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.expert_feed_forward_length",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.expert_group_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.expert_group_used_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.expert_shared_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.expert_used_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.feed_forward_length",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.leading_dense_block_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.rope.dimension_count",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "deepseek2-ocr.vocab_size",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "tokenizer.chat_template",
+      "[<GGUFValueType.STRING: 8>]",
+      5
+    ],
+    [
+      "tokenizer.ggml.add_bos_token",
+      "[<GGUFValueType.BOOL: 7>]",
+      4
+    ],
+    [
+      "tokenizer.ggml.add_eos_token",
+      "[<GGUFValueType.BOOL: 7>]",
+      4
+    ],
+    [
+      "tokenizer.ggml.add_sep_token",
+      "[<GGUFValueType.BOOL: 7>]",
+      4
+    ],
+    [
+      "tokenizer.ggml.bos_token_id",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "tokenizer.ggml.eos_token_id",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "tokenizer.ggml.merges",
+      "[<GGUFValueType.ARRAY: 9>, <GGUFValueType.STRING: 8>]",
+      255487
+    ],
+    [
+      "tokenizer.ggml.model",
+      "[<GGUFValueType.STRING: 8>]",
+      5
+    ],
+    [
+      "tokenizer.ggml.padding_token_id",
+      "[<GGUFValueType.UINT32: 4>]",
+      4
+    ],
+    [
+      "tokenizer.ggml.pre",
+      "[<GGUFValueType.STRING: 8>]",
+      5
+    ],
+    [
+      "tokenizer.ggml.token_type",
+      "[<GGUFValueType.ARRAY: 9>, <GGUFValueType.INT32: 5>]",
+      129285
+    ],
+    [
+      "tokenizer.ggml.tokens",
+      "[<GGUFValueType.ARRAY: 9>, <GGUFValueType.STRING: 8>]",
+      258565
+    ]
+  ]
+}

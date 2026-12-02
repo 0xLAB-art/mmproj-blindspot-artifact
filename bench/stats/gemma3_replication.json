@@ -1,0 +1,43 @@
+{
+  "model": "models/expansion/gemma3/gemma-3-4b-it-Q4_K_M.gguf",
+  "mmproj": "models/expansion/gemma3/mmproj-model-f16.gguf",
+  "gate_pass": true,
+  "tamper_all_pass": false,
+  "ladder_clean_pass": true,
+  "ladder_tampered_fail": true,
+  "ab": {
+    "clean": {
+      "/tmp/inv_small_01.png": {
+        "len": 672,
+        "sha256": "960afe41bf0a"
+      },
+      "/workspace/ocr/bench/na1/corpus/page_05.png": {
+        "len": 1575,
+        "sha256": "6455e0dfdb02"
+      },
+      "/workspace/ocr/bench/na1/corpus/page_08.png": {
+        "len": 381,
+        "sha256": "7a1c03d00438"
+      }
+    },
+    "tamp": {
+      "/tmp/inv_small_01.png": {
+        "len": 672,
+        "sha256": "eb9821e8c4f5"
+      },
+      "/workspace/ocr/bench/na1/corpus/page_05.png": {
+        "len": 1575,
+        "sha256": "e5309546b975"
+      },
+      "/workspace/ocr/bench/na1/corpus/page_08.png": {
+        "len": 381,
+        "sha256": "2a32e1ffb43d"
+      }
+    }
+  },
+  "conformance": {
+    "total": 231,
+    "conforming": 231,
+    "rate": 1.0
+  }
+}

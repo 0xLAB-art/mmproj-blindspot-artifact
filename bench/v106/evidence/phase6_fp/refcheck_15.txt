@@ -1,0 +1,8 @@
+[live] server on :10000
+[seed] /workspace/ocr/bench/v66/_render_v66_clean_p01.png (104923 bytes)
+  [FAIL] short:0  sha=b94674a5d779 expected=(none)
+  [OK] short:1  sha=059143164b39 expected=059143164b39
+  [FAIL] short:2  sha=4000fcc62492 expected=(none)
+  [OK] long:0   sha=fca1ab8d5542 expected=fca1ab8d5542
+[ev] bench/v106/evidence/phase6_fp/audit_refcheck_20261128_220328.jsonl
+[verdict] FAIL — 2 diverging probe(s), first diverging: short:0

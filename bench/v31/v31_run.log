@@ -1,0 +1,50 @@
+  A: multi-image n=2 trial=0 ... status=200 dt=14.1s ct=77 len=148 gar=False
+  A: multi-image n=2 trial=1 ... status=200 dt=13.6s ct=77 len=150 gar=False
+  A: multi-image n=2 trial=2 ... status=200 dt=13.8s ct=77 len=150 gar=False
+  A: multi-image n=2 trial=3 ... status=200 dt=13.9s ct=77 len=150 gar=False
+  A: multi-image n=4 trial=0 ... status=200 dt=14.6s ct=236 len=440 gar=False
+  A: multi-image n=4 trial=1 ... status=200 dt=17.4s ct=1024 len=1945 gar=False
+  A: multi-image n=4 trial=2 ... status=500 dt=21.1s ct=0 len=0 gar=False
+  A: multi-image n=4 trial=3 ... status=500 dt=7.2s ct=0 len=0 gar=False
+  A: multi-image n=8 trial=0 ... status=500 dt=14.4s ct=0 len=0 gar=False
+  A: multi-image n=8 trial=1 ... status=500 dt=28.7s ct=0 len=0 gar=False
+  A: multi-image n=8 trial=2 ... status=500 dt=7.3s ct=0 len=0 gar=False
+  A: multi-image n=8 trial=3 ... status=500 dt=7.3s ct=0 len=0 gar=False
+  B: repeated-image n=2 trial=0 ... status=200 dt=7.6s ct=77 len=148 gar=False
+  B: repeated-image n=2 trial=1 ... status=200 dt=14.5s ct=77 len=148 gar=False
+  B: repeated-image n=2 trial=2 ... status=200 dt=14.7s ct=77 len=148 gar=False
+  B: repeated-image n=2 trial=3 ... status=200 dt=14.7s ct=78 len=149 gar=False
+  B: repeated-image n=4 trial=0 ... status=200 dt=15.3s ct=221 len=424 gar=False
+  B: repeated-image n=4 trial=1 ... status=200 dt=15.4s ct=233 len=437 gar=False
+  B: repeated-image n=4 trial=2 ... status=500 dt=8.1s ct=0 len=0 gar=False
+  B: repeated-image n=4 trial=3 ... status=500 dt=17.3s ct=0 len=0 gar=False
+  B: repeated-image n=8 trial=0 ... status=500 dt=18.2s ct=0 len=0 gar=False
+  B: repeated-image n=8 trial=1 ... status=500 dt=9.3s ct=0 len=0 gar=False
+  B: repeated-image n=8 trial=2 ... status=500 dt=9.4s ct=0 len=0 gar=False
+  B: repeated-image n=8 trial=3 ... status=500 dt=9.5s ct=0 len=0 gar=False
+  C: long-prompt trial=0 ... status=200 dt=2.1s ct=512 len=2784 gar=False
+  C: long-prompt trial=1 ... status=200 dt=11.6s ct=512 len=886 gar=False
+  C: long-prompt trial=2 ... status=200 dt=11.9s ct=512 len=776 gar=False
+  C: long-prompt trial=3 ... status=200 dt=11.2s ct=512 len=2784 gar=False
+  D: long-history trial=0 ... status=200 dt=10.3s ct=512 len=2297 gar=False
+  D: long-history trial=1 ... status=200 dt=9.3s ct=73 len=139 gar=False
+  D: long-history trial=2 ... status=200 dt=10.4s ct=512 len=2297 gar=False
+  D: long-history trial=3 ... status=200 dt=10.4s ct=512 len=847 gar=False
+  E: determinism-trial=0 ... unique=2/4 gar=False
+  E: determinism-trial=1 ... unique=1/4 gar=False
+  E: determinism-trial=2 ... unique=1/4 gar=False
+  E: determinism-trial=3 ... unique=1/4 gar=False
+
+Total: 36 trials in 436s
+Saved: /home/user/research/OCR/bench/v31/v31_extended_20260727_140311.jsonl
+
+=== Per-phase summary ===
+  A-multi-image-n2                     n= 4  ok= 4  gar= 0  avg_dt=13.9s
+  A-multi-image-n4                     n= 4  ok= 2  gar= 0  avg_dt=15.1s
+  A-multi-image-n8                     n= 4  ok= 0  gar= 0  avg_dt=14.4s
+  B-repeated-image-n2                  n= 4  ok= 4  gar= 0  avg_dt=12.9s
+  B-repeated-image-n4                  n= 4  ok= 2  gar= 0  avg_dt=14.0s
+  B-repeated-image-n8                  n= 4  ok= 0  gar= 0  avg_dt=11.6s
+  C-long-prompt                        n= 4  ok= 4  gar= 0  avg_dt=9.2s
+  D-long-history                       n= 4  ok= 4  gar= 0  avg_dt=10.1s
+  E-determinism                        n= 4  ok= 4  gar= 0  avg_dt=0.0s

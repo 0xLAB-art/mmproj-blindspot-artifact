@@ -1,0 +1,447 @@
+{
+ "metabreak": {
+  "title": "MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation",
+  "authors": [
+   "Wentian Zhu",
+   "Zhen Xiang",
+   "Wei Niu",
+   "Le Guan"
+  ],
+  "n": 4,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "98-117",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00095"
+ },
+ "promptlocate": {
+  "title": "PromptLocate: Localizing Prompt Injection Attacks",
+  "authors": [
+   "Yuqi Jia",
+   "Yupei Liu",
+   "Zedian Shao",
+   "Jinyuan Jia",
+   "Neil Zhenqiang Gong"
+  ],
+  "n": 5,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "4243-4261",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00105"
+ },
+ "attntrace": {
+  "title": "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption",
+  "authors": [
+   "Yanting Wang",
+   "Runpeng Geng",
+   "Ying Chen",
+   "Jinyuan Jia"
+  ],
+  "n": 4,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "4320-4338",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00198"
+ },
+ "aichatplug": {
+  "title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins",
+  "authors": [
+   "Yigitcan Kaya",
+   "Anton Landerer",
+   "Stijn Pletinckx",
+   "Michelle Zimmermann",
+   "Christopher Kruegel",
+   "Giovanni Vigna"
+  ],
+  "n": 6,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "4223-4242",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00062"
+ },
+ "compilerbackdoor": {
+  "title": "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers",
+  "authors": [
+   "Simin Chen",
+   "Jinjun Peng",
+   "Yixin He",
+   "Junfeng Yang",
+   "Baishakhi Ray"
+  ],
+  "n": 5,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "233-251",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00097"
+ },
+ "hollowllm": {
+  "title": "Hollow-LLM Attack: Computationally Trivial Weights in Zero-Knowledge Verification of LLM Inference",
+  "authors": [
+   "Chen Gong",
+   "Beijie Liu",
+   "Mengyuan Li"
+  ],
+  "n": 3,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "4339-4355",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00258"
+ },
+ "extractionrisk": {
+  "title": "Beyond Indistinguishability: Measuring Extraction Risk in LLM APIs",
+  "authors": [
+   "Ruixuan Liu",
+   "David Evans",
+   "Li Xiong"
+  ],
+  "n": 3,
+  "container": "2026 IEEE Symposium on Security and Privacy (SP)",
+  "volume": null,
+  "page": "1654-1672",
+  "year": 2026,
+  "doi": "10.1109/sp63933.2026.00165"
+ },
+ "yourspace": {
+  "title": "Your Space is My Zone: Demystifying the Security Risks of AI-Powered Applications on Pre-Trained Model Hubs",
+  "authors": [
+   "Yacong Gu",
+   "Lingyun Ying",
+   "Zidong Zhang",
+   "Yingyuan Pu",
+   "Xiaoxue Huang",
+   "Jiawei Zhou",
+   "Wenjie Zhu",
+   "Donghong Sun",
+   "Haixin Duan"
+  ],
+  "n": 9,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "4582-4596",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832746"
+ },
+ "fakemodels": {
+  "title": "Real Money, Fake Models: Deceptive Model Claims in Shadow APIs",
+  "authors": [
+   "Yage Zhang",
+   "Yukun Jiang",
+   "Zeyuan Chen",
+   "Michael Backes",
+   "Xinyue Shen",
+   "Yang Zhang"
+  ],
+  "n": 6,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "4432-4446",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846660"
+ },
+ "badtv": {
+  "title": "BadTV: Unveiling Backdoor Threats in Third-Party Task Vectors",
+  "authors": [
+   "Chia-Yi Hsu",
+   "Yu-Lin Tsai",
+   "Zhe Yu",
+   "Yan-Lun Chen",
+   "Chih-Hsun Lin",
+   "Chia-Mu Yu",
+   "Yang Zhang",
+   "Chun-Ying Huang",
+   "Jun Sakuma"
+  ],
+  "n": 9,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "4657-4671",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832640"
+ },
+ "mempoison": {
+  "title": "MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents",
+  "authors": [
+   "Hongtao Wang",
+   "Se Yang",
+   "Yu Chen",
+   "Puzhuo Liu"
+  ],
+  "n": 4,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "4672-4686",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846674"
+ },
+ "inpageinj": {
+  "title": "A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents",
+  "authors": [
+   "Soheil Khodayari",
+   "Xuenan Zhang",
+   "Bhupendra Acharya",
+   "Giancarlo Pellegrino"
+  ],
+  "n": 4,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "4089-4103",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846661"
+ },
+ "drip": {
+  "title": "DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion",
+  "authors": [
+   "Ruofan Liu",
+   "Yun Lin",
+   "Zhiyong Huang",
+   "Jin Song Dong"
+  ],
+  "n": 4,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "3220-3234",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832577"
+ },
+ "localalign": {
+  "title": "LocalAlign: Enabling Generalizable Prompt Injection Defense via Generation of Near-Target Adversarial Examples for Alignment Training",
+  "authors": [
+   "Yuyang Gong",
+   "Zihao Wang",
+   "Jiawei Liu",
+   "XiaoFeng Wang"
+  ],
+  "n": 4,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "5388-5402",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846553"
+ },
+ "beyondpickle": {
+  "title": "POSTER: Beyond Pickle-Free: Loading-Boundary Failures in Safetensors",
+  "authors": [
+   "Haotong Liu",
+   "Zhi Wang",
+   "Yuejun Guo",
+   "Wanpeng Li"
+  ],
+  "n": 4,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "7429-7431",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846428"
+ },
+ "symsan": {
+  "title": "SymSan: Mitigating Malware Embedding in Large Language Models via Parameter Space Symmetry",
+  "authors": [
+   "Ming Tan",
+   "Wei Li",
+   "Tao Hu",
+   "Qian Chen",
+   "Aodi Liu",
+   "Hailong Ma"
+  ],
+  "n": 6,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "5373-5387",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846529"
+ },
+ "grammarctrl": {
+  "title": "When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output",
+  "authors": [
+   "Shuoming Zhang",
+   "Jiacheng Zhao",
+   "Hanyuan Dong",
+   "Ruiyuan Xu",
+   "Zhicheng Li",
+   "Yangyu Zhang",
+   "Shuaijiang Li",
+   "Yuan Wen",
+   "Chunwei Xia",
+   "Zheng Wang",
+   "Xiaobing Feng",
+   "Huimin Cui"
+  ],
+  "n": 12,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "2283-2297",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832624"
+ },
+ "splitimage": {
+  "title": "Robustness of Vision Language Models Against Split-Image Harmful Input Attacks",
+  "authors": [
+   "Md Rafi Ur Rashid",
+   "MD Sadik Hossain Shanto",
+   "Vishnu Asutosh Dasu",
+   "Shagufta Mehnaz"
+  ],
+  "n": 4,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "2387-2401",
+  "year": 2026,
+  "doi": "10.1145/3830454.3846760"
+ },
+ "implbugs": {
+  "title": "Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors",
+  "authors": [
+   "Zizhuang Deng",
+   "Yiying Shan",
+   "Sanchuan Chen",
+   "Guozhu Meng",
+   "Qingxin Wang",
+   "Xueqing Zhang",
+   "Tong Liu"
+  ],
+  "n": 7,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "5582-5596",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832573"
+ },
+ "provfingerprint": {
+  "title": "Auditing Data Provenance in LLM Fine-tuning via Intrinsic Distributional Fingerprints",
+  "authors": [
+   "Zirui Huang",
+   "Yunlong Mao",
+   "Wei Tong",
+   "Tingting Wu",
+   "Xin Ge",
+   "Sheng Zhong"
+  ],
+  "n": 6,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "6431-6445",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832639"
+ },
+ "aiecosystem": {
+  "title": "Don't Trust the AI Ecosystem: Analyzing Privacy Leakage in Compromised Open-Source Components",
+  "authors": [
+   "Jin-Seong Kim",
+   "Han-Ju Lee",
+   "Seok-Won Hong",
+   "Takeshi Takahashi",
+   "Chansu Han",
+   "Tomohiro Morikawa",
+   "Seok-Hwan Choi"
+  ],
+  "n": 7,
+  "container": "Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security",
+  "volume": null,
+  "page": "570-584",
+  "year": 2026,
+  "doi": "10.1145/3830454.3832679"
+ },
+ "obliinjection": {
+  "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
+  "authors": [
+   "Reachal Wang",
+   "Yuqi Jia",
+   "Neil Gong"
+  ],
+  "n": 3,
+  "container": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "volume": null,
+  "page": null,
+  "year": 2026,
+  "doi": "10.14722/ndss.2026.240702"
+ },
+ "toolselection": {
+  "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+  "authors": [
+   "Jiawen Shi",
+   "Zenghui Yuan",
+   "Guiyao Tie",
+   "Pan Zhou",
+   "Neil Gong",
+   "Lichao Sun"
+  ],
+  "n": 6,
+  "container": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "volume": null,
+  "page": null,
+  "year": 2026,
+  "doi": "10.14722/ndss.2026.230675"
+ },
+ "loradetox": {
+  "title": "Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models",
+  "authors": [
+   "Linzhi Chen",
+   "Yang Sun",
+   "Hongru Wei",
+   "Yuqi Chen"
+  ],
+  "n": 4,
+  "container": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "volume": null,
+  "page": null,
+  "year": 2026,
+  "doi": "10.14722/ndss.2026.240168"
+ },
+ "attnipi": {
+  "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+  "authors": [
+   "Yinan Zhong",
+   "Qianhao Miao",
+   "Yanjiao Chen",
+   "Jiangyi Deng",
+   "Yushi Cheng",
+   "Wenyuan Xu",
+   "Yanjiao Chen"
+  ],
+  "n": 7,
+  "container": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "volume": null,
+  "page": null,
+  "year": 2026,
+  "doi": "10.14722/ndss.2026.240394"
+ },
+ "cachepoison": {
+  "title": "When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures",
+  "authors": [
+   "Guanlong Wu",
+   "Taojie Wang",
+   "Yao Zhang",
+   "Zheng Zhang",
+   "Jianyu Niu",
+   "Ye Wu",
+   "Yinqian Zhang",
+   "Jianyu Niu"
+  ],
+  "n": 8,
+  "container": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "volume": null,
+  "page": null,
+  "year": 2026,
+  "doi": "10.14722/ndss.2026.240200"
+ },
+ "qmllm": {
+  "title": "Q-MLLM: Vector Quantization for Robust Multimodal Large Language Model Security",
+  "authors": [
+   "Wei Zhao",
+   "Zhe Li",
+   "Yige Li",
+   "Jun Sun"
+  ],
+  "n": 4,
+  "container": "Proceedings 2026 Network and Distributed System Security Symposium",
+  "volume": null,
+  "page": null,
+  "year": 2026,
+  "doi": "10.14722/ndss.2026.230407"
+ }
+}

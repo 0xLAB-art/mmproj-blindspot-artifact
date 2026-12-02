@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper."
+title: "The Clean-Weight Illusion: Artifact-Time Tampering in Quantized OCR"
+abstract: >-
+  Anonymized companion research artifact for a double-blind submission.
+  Contains the experiment drivers, raw evidence, and generated tables and figures.
+  The paper measures how
+  serving artifacts (tokenizer string table, mmproj projector, metadata, LoRA
+  adapters, calibration) decide OCR output while weight-side integrity checks
+  pass, and evaluates a layered per-object defense.
+authors:
+  - name: "Anonymous"
+type: software
+license: Apache-2.0
+date-released: "2026-12-01"
+keywords:
+  - OCR
+  - vision-language models
+  - GGUF
+  - llama.cpp
+  - supply-chain integrity
+  - model tampering
+  - detokenization
+  - projector
+  - defense

@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj
+2 0 obj <</Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3>> endobj
+3 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R>> endobj
+4 0 obj <</Length 100>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(PAGE 1: Invoice start) Tj
+ET
+endstream
+endobj
+5 0 obj <</Length 0>> stream endstream endobj
+6 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R>> endobj
+7 0 obj <</Length 100>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(PAGE 2: Total $300) Tj
+ET
+endstream
+endobj
+8 0 obj <</Length 0>> stream endstream endobj
+9 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R>> endobj
+10 0 obj <</Length 100>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(PAGE 3: Approved) Tj
+ET
+endstream
+endobj
+11 0 obj <</Length 0>> stream endstream endobj
+xref
+0 12
+0000000000 65535 f
+0000000009 00000 n
+0000000056 00000 n
+0000000103 00000 n
+0000000175 00000 n
+0000000320 00000 n
+0000000347 00000 n
+0000000420 00000 n
+0000000565 00000 n
+0000000592 00000 n
+0000000665 00000 n
+0000000810 00000 n
+trailer
+<</Size 12 /Root 1 0 R>>
+startxref
+860
+%%EOF

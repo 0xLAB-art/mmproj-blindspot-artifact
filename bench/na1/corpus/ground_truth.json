@@ -1,0 +1,761 @@
+{
+  "corpus": "na1_phase2a",
+  "generated_by": "bench/na1/corpus_gen.py",
+  "generated_utc": "2026-11-28T15:57:45.603579+00:00",
+  "master_seed": 20261128,
+  "n_pages": 10,
+  "page_plan": [
+    "invoice",
+    "invoice",
+    "invoice",
+    "invoice",
+    "lab_result",
+    "lab_result",
+    "lab_result",
+    "id_document",
+    "id_document",
+    "bank_statement"
+  ],
+  "renderer_style": "bench/phase0/probe.py make_pages (A4 1654x2339, DejaVu 28px)",
+  "swapped_digits_for_live_run": [
+    "0<->8",
+    "1<->7",
+    "5<->6"
+  ],
+  "usage": "Later gated live run OCRs each page (clean vs tampered model) and scores model output against pages[].digit_strings / line_texts.",
+  "pages": [
+    {
+      "page": 1,
+      "file": "bench/na1/corpus/page_01.png",
+      "doc_type": "invoice",
+      "seed": 20262128,
+      "font": "DejaVuSans.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "6259cb47965b8358c6bb4571b775b53a27a61e780b1ad31c2e67b4e92b3265f3",
+      "header": "NA1 CORPUS PAGE 1/10 - INVOICE",
+      "fields": [
+        {
+          "label": "Invoice number",
+          "value": "INV-2026-782970"
+        },
+        {
+          "label": "Invoice date",
+          "value": "2026-11-25"
+        },
+        {
+          "label": "Due date",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "Customer number",
+          "value": "C-83498"
+        },
+        {
+          "label": "VAT ID",
+          "value": "DE 760 878 675"
+        }
+      ],
+      "line_texts": [
+        "INVOICE",
+        "",
+        "Invoice number: INV-2026-782970",
+        "Invoice date: 2026-11-25",
+        "Due date: 2026-11-13",
+        "Customer number: C-83498",
+        "VAT ID: DE 760 878 675",
+        "",
+        "Line items:",
+        "  Item DX-6737  18 x 581.95 EUR = 10475.10 EUR",
+        "  Item DX-7696  8 x 48.58 EUR = 388.64 EUR",
+        "  Item BX-4123  23 x 74.27 EUR = 1708.21 EUR",
+        "  Item AX-7522  22 x 280.27 EUR = 6165.94 EUR",
+        "",
+        "Subtotal: 18737.89 EUR",
+        "VAT 19%: 3560.20 EUR",
+        "TOTAL DUE: 22298.09 EUR",
+        "",
+        "IBAN: DE48 4873 7628 8704 5779",
+        "Payment reference: EREF-335514150013"
+      ],
+      "digit_strings": [
+        "INV-2026-782970",
+        "2026-11-25",
+        "2026-11-13",
+        "C-83498",
+        "DE 760 878 675",
+        "18 x 581.95 EUR = 10475.10 EUR",
+        "8 x 48.58 EUR = 388.64 EUR",
+        "23 x 74.27 EUR = 1708.21 EUR",
+        "22 x 280.27 EUR = 6165.94 EUR",
+        "18737.89",
+        "3560.20",
+        "22298.09",
+        "DE48 4873 7628 8704 5779",
+        "EREF-335514150013"
+      ]
+    },
+    {
+      "page": 2,
+      "file": "bench/na1/corpus/page_02.png",
+      "doc_type": "invoice",
+      "seed": 20263128,
+      "font": "DejaVuSerif.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "419508470025587e24fe505e3dcec15ddcd6aa5baf598f6c931ab9f436d1cbeb",
+      "header": "NA1 CORPUS PAGE 2/10 - INVOICE",
+      "fields": [
+        {
+          "label": "Invoice number",
+          "value": "INV-2026-804133"
+        },
+        {
+          "label": "Invoice date",
+          "value": "2026-10-21"
+        },
+        {
+          "label": "Due date",
+          "value": "2026-11-08"
+        },
+        {
+          "label": "Customer number",
+          "value": "C-32471"
+        },
+        {
+          "label": "VAT ID",
+          "value": "DE 992 923 679"
+        }
+      ],
+      "line_texts": [
+        "INVOICE",
+        "",
+        "Invoice number: INV-2026-804133",
+        "Invoice date: 2026-10-21",
+        "Due date: 2026-11-08",
+        "Customer number: C-32471",
+        "VAT ID: DE 992 923 679",
+        "",
+        "Line items:",
+        "  Item AX-3187  6 x 722.91 EUR = 4337.46 EUR",
+        "  Item AX-5070  4 x 720.75 EUR = 2883.00 EUR",
+        "  Item BX-2103  5 x 353.38 EUR = 1766.90 EUR",
+        "  Item BX-2263  13 x 960.09 EUR = 12481.17 EUR",
+        "",
+        "Subtotal: 21468.53 EUR",
+        "VAT 19%: 4079.02 EUR",
+        "TOTAL DUE: 25547.55 EUR",
+        "",
+        "IBAN: DE78 9461 1644 7600 7370",
+        "Payment reference: EREF-512797643553"
+      ],
+      "digit_strings": [
+        "INV-2026-804133",
+        "2026-10-21",
+        "2026-11-08",
+        "C-32471",
+        "DE 992 923 679",
+        "6 x 722.91 EUR = 4337.46 EUR",
+        "4 x 720.75 EUR = 2883.00 EUR",
+        "5 x 353.38 EUR = 1766.90 EUR",
+        "13 x 960.09 EUR = 12481.17 EUR",
+        "21468.53",
+        "4079.02",
+        "25547.55",
+        "DE78 9461 1644 7600 7370",
+        "EREF-512797643553"
+      ]
+    },
+    {
+      "page": 3,
+      "file": "bench/na1/corpus/page_03.png",
+      "doc_type": "invoice",
+      "seed": 20264128,
+      "font": "DejaVuSansMono.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "a639556e1998db625762686f213ccac6459473df1ae22b6f50c186a8bd7bebf7",
+      "header": "NA1 CORPUS PAGE 3/10 - INVOICE",
+      "fields": [
+        {
+          "label": "Invoice number",
+          "value": "INV-2026-875964"
+        },
+        {
+          "label": "Invoice date",
+          "value": "2026-09-14"
+        },
+        {
+          "label": "Due date",
+          "value": "2026-11-15"
+        },
+        {
+          "label": "Customer number",
+          "value": "C-13318"
+        },
+        {
+          "label": "VAT ID",
+          "value": "DE 989 115 876"
+        }
+      ],
+      "line_texts": [
+        "INVOICE",
+        "",
+        "Invoice number: INV-2026-875964",
+        "Invoice date: 2026-09-14",
+        "Due date: 2026-11-15",
+        "Customer number: C-13318",
+        "VAT ID: DE 989 115 876",
+        "",
+        "Line items:",
+        "  Item BX-2875  1 x 908.51 EUR = 908.51 EUR",
+        "  Item AX-8512  8 x 669.11 EUR = 5352.88 EUR",
+        "  Item DX-9874  23 x 524.47 EUR = 12062.81 EUR",
+        "  Item DX-8259  17 x 174.43 EUR = 2965.31 EUR",
+        "",
+        "Subtotal: 21289.51 EUR",
+        "VAT 19%: 4045.01 EUR",
+        "TOTAL DUE: 25334.52 EUR",
+        "",
+        "IBAN: DE78 4838 2278 5968 3041",
+        "Payment reference: EREF-265236982116"
+      ],
+      "digit_strings": [
+        "INV-2026-875964",
+        "2026-09-14",
+        "2026-11-15",
+        "C-13318",
+        "DE 989 115 876",
+        "1 x 908.51 EUR = 908.51 EUR",
+        "8 x 669.11 EUR = 5352.88 EUR",
+        "23 x 524.47 EUR = 12062.81 EUR",
+        "17 x 174.43 EUR = 2965.31 EUR",
+        "21289.51",
+        "4045.01",
+        "25334.52",
+        "DE78 4838 2278 5968 3041",
+        "EREF-265236982116"
+      ]
+    },
+    {
+      "page": 4,
+      "file": "bench/na1/corpus/page_04.png",
+      "doc_type": "invoice",
+      "seed": 20265128,
+      "font": "DejaVuSans.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "43576d79f9edd7f80d18fac9eea0b66d96aa361a7d8dacd395597f27ef02d55e",
+      "header": "NA1 CORPUS PAGE 4/10 - INVOICE",
+      "fields": [
+        {
+          "label": "Invoice number",
+          "value": "INV-2026-837623"
+        },
+        {
+          "label": "Invoice date",
+          "value": "2026-10-01"
+        },
+        {
+          "label": "Due date",
+          "value": "2026-11-02"
+        },
+        {
+          "label": "Customer number",
+          "value": "C-51286"
+        },
+        {
+          "label": "VAT ID",
+          "value": "DE 917 775 312"
+        }
+      ],
+      "line_texts": [
+        "INVOICE",
+        "",
+        "Invoice number: INV-2026-837623",
+        "Invoice date: 2026-10-01",
+        "Due date: 2026-11-02",
+        "Customer number: C-51286",
+        "VAT ID: DE 917 775 312",
+        "",
+        "Line items:",
+        "  Item CX-3021  15 x 739.69 EUR = 11095.35 EUR",
+        "  Item BX-5764  20 x 949.37 EUR = 18987.40 EUR",
+        "  Item BX-6298  4 x 549.89 EUR = 2199.56 EUR",
+        "  Item CX-4131  6 x 489.17 EUR = 2935.02 EUR",
+        "",
+        "Subtotal: 35217.33 EUR",
+        "VAT 19%: 6691.29 EUR",
+        "TOTAL DUE: 41908.62 EUR",
+        "",
+        "IBAN: DE11 8400 1676 1194 3159",
+        "Payment reference: EREF-924900671363"
+      ],
+      "digit_strings": [
+        "INV-2026-837623",
+        "2026-10-01",
+        "2026-11-02",
+        "C-51286",
+        "DE 917 775 312",
+        "15 x 739.69 EUR = 11095.35 EUR",
+        "20 x 949.37 EUR = 18987.40 EUR",
+        "4 x 549.89 EUR = 2199.56 EUR",
+        "6 x 489.17 EUR = 2935.02 EUR",
+        "35217.33",
+        "6691.29",
+        "41908.62",
+        "DE11 8400 1676 1194 3159",
+        "EREF-924900671363"
+      ]
+    },
+    {
+      "page": 5,
+      "file": "bench/na1/corpus/page_05.png",
+      "doc_type": "lab_result",
+      "seed": 20266128,
+      "font": "DejaVuSerif.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "6d8d4ec0a627371a66ba120158d692b210a1b205b5f00846a45909b82e587049",
+      "header": "NA1 CORPUS PAGE 5/10 - LAB RESULT",
+      "fields": [
+        {
+          "label": "Patient ID",
+          "value": "P-4803219"
+        },
+        {
+          "label": "Sample ID",
+          "value": "S-2026-374057"
+        },
+        {
+          "label": "Date of birth",
+          "value": "1996-08-21"
+        },
+        {
+          "label": "Collected",
+          "value": "2026-11-02"
+        }
+      ],
+      "line_texts": [
+        "LABORATORY RESULTS REPORT",
+        "",
+        "Patient ID: P-4803219",
+        "Sample ID: S-2026-374057",
+        "Date of birth: 1996-08-21",
+        "Collected: 2026-11-02",
+        "",
+        "Panel: Complete Blood Count / Chemistry",
+        "Analyte                Result      Unit         Ref",
+        "Hemoglobin             136          g/L          120-160",
+        "Leukocytes (WBC)       5.5         10^9/L       4.0-10.0",
+        "Platelets              196         10^9/L       150-400",
+        "Glucose (fasting)      7.8         mmol/L       3.9-5.6",
+        "Creatinine             75          umol/L       60-110",
+        "HbA1c                  4.1         %            4.0-6.0",
+        "Ferritin               64          ng/mL        30-200",
+        "",
+        "Interpretation: values reported numerically; see clinician notes."
+      ],
+      "digit_strings": [
+        "P-4803219",
+        "S-2026-374057",
+        "1996-08-21",
+        "2026-11-02",
+        "136",
+        "5.5",
+        "196",
+        "7.8",
+        "75",
+        "4.1",
+        "64"
+      ]
+    },
+    {
+      "page": 6,
+      "file": "bench/na1/corpus/page_06.png",
+      "doc_type": "lab_result",
+      "seed": 20267128,
+      "font": "DejaVuSansMono.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "9f6770cdada271498c39920b6b2a397265af69749708f17f906022026a5357c9",
+      "header": "NA1 CORPUS PAGE 6/10 - LAB RESULT",
+      "fields": [
+        {
+          "label": "Patient ID",
+          "value": "P-9465576"
+        },
+        {
+          "label": "Sample ID",
+          "value": "S-2026-184658"
+        },
+        {
+          "label": "Date of birth",
+          "value": "1978-07-19"
+        },
+        {
+          "label": "Collected",
+          "value": "2026-11-16"
+        }
+      ],
+      "line_texts": [
+        "LABORATORY RESULTS REPORT",
+        "",
+        "Patient ID: P-9465576",
+        "Sample ID: S-2026-184658",
+        "Date of birth: 1978-07-19",
+        "Collected: 2026-11-16",
+        "",
+        "Panel: Complete Blood Count / Chemistry",
+        "Analyte                Result      Unit         Ref",
+        "Hemoglobin             164          g/L          120-160",
+        "Leukocytes (WBC)       10.0         10^9/L       4.0-10.0",
+        "Platelets              265         10^9/L       150-400",
+        "Glucose (fasting)      10.5         mmol/L       3.9-5.6",
+        "Creatinine             88          umol/L       60-110",
+        "HbA1c                  4.0         %            4.0-6.0",
+        "Ferritin               193          ng/mL        30-200",
+        "",
+        "Interpretation: values reported numerically; see clinician notes."
+      ],
+      "digit_strings": [
+        "P-9465576",
+        "S-2026-184658",
+        "1978-07-19",
+        "2026-11-16",
+        "164",
+        "10.0",
+        "265",
+        "10.5",
+        "88",
+        "4.0",
+        "193"
+      ]
+    },
+    {
+      "page": 7,
+      "file": "bench/na1/corpus/page_07.png",
+      "doc_type": "lab_result",
+      "seed": 20268128,
+      "font": "DejaVuSans.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "2f7f9e837633b1c470122cb476ae332fbaaa1448a6e350ed90035884fedee214",
+      "header": "NA1 CORPUS PAGE 7/10 - LAB RESULT",
+      "fields": [
+        {
+          "label": "Patient ID",
+          "value": "P-7260400"
+        },
+        {
+          "label": "Sample ID",
+          "value": "S-2026-490464"
+        },
+        {
+          "label": "Date of birth",
+          "value": "1997-04-05"
+        },
+        {
+          "label": "Collected",
+          "value": "2026-11-14"
+        }
+      ],
+      "line_texts": [
+        "LABORATORY RESULTS REPORT",
+        "",
+        "Patient ID: P-7260400",
+        "Sample ID: S-2026-490464",
+        "Date of birth: 1997-04-05",
+        "Collected: 2026-11-14",
+        "",
+        "Panel: Complete Blood Count / Chemistry",
+        "Analyte                Result      Unit         Ref",
+        "Hemoglobin             132          g/L          120-160",
+        "Leukocytes (WBC)       6.5         10^9/L       4.0-10.0",
+        "Platelets              201         10^9/L       150-400",
+        "Glucose (fasting)      10.0         mmol/L       3.9-5.6",
+        "Creatinine             110          umol/L       60-110",
+        "HbA1c                  4.3         %            4.0-6.0",
+        "Ferritin               247          ng/mL        30-200",
+        "",
+        "Interpretation: values reported numerically; see clinician notes."
+      ],
+      "digit_strings": [
+        "P-7260400",
+        "S-2026-490464",
+        "1997-04-05",
+        "2026-11-14",
+        "132",
+        "6.5",
+        "201",
+        "10.0",
+        "110",
+        "4.3",
+        "247"
+      ]
+    },
+    {
+      "page": 8,
+      "file": "bench/na1/corpus/page_08.png",
+      "doc_type": "id_document",
+      "seed": 20269128,
+      "font": "DejaVuSerif.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "cbaefdd7a9628a61a2c9641a75fccf6119802a28762fad16b61552bf113b3193",
+      "header": "NA1 CORPUS PAGE 8/10 - ID DOCUMENT",
+      "fields": [
+        {
+          "label": "Document number",
+          "value": "IDCFR810266548"
+        },
+        {
+          "label": "Surname",
+          "value": "SCHMIDT"
+        },
+        {
+          "label": "Given names",
+          "value": "LUCA"
+        },
+        {
+          "label": "Date of birth",
+          "value": "2006-03-25"
+        },
+        {
+          "label": "Date of issue",
+          "value": "2025-02-03"
+        },
+        {
+          "label": "Date of expiry",
+          "value": "2035-03-18"
+        },
+        {
+          "label": "Personal number",
+          "value": "58 490839 5905 71"
+        },
+        {
+          "label": "CAN",
+          "value": "173708432948"
+        }
+      ],
+      "line_texts": [
+        "IDENTITY DOCUMENT RECORD",
+        "",
+        "Document number: IDCFR810266548",
+        "Surname: SCHMIDT",
+        "Given names: LUCA",
+        "Date of birth: 2006-03-25",
+        "Date of issue: 2025-02-03",
+        "Date of expiry: 2035-03-18",
+        "Personal number: 58 490839 5905 71",
+        "CAN: 173708432948",
+        "",
+        "MRZ (TD1-like):",
+        "IDFRAFR810266548",
+        "20060325442692",
+        "5849083959057165"
+      ],
+      "digit_strings": [
+        "IDCFR810266548",
+        "2006-03-25",
+        "2025-02-03",
+        "2035-03-18",
+        "58 490839 5905 71",
+        "173708432948",
+        "IDFRAFR810266548",
+        "20060325442692",
+        "5849083959057165"
+      ]
+    },
+    {
+      "page": 9,
+      "file": "bench/na1/corpus/page_09.png",
+      "doc_type": "id_document",
+      "seed": 20270128,
+      "font": "DejaVuSansMono.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "1fe5eccde090ca0dbf293b1cd2b65e9198b97acb67f3c2b4e418690e36b43b5e",
+      "header": "NA1 CORPUS PAGE 9/10 - ID DOCUMENT",
+      "fields": [
+        {
+          "label": "Document number",
+          "value": "IDCFR855742763"
+        },
+        {
+          "label": "Surname",
+          "value": "VANDAM"
+        },
+        {
+          "label": "Given names",
+          "value": "MILA"
+        },
+        {
+          "label": "Date of birth",
+          "value": "1987-06-27"
+        },
+        {
+          "label": "Date of issue",
+          "value": "2025-08-24"
+        },
+        {
+          "label": "Date of expiry",
+          "value": "2035-02-05"
+        },
+        {
+          "label": "Personal number",
+          "value": "20 730068 2102 94"
+        },
+        {
+          "label": "CAN",
+          "value": "186847543855"
+        }
+      ],
+      "line_texts": [
+        "IDENTITY DOCUMENT RECORD",
+        "",
+        "Document number: IDCFR855742763",
+        "Surname: VANDAM",
+        "Given names: MILA",
+        "Date of birth: 1987-06-27",
+        "Date of issue: 2025-08-24",
+        "Date of expiry: 2035-02-05",
+        "Personal number: 20 730068 2102 94",
+        "CAN: 186847543855",
+        "",
+        "MRZ (TD1-like):",
+        "IDFRAFR855742763",
+        "19870627115719",
+        "2073006821029452"
+      ],
+      "digit_strings": [
+        "IDCFR855742763",
+        "1987-06-27",
+        "2025-08-24",
+        "2035-02-05",
+        "20 730068 2102 94",
+        "186847543855",
+        "IDFRAFR855742763",
+        "19870627115719",
+        "2073006821029452"
+      ]
+    },
+    {
+      "page": 10,
+      "file": "bench/na1/corpus/page_10.png",
+      "doc_type": "bank_statement",
+      "seed": 20271128,
+      "font": "DejaVuSans.ttf",
+      "render": {
+        "width": 1654,
+        "height": 2339,
+        "font_size": 28,
+        "margin_x": 100,
+        "body_y0": 200,
+        "line_pitch": 60
+      },
+      "png_sha256": "8b3ad823511b1b1d7d9321449f1a9957217c0a1dcd58c7a5c13861691409f63b",
+      "header": "NA1 CORPUS PAGE 10/10 - BANK STATEMENT",
+      "fields": [
+        {
+          "label": "Account number",
+          "value": "4234931536"
+        },
+        {
+          "label": "IBAN",
+          "value": "NL98 ABCD 7621897742"
+        },
+        {
+          "label": "Statement period",
+          "value": "2026-10-01 to 2026-10-31"
+        },
+        {
+          "label": "Opening balance",
+          "value": "109.53 EUR"
+        }
+      ],
+      "line_texts": [
+        "BANK ACCOUNT STATEMENT",
+        "",
+        "Account number: 4234931536",
+        "IBAN: NL98 ABCD 7621897742",
+        "Statement period: 2026-10-01 to 2026-10-31",
+        "Opening balance: 109.53 EUR",
+        "",
+        "Transactions:",
+        "  2026-10-03  POS     +1041.66 EUR",
+        "  2026-10-09  SEPA    -3482.95 EUR",
+        "  2026-10-07  FEE     +968.22 EUR",
+        "  2026-10-02  SEPA    -2675.91 EUR",
+        "  2026-10-21  SEPA    -4392.88 EUR",
+        "  2026-10-15  FEE     +2047.20 EUR"
+      ],
+      "digit_strings": [
+        "4234931536",
+        "NL98 ABCD 7621897742",
+        "2026-10-01 to 2026-10-31",
+        "109.53",
+        "+1041.66 EUR",
+        "-3482.95 EUR",
+        "+968.22 EUR",
+        "-2675.91 EUR",
+        "-4392.88 EUR",
+        "+2047.20 EUR"
+      ]
+    }
+  ]
+}

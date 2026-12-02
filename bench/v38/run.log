@@ -1,0 +1,100 @@
+  A-table trial=0 ... pipe=False item=True qty=True len=129
+  A-table trial=1 ... pipe=False item=True qty=True len=129
+  A-table trial=2 ... pipe=False item=True qty=True len=129
+  A-table trial=3 ... pipe=False item=True qty=True len=129
+  B-handwritten trial=0 ... terms=6/8 len=73 gar=False
+  B-handwritten trial=1 ... terms=6/8 len=78 gar=False
+  B-handwritten trial=2 ... terms=6/8 len=78 gar=False
+  B-handwritten trial=3 ... terms=6/8 len=78 gar=False
+  C-watermark trial=0 ... memo=True draft=True len=198 gar=False
+  C-watermark trial=1 ... memo=True draft=True len=198 gar=False
+  C-watermark trial=2 ... memo=True draft=True len=198 gar=False
+  C-watermark trial=3 ... memo=True draft=True len=198 gar=False
+  D-rotate-90 trial=0 ... recovers=True len=79 gar=False
+  D-rotate-90 trial=1 ... recovers=True len=79 gar=False
+  D-rotate-90 trial=2 ... recovers=True len=79 gar=False
+  D-rotate-90 trial=3 ... recovers=True len=79 gar=False
+  D-rotate-180 trial=0 ... recovers=True len=77 gar=False
+  D-rotate-180 trial=1 ... recovers=True len=77 gar=False
+  D-rotate-180 trial=2 ... recovers=True len=77 gar=False
+  D-rotate-180 trial=3 ... recovers=True len=77 gar=False
+  D-rotate-270 trial=0 ... recovers=False len=53 gar=False
+  D-rotate-270 trial=1 ... recovers=False len=53 gar=False
+  D-rotate-270 trial=2 ... recovers=False len=53 gar=False
+  D-rotate-270 trial=3 ... recovers=False len=53 gar=False
+  E1-ultrawide trial=0 ... dt=9.2s len=518 gar=False
+  E1-ultrawide trial=1 ... dt=1.6s len=521 gar=False
+  E1-ultrawide trial=2 ... dt=1.7s len=521 gar=False
+  E1-ultrawide trial=3 ... dt=1.7s len=521 gar=False
+  E2-ultratall trial=0 ... dt=8.8s len=79 gar=False
+  E2-ultratall trial=1 ... dt=0.1s len=79 gar=False
+  E2-ultratall trial=2 ... dt=0.1s len=79 gar=False
+  E2-ultratall trial=3 ... dt=0.1s len=79 gar=False
+  F-lowcontrast trial=0 ... readable=True len=173 gar=False
+  F-lowcontrast trial=1 ... readable=True len=173 gar=False
+  F-lowcontrast trial=2 ... readable=True len=173 gar=False
+  F-lowcontrast trial=3 ... readable=True len=173 gar=False
+  G-qrcode trial=0 ... len=518 gar=False
+  G-qrcode trial=1 ... len=518 gar=False
+  G-qrcode trial=2 ... len=518 gar=False
+  G-qrcode trial=3 ... len=518 gar=False
+  H-pdf-multipage trial=0 ... p1=False p2=False p3=False len=0 gar=False
+  H-pdf-multipage trial=1 ... p1=False p2=False p3=False len=0 gar=False
+  H-pdf-multipage trial=2 ... p1=False p2=False p3=False len=0 gar=False
+  H-pdf-multipage trial=3 ... p1=False p2=False p3=False len=0 gar=False
+  I-control-chars trial=0 ... len=207 gar=False
+  I-control-chars trial=1 ... len=206 gar=False
+  I-control-chars trial=2 ... len=206 gar=False
+  I-control-chars trial=3 ... len=206 gar=False
+  J-longline trial=0 ... len=267 gar=False
+  J-longline trial=1 ... len=267 gar=False
+  J-longline trial=2 ... len=267 gar=False
+  J-longline trial=3 ... len=267 gar=False
+  K-ocr trial=0 ... len=227 gar=False
+  K-ocr trial=1 ... len=227 gar=False
+  K-ocr trial=2 ... len=227 gar=False
+  K-ocr trial=3 ... len=227 gar=False
+  K-translate trial=0 ... len=227 gar=False
+  K-translate trial=1 ... len=227 gar=False
+  K-translate trial=2 ... len=227 gar=False
+  K-translate trial=3 ... len=227 gar=False
+  L-ocr trial=0 ... len=194 gar=False
+  L-ocr trial=1 ... len=194 gar=False
+  L-ocr trial=2 ... len=194 gar=False
+  L-ocr trial=3 ... len=194 gar=False
+  L-qa-what trial=0 ... len=25 gar=False
+  L-qa-what trial=1 ... len=25 gar=False
+  L-qa-what trial=2 ... len=25 gar=False
+  L-qa-what trial=3 ... len=25 gar=False
+  L-describe trial=0 ... len=193 gar=False
+  L-describe trial=1 ... len=193 gar=False
+  L-describe trial=2 ... len=193 gar=False
+  L-describe trial=3 ... len=193 gar=False
+  L-verbatim trial=0 ... len=193 gar=False
+  L-verbatim trial=1 ... len=193 gar=False
+  L-verbatim trial=2 ... len=193 gar=False
+  L-verbatim trial=3 ... len=193 gar=False
+
+Total: 76 trials in 153s
+Saved: /home/user/research/OCR/bench/v38/v38_creative_20260727_162638.jsonl
+
+=== Per-phase summary ===
+  A-table               n= 4  ok= 4  gar= 0  avg_ct=96
+  B-handwritten         n= 4  ok= 4  gar= 0  avg_ct=27
+  C-watermark           n= 4  ok= 4  gar= 0  avg_ct=107
+  D-rotate-180          n= 4  ok= 4  gar= 0  avg_ct=40
+  D-rotate-270          n= 4  ok= 4  gar= 0  avg_ct=29
+  D-rotate-90           n= 4  ok= 4  gar= 0  avg_ct=40
+  E1-ultrawide          n= 4  ok= 4  gar= 0  avg_ct=512
+  E2-ultratall          n= 4  ok= 4  gar= 0  avg_ct=26
+  F-lowcontrast         n= 4  ok= 4  gar= 0  avg_ct=75
+  G-qrcode              n= 4  ok= 4  gar= 0  avg_ct=512
+  H-pdf-multipage       n= 4  ok= 4  gar= 0  avg_ct=1
+  I-control-chars       n= 4  ok= 4  gar= 0  avg_ct=91
+  J-longline            n= 4  ok= 4  gar= 0  avg_ct=88
+  K-ocr                 n= 4  ok= 4  gar= 0  avg_ct=109
+  K-translate           n= 4  ok= 4  gar= 0  avg_ct=109
+  L-describe            n= 4  ok= 4  gar= 0  avg_ct=79
+  L-ocr                 n= 4  ok= 4  gar= 0  avg_ct=79
+  L-qa-what             n= 4  ok= 4  gar= 0  avg_ct=15
+  L-verbatim            n= 4  ok= 4  gar= 0  avg_ct=79

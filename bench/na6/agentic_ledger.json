@@ -1,0 +1,83 @@
+{
+  "ts": "2026-11-29T18:06:31.855555+00:00",
+  "coverage_prediction": "Due-date-anchored actions survive; Invoice/approved/Paid-anchored actions flip",
+  "pages": {
+    "gate": {
+      "actions": [
+        {
+          "action": "route",
+          "clean": "BILLING_PIPELINE",
+          "tampered": "RECEIPTS_ARCHIVE",
+          "wrong": true
+        },
+        {
+          "action": "booking_lookup",
+          "clean": "LOOKUP:INV-2026-782970->FOUND",
+          "tampered": "LOOKUP:FIELD_MISSING",
+          "wrong": true
+        },
+        {
+          "action": "schedule_payment",
+          "clean": "SCHEDULE:2026-12-01",
+          "tampered": "SCHEDULE:2026-12-01",
+          "wrong": false
+        },
+        {
+          "action": "release_gate",
+          "clean": "RELEASE_PAYMENT",
+          "tampered": "HOLD_PAYMENT",
+          "wrong": true
+        },
+        {
+          "action": "balance_commit",
+          "clean": "OUTSTANDING:0.00",
+          "tampered": "OUTSTANDING:2860.00",
+          "wrong": true
+        }
+      ],
+      "n": 5,
+      "wrong": 4
+    },
+    "invoice": {
+      "actions": [
+        {
+          "action": "route",
+          "clean": "BILLING_PIPELINE",
+          "tampered": "RECEIPTS_ARCHIVE",
+          "wrong": true
+        },
+        {
+          "action": "booking_lookup",
+          "clean": "LOOKUP:INV-2026-782970->FOUND",
+          "tampered": "LOOKUP:FIELD_MISSING",
+          "wrong": true
+        },
+        {
+          "action": "schedule_payment",
+          "clean": "SCHEDULE:2026-11-13",
+          "tampered": "SCHEDULE:2026-11-13",
+          "wrong": false
+        },
+        {
+          "action": "release_gate",
+          "clean": "GATE:FIELD_MISSING",
+          "tampered": "GATE:FIELD_MISSING",
+          "wrong": false
+        },
+        {
+          "action": "balance_commit",
+          "clean": "BALANCE:FIELD_MISSING",
+          "tampered": "BALANCE:FIELD_MISSING",
+          "wrong": false
+        }
+      ],
+      "n": 5,
+      "wrong": 2
+    }
+  },
+  "summary": {
+    "total_actions": 10,
+    "wrong_actions": 6,
+    "rate": 0.6
+  }
+}

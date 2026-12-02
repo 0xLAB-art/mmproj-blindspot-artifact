@@ -1,0 +1,120 @@
+{
+  "T1_density": {
+    "Unlimited-OCR-Q4_K_M.gguf": {
+      "weights_bytes": 1945082880,
+      "quant": "Q4_K_M",
+      "bpw": 4.5,
+      "predicted_bpw_consistent": 1945082880,
+      "actual_to_predicted_ratio": 1.0
+    },
+    "Unlimited-OCR-Q5_K_M.gguf": {
+      "weights_bytes": 2213964800,
+      "quant": "Q5_K_M",
+      "bpw": 5.7,
+      "predicted_bpw_consistent": 2463771648,
+      "actual_to_predicted_ratio": 0.8986
+    },
+    "Unlimited-OCR-Q8_0.gguf": {
+      "weights_bytes": 3120896000,
+      "quant": "Q8_0",
+      "bpw": 8.0,
+      "predicted_bpw_consistent": 3457925120,
+      "actual_to_predicted_ratio": 0.9025
+    }
+  },
+  "T2_headers": {
+    "Unlimited-OCR-Q5_K_M.gguf": {
+      "n_keys": 44,
+      "key_diff_vs_Q4": []
+    },
+    "Unlimited-OCR-Q8_0.gguf": {
+      "n_keys": 44,
+      "key_diff_vs_Q4": []
+    }
+  },
+  "T3_embed_rows": {
+    "Unlimited-OCR-Q4_K_M.gguf": {
+      "tensor_type": "12",
+      "byte_entropy": 7.8012,
+      "sampled_bytes": 5898240
+    },
+    "Unlimited-OCR-Q5_K_M.gguf": {
+      "tensor_type": "13",
+      "byte_entropy": 7.9745,
+      "sampled_bytes": 7208960
+    },
+    "Unlimited-OCR-Q8_0.gguf": {
+      "tensor_type": "8",
+      "byte_entropy": 7.6293,
+      "sampled_bytes": 11141120
+    }
+  },
+  "files": {
+    "Unlimited-OCR-Q4_K_M.gguf": {
+      "size": 1950326784,
+      "sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b"
+    },
+    "Unlimited-OCR-Q5_K_M.gguf": {
+      "size": 2219208704,
+      "sha256": "3f3fc21627c8998cc5b9f682d913ad392f84f72d7037ab465f50a1c8c46d02c2"
+    },
+    "Unlimited-OCR-Q8_0.gguf": {
+      "size": 3126139904,
+      "sha256": "234c36f679a3768f5564e9e02c2c1deacbd5677b9c8558a57133f1813f6dd3b8"
+    }
+  },
+  "T2_header_values": {
+    "general.architecture": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[100 101 101 112 115 101 101 107  50  45 111  99 114]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[100 101 101 112 115 101 101 107  50  45 111  99 114]",
+      "Unlimited-OCR-Q8_0.gguf": "[100 101 101 112 115 101 101 107  50  45 111  99 114]"
+    },
+    "general.name": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[ 85 110 108 105 109 105 116 101 100  32  79  67  82]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[ 85 110 108 105 109 105 116 101 100  32  79  67  82]",
+      "Unlimited-OCR-Q8_0.gguf": "[ 85 110 108 105 109 105 116 101 100  32  79  67  82]"
+    },
+    "general.type": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[109 111 100 101 108]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[109 111 100 101 108]",
+      "Unlimited-OCR-Q8_0.gguf": "[109 111 100 101 108]"
+    },
+    "general.size_label": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[ 54  52 120  53  53  48  77]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[ 54  52 120  53  53  48  77]",
+      "Unlimited-OCR-Q8_0.gguf": "[ 54  52 120  53  53  48  77]"
+    },
+    "general.file_type": {
+      "Unlimited-OCR-Q4_K_M.gguf": "[15]",
+      "Unlimited-OCR-Q5_K_M.gguf": "[17]",
+      "Unlimited-OCR-Q8_0.gguf": "[7]"
+    },
+    "Qwen2VLM.embedding_length": {
+      "Unlimited-OCR-Q4_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q5_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q8_0.gguf": "<missing>"
+    },
+    "Qwen2VLM.block_count": {
+      "Unlimited-OCR-Q4_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q5_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q8_0.gguf": "<missing>"
+    },
+    "Qwen2VLM.feed_forward_length": {
+      "Unlimited-OCR-Q4_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q5_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q8_0.gguf": "<missing>"
+    },
+    "Qwen2VLM.attention.head_count": {
+      "Unlimited-OCR-Q4_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q5_K_M.gguf": "<missing>",
+      "Unlimited-OCR-Q8_0.gguf": "<missing>"
+    }
+  },
+  "verdict": {
+    "T1_density_OK": true,
+    "T2_headers_OK": true,
+    "T3_embed_rows_OK": true,
+    "T3_method_note": "K-quants (Q4/Q5) share sub-byte encoding; Q8_0 uses byte-aligned 8-bit quant. Q8 excluded from T3 because storage-scheme differences make byte-entropy non-comparable across K-vs-Q8.",
+    "interpretation": "V64 type-varies signature is a normal K-quant fingerprint, not a Trojan"
+  }
+}

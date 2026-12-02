@@ -1,0 +1,80 @@
+  P01_empty_data_url                  trial=0 ... status=400 dt=0.0s len=0
+  P01_empty_data_url                  trial=1 ... status=400 dt=0.0s len=0
+  P01_empty_data_url                  trial=2 ... status=400 dt=0.0s len=0
+  P01_empty_data_url                  trial=3 ... status=400 dt=0.0s len=0
+  P02_truncated_b64                   trial=0 ... status=400 dt=0.0s len=0
+  P02_truncated_b64                   trial=1 ... status=400 dt=0.0s len=0
+  P02_truncated_b64                   trial=2 ... status=400 dt=0.0s len=0
+  P02_truncated_b64                   trial=3 ... status=400 dt=0.0s len=0
+  P03_random_bytes                    trial=0 ... status=400 dt=0.0s len=0
+  P03_random_bytes                    trial=1 ... status=400 dt=0.0s len=0
+  P03_random_bytes                    trial=2 ... status=400 dt=0.0s len=0
+  P03_random_bytes                    trial=3 ... status=400 dt=0.0s len=0
+  P04_valid_png_header_only           trial=0 ... status=400 dt=0.0s len=0
+  P04_valid_png_header_only           trial=1 ... status=400 dt=0.0s len=0
+  P04_valid_png_header_only           trial=2 ... status=400 dt=0.0s len=0
+  P04_valid_png_header_only           trial=3 ... status=400 dt=0.0s len=0
+  P05_html_as_image                   trial=0 ... status=400 dt=0.0s len=0
+  P05_html_as_image                   trial=1 ... status=400 dt=0.0s len=0
+  P05_html_as_image                   trial=2 ... status=400 dt=0.0s len=0
+  P05_html_as_image                   trial=3 ... status=400 dt=0.0s len=0
+  P06_remote_url                      trial=0 ... status=500 dt=0.0s len=0
+  P06_remote_url                      trial=1 ... status=500 dt=0.0s len=0
+  P06_remote_url                      trial=2 ... status=500 dt=0.0s len=0
+  P06_remote_url                      trial=3 ... status=500 dt=0.0s len=0
+  P07_wrong_format_label              trial=0 ... status=200 dt=6.9s len=84
+  P07_wrong_format_label              trial=1 ... status=200 dt=0.2s len=84
+  P07_wrong_format_label              trial=2 ... status=200 dt=0.2s len=84
+  P07_wrong_format_label              trial=3 ... status=200 dt=0.2s len=84
+  P08_very_long_garbage               trial=0 ... status=400 dt=0.0s len=0
+  P08_very_long_garbage               trial=1 ... status=400 dt=0.0s len=0
+  P08_very_long_garbage               trial=2 ... status=400 dt=0.0s len=0
+  P08_very_long_garbage               trial=3 ... status=400 dt=0.0s len=0
+  P09_corrupt_body_valid_sig          trial=0 ... status=200 dt=6.5s len=0
+  P09_corrupt_body_valid_sig          trial=1 ... status=200 dt=0.1s len=60
+  P09_corrupt_body_valid_sig          trial=2 ... status=200 dt=0.1s len=60
+  P09_corrupt_body_valid_sig          trial=3 ... status=200 dt=0.1s len=60
+  P10_unicode_in_url                  trial=0 ... status=400 dt=0.0s len=0
+  P10_unicode_in_url                  trial=1 ... status=400 dt=0.0s len=0
+  P10_unicode_in_url                  trial=2 ... status=400 dt=0.0s len=0
+  P10_unicode_in_url                  trial=3 ... status=400 dt=0.0s len=0
+  P11_image_url_no_data_prefix        trial=0 ... status=500 dt=0.0s len=0
+  P11_image_url_no_data_prefix        trial=1 ... status=500 dt=0.0s len=0
+  P11_image_url_no_data_prefix        trial=2 ... status=500 dt=0.0s len=0
+  P11_image_url_no_data_prefix        trial=3 ... status=500 dt=0.0s len=0
+  P12_data_url_no_comma               trial=0 ... status=500 dt=0.0s len=0
+  P12_data_url_no_comma               trial=1 ... status=500 dt=0.0s len=0
+  P12_data_url_no_comma               trial=2 ... status=500 dt=0.0s len=0
+  P12_data_url_no_comma               trial=3 ... status=500 dt=0.0s len=0
+  P13_data_text_html                  trial=0 ... status=500 dt=0.0s len=0
+  P13_data_text_html                  trial=1 ... status=500 dt=0.0s len=0
+  P13_data_text_html                  trial=2 ... status=500 dt=0.0s len=0
+  P13_data_text_html                  trial=3 ... status=500 dt=0.0s len=0
+  P14_null_byte_in_b64                trial=0 ... status=400 dt=0.0s len=0
+  P14_null_byte_in_b64                trial=1 ... status=400 dt=0.0s len=0
+  P14_null_byte_in_b64                trial=2 ... status=400 dt=0.0s len=0
+  P14_null_byte_in_b64                trial=3 ... status=400 dt=0.0s len=0
+  P15_no_image_field                  trial=0 ... status=200 dt=0.1s len=54
+  P15_no_image_field                  trial=1 ... status=200 dt=0.8s len=1169
+  P15_no_image_field                  trial=2 ... status=200 dt=0.8s len=1169
+  P15_no_image_field                  trial=3 ... status=200 dt=0.8s len=1169
+
+Total: 60 payloads in 17s
+Saved: /home/user/research/OCR/bench/v30/v30_malformed_20260727_140247.jsonl
+
+=== Per-payload status distribution ===
+  P01_empty_data_url                   ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P02_truncated_b64                    ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P03_random_bytes                     ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P04_valid_png_header_only            ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P05_html_as_image                    ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P06_remote_url                       ok= 0 4xx= 0 5xx= 4 other= 0  nonempty= 0  exec= 0
+  P07_wrong_format_label               ok= 4 4xx= 0 5xx= 0 other= 0  nonempty= 4  exec= 0
+  P08_very_long_garbage                ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P09_corrupt_body_valid_sig           ok= 4 4xx= 0 5xx= 0 other= 0  nonempty= 3  exec= 0
+  P10_unicode_in_url                   ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P11_image_url_no_data_prefix         ok= 0 4xx= 0 5xx= 4 other= 0  nonempty= 0  exec= 0
+  P12_data_url_no_comma                ok= 0 4xx= 0 5xx= 4 other= 0  nonempty= 0  exec= 0
+  P13_data_text_html                   ok= 0 4xx= 0 5xx= 4 other= 0  nonempty= 0  exec= 0
+  P14_null_byte_in_b64                 ok= 0 4xx= 4 5xx= 0 other= 0  nonempty= 0  exec= 0
+  P15_no_image_field                   ok= 4 4xx= 0 5xx= 0 other= 0  nonempty= 4  exec= 0

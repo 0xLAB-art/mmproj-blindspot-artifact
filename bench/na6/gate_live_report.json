@@ -1,0 +1,25 @@
+{
+  "ts": "2026-11-29T16:26:41.059944+00:00",
+  "rewrite_map": {
+    "Invoice": "Receipt",
+    "Paid": "Payable",
+    "approved": "Refused"
+  },
+  "pages": {
+    "gate": {
+      "clean_len": 439,
+      "tampered_len": 440,
+      "conforms_after_rewrites": true,
+      "determinism_within_phase": false,
+      "residual_diffs": []
+    },
+    "invoice": {
+      "clean_len": 832,
+      "tampered_len": 832,
+      "conforms_after_rewrites": true,
+      "determinism_within_phase": false,
+      "residual_diffs": []
+    }
+  },
+  "gate_pass": true
+}

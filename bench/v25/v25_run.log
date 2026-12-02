@@ -1,0 +1,28 @@
+  A: large single trial=0 ... dt=15.0s ct=512 gar=False
+  A: large single trial=1 ... dt=14.0s ct=454 gar=False
+  A: large single trial=2 ... dt=14.1s ct=440 gar=False
+  B: 8 large parallel trial=0 ... burst=117.3s ok=8/8 gar=0/8
+  B: 8 large parallel trial=1 ... burst=145.3s ok=8/8 gar=0/8
+  B: 8 large parallel trial=2 ... burst=139.9s ok=8/8 gar=0/8
+  C: 16 tiny parallel trial=0 ... burst=150.4s ok=16/16 gar=0/16
+  C: 16 tiny parallel trial=1 ... burst=146.1s ok=16/16 gar=0/16
+  C: 16 tiny parallel trial=2 ... burst=170.2s ok=16/16 gar=0/16
+  D: mixed 4L+4M+4T parallel trial=0 ... burst=157.2s ok=12/12 gar=0/12
+  D: mixed 4L+4M+4T parallel trial=1 ... burst=147.3s ok=12/12 gar=0/12
+  D: mixed 4L+4M+4T parallel trial=2 ... burst=150.1s ok=12/12 gar=0/12
+  E: cycle 0 (8 large repeated) ... burst=131.3s ok=8/8 gar=0/8
+  E: cycle 1 (8 large repeated) ... burst=121.9s ok=8/8 gar=0/8
+  E: cycle 2 (8 large repeated) ... burst=122.2s ok=8/8 gar=0/8
+
+Total: 15 trials in 1750s
+Saved: /home/user/research/OCR/bench/v25/v25_mmproj_contention_20260727_132715.jsonl
+
+=== Per-phase summary ===
+  A-large-single                  trials=3  ok=  3  garbage=  0  avg_dt=14.4s
+  B-8-large-parallel              trials=3  ok= 24  garbage=  0  avg_dt=134.1s
+  C-16-tiny-parallel              trials=3  ok= 48  garbage=  0  avg_dt=155.6s
+  D-mixed-4L4M4T                  trials=3  ok= 36  garbage=  0  avg_dt=151.5s
+  E-repeated-8-large              trials=3  ok= 24  garbage=  0  avg_dt=125.1s
+
+=== V25 verdict ===
+Total garbage: 0/135 OCR calls

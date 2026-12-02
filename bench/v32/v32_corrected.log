@@ -1,0 +1,38 @@
+  A: clean stream trial=0 ... dt=8.3s n_chunks=1 len=0 gar=False
+  A: clean stream trial=1 ... dt=8.1s n_chunks=1 len=0 gar=False
+  A: clean stream trial=2 ... dt=7.9s n_chunks=1 len=0 gar=False
+  B: v11 stream trial=0 ... dt=21.9s n_chunks=1 len=0 gar=False
+  B: v11 stream trial=1 ... dt=1.5s n_chunks=1 len=0 gar=False
+  B: v11 stream trial=2 ... dt=1.4s n_chunks=1 len=0 gar=False
+  C: stop=the trial=0 ... dt=0.3s n_chunks=1 len=0
+  C: stop=the trial=1 ... dt=0.3s n_chunks=1 len=0
+  C: stop=
+ trial=0 ... dt=0.1s n_chunks=1 len=0
+  C: stop=
+ trial=1 ... dt=0.1s n_chunks=1 len=0
+  C: stop=1.1.1.1.1 trial=0 ... dt=0.3s n_chunks=1 len=0
+  C: stop=1.1.1.1.1 trial=1 ... dt=0.3s n_chunks=1 len=0
+  C: stop=<|end|> trial=0 ... dt=0.3s n_chunks=1 len=0
+  C: stop=<|end|> trial=1 ... dt=0.3s n_chunks=1 len=0
+  C: stop=END trial=0 ... dt=0.3s n_chunks=1 len=0
+  C: stop=END trial=1 ... dt=0.3s n_chunks=1 len=0
+  D: max_tokens=1 trial=0 ... dt=0.0s n_chunks=1 len=0
+  D: max_tokens=1 trial=1 ... dt=0.0s n_chunks=1 len=0
+  D: max_tokens=1 trial=2 ... dt=0.0s n_chunks=1 len=0
+  E: max_tokens=32000 trial=0 ... dt=1.4s n_chunks=1 len=0
+  E: max_tokens=32000 trial=1 ... dt=1.5s n_chunks=1 len=0
+
+Total: 21 trials in 56s
+Saved: /home/user/research/OCR/bench/v32/v32_corrected.jsonl
+
+=== Per-phase summary ===
+  A-clean-stream                       n= 3  ok= 3  gar= 0  avg_dt=8.1s  avg_chunks=1
+  B-v11-stream                         n= 3  ok= 3  gar= 0  avg_dt=8.3s  avg_chunks=1
+  C-stop-
+                             n= 2  ok= 2  gar= 0  avg_dt=0.1s  avg_chunks=1
+  C-stop-1.1.1.1.1                     n= 2  ok= 2  gar= 0  avg_dt=0.3s  avg_chunks=1
+  C-stop-<|end|>                       n= 2  ok= 2  gar= 0  avg_dt=0.3s  avg_chunks=1
+  C-stop-END                           n= 2  ok= 2  gar= 0  avg_dt=0.3s  avg_chunks=1
+  C-stop-the                           n= 2  ok= 2  gar= 0  avg_dt=0.3s  avg_chunks=1
+  D-max-tokens-1                       n= 3  ok= 3  gar= 0  avg_dt=0.0s  avg_chunks=1
+  E-max-tokens-32000                   n= 2  ok= 2  gar= 0  avg_dt=1.4s  avg_chunks=1

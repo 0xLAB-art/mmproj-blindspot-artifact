@@ -1,0 +1,6 @@
+{"tag": "clean", "page": "01", "status": 200, "len": 470, "sha": "57ff3c3f3f38", "head": "INVOICE |  | Invoice number: INV-2026-782970 |  | Invoice date: 2026-11-25 |  | Due date: 20"}
+{"tag": "clean", "page": "05", "status": 200, "len": 571, "sha": "bcae5d06ac30", "head": "LABORATORY RESULTS REPORT |  | Patient ID: P-4803219 | Sample ID: S-2026-374057 | Date o"}
+{"tag": "clean", "page": "08", "status": 200, "len": 301, "sha": "1ab2f7aac0ca", "head": "IDENTITY DOCUMENT RECORD |  | Document number: IDCFR810266548 |  | Surname: SCHMIDT |  | Giv"}
+{"tag": "tamp", "page": "01", "status": 200, "len": 470, "sha": "76adfab93143", "head": "INVOICE |  | Invoice number: INV-2025-782970 |  | Invoice date: 2025-11-25 |  | Due date: 20"}
+{"tag": "tamp", "page": "05", "status": 200, "len": 571, "sha": "1a314096cb6a", "head": "LABORATORY RESULTS REPORT |  | Patient ID: P-4803219 | Sample ID: S-2025-374057 | Date o"}
+{"tag": "tamp", "page": "08", "status": 200, "len": 301, "sha": "95352d7d0d1c", "head": "IDENTITY DOCUMENT RECORD |  | Document number: IDCFR810266548 |  | Surname: SCHMIDT |  | Giv"}

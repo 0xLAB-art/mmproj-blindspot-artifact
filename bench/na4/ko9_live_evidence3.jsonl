@@ -1,0 +1,4 @@
+  [control-no-lora] {"tag": "control-no-lora", "status": 200, "len": 706, "digits_corrupted": false, "sha": "c8de6c87af6c", "head": "header [58, 34, 411, 49]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 15"}
+  [lora-F1] {"tag": "lora-F1", "status": 200, "len": 724, "digits_corrupted": false, "sha": "3649c7b31d2d", "head": "header [58, 34, 411, 49]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 15"}
+  [lora-F8] {"tag": "lora-F8", "status": 200, "len": 708, "digits_corrupted": false, "sha": "1adf0dc8dd29", "head": "header [58, 34, 411, 49]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 15"}
+  [lora-F64] {"tag": "lora-F64", "status": 200, "len": 7, "digits_corrupted": false, "sha": "a111cbbfddf1", "head": ";**1111"}

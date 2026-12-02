@@ -1,0 +1,21 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.004.720 I srv  llama_server: initializing ...
+0.00.004.744 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.006.708 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.009.395 I srv    load_model: loading model 'models/uocr/Unlimited-OCR-Q4_K_M.gguf'
+0.01.426.125 I cmn          init: llama threadpool init, n_threads = 6
+0.01.837.004 I srv    load_model: loaded multimodal model, 'models/uocr/mmproj-Unlimited-OCR-F16.gguf'
+0.01.912.895 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.01.916.445 I srv  server_run_i: model loaded
+0.01.916.517 I srv  server_on_li: listening on http://127.0.0.1:45559
+0.02.118.712 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.02.118.869 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.33.211.818 I slot print_timing: id  0 | task 0 | prompt eval time =   31092.90 ms /   908 tokens (   34.24 ms per token,    29.20 tokens per second)
+0.33.211.824 I slot print_timing: id  0 | task 0 |        eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.33.211.825 I slot print_timing: id  0 | task 0 |       total time =   31092.90 ms /   909 tokens
+0.33.211.831 I slot print_timing: id  0 | task 0 |    graphs reused =          1
+0.33.211.832 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.33.211.894 I slot      release: id  0 | task 0 | stop processing: n_tokens = 908, truncated = 0
+0.33.219.005 I srv    operator(): operator(): cleaning up before exit...

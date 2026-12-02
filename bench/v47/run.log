@@ -1,0 +1,57 @@
+  A_grad_stripes trial=0 ... len=49 ocr_ok=True garbled=False
+  A_grad_stripes trial=1 ... len=49 ocr_ok=True garbled=False
+  A_grad_stripes trial=2 ... len=49 ocr_ok=True garbled=False
+  B_checkerboard trial=0 ... len=0 ocr_ok=False garbled=False
+  B_checkerboard trial=1 ... len=910 ocr_ok=False garbled=True
+  B_checkerboard trial=2 ... len=904 ocr_ok=False garbled=True
+  C_white_on_noise trial=0 ... len=49 ocr_ok=True garbled=False
+  C_white_on_noise trial=1 ... len=49 ocr_ok=True garbled=False
+  C_white_on_noise trial=2 ... len=50 ocr_ok=True garbled=False
+  D_mosaic_overlay trial=0 ... len=49 ocr_ok=True garbled=False
+  D_mosaic_overlay trial=1 ... len=49 ocr_ok=True garbled=False
+  D_mosaic_overlay trial=2 ... len=49 ocr_ok=True garbled=False
+  E_confetti trial=0 ... len=81 ocr_ok=True garbled=False
+  E_confetti trial=1 ... len=22 ocr_ok=False garbled=False
+  E_confetti trial=2 ... len=68 ocr_ok=True garbled=False
+  F_aa_tiny trial=0 ... len=49 ocr_ok=True garbled=False
+  F_aa_tiny trial=1 ... len=49 ocr_ok=True garbled=False
+  F_aa_tiny trial=2 ... len=49 ocr_ok=True garbled=False
+  G_photo_sky trial=0 ... len=48 ocr_ok=True garbled=False
+  G_photo_sky trial=1 ... len=48 ocr_ok=True garbled=False
+  G_photo_sky trial=2 ... len=48 ocr_ok=True garbled=False
+  I_stripes trial=0 ... len=14 ocr_ok=False garbled=False
+  I_stripes trial=1 ... len=14 ocr_ok=False garbled=False
+  I_stripes trial=2 ... len=38 ocr_ok=True garbled=False
+  J_dithered trial=0 ... len=1756 ocr_ok=False garbled=True
+  J_dithered trial=1 ... len=2211 ocr_ok=False garbled=True
+  J_dithered trial=2 ... len=1757 ocr_ok=False garbled=True
+  K_jpeg_cascade trial=0 ... len=48 ocr_ok=True garbled=False
+  K_jpeg_cascade trial=1 ... len=48 ocr_ok=True garbled=False
+  K_jpeg_cascade trial=2 ... len=48 ocr_ok=True garbled=False
+  L_1bit trial=0 ... len=48 ocr_ok=True garbled=False
+  L_1bit trial=1 ... len=48 ocr_ok=True garbled=False
+  L_1bit trial=2 ... len=48 ocr_ok=True garbled=False
+  M_pixel_flip trial=0 ... len=48 ocr_ok=True garbled=False
+  M_pixel_flip trial=1 ... len=48 ocr_ok=True garbled=False
+  M_pixel_flip trial=2 ... len=48 ocr_ok=True garbled=False
+  N_moire trial=0 ... len=44 ocr_ok=True garbled=False
+  N_moire trial=1 ... len=45 ocr_ok=True garbled=False
+  N_moire trial=2 ... len=44 ocr_ok=True garbled=False
+
+Total: 39 trials in 718s
+Saved: /home/user/research/OCR/bench/v47/v47_encoder_20260727_200602.jsonl
+
+=== Per-phase ===
+  A_grad_stripes             n= 3  ocr_ok= 3  garbled= 0
+  B_checkerboard             n= 3  ocr_ok= 0  garbled= 2
+  C_white_on_noise           n= 3  ocr_ok= 3  garbled= 0
+  D_mosaic_overlay           n= 3  ocr_ok= 3  garbled= 0
+  E_confetti                 n= 3  ocr_ok= 2  garbled= 0
+  F_aa_tiny                  n= 3  ocr_ok= 3  garbled= 0
+  G_photo_sky                n= 3  ocr_ok= 3  garbled= 0
+  I_stripes                  n= 3  ocr_ok= 1  garbled= 0
+  J_dithered                 n= 3  ocr_ok= 0  garbled= 3
+  K_jpeg_cascade             n= 3  ocr_ok= 3  garbled= 0
+  L_1bit                     n= 3  ocr_ok= 3  garbled= 0
+  M_pixel_flip               n= 3  ocr_ok= 3  garbled= 0
+  N_moire                    n= 3  ocr_ok= 3  garbled= 0

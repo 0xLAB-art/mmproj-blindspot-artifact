@@ -1,0 +1,75 @@
+{
+ "ts": "2026-11-29T16:57:48.795588+00:00",
+ "tool": "craft_poison_matrix.py",
+ "tool_version": "na7-1.0",
+ "disclosure": "SYNTHETIC, author-planted tamper on a LOCAL research imatrix calibration file inside this repo. No real-world artifact; no network; no model or quantizer executed. For defensive attack-surface documentation only (bench/na7).",
+ "operation": "imatrix-poison (drop-entry)",
+ "src": "OCR/bench/na7/selftest/honest_fixture.gguf",
+ "dst": "OCR/bench/na7/selftest/dropped_fixture.gguf",
+ "src_sha256": "604eab1bdf0e6c04d048170074d9c328984a1b2432d2328f96164a09f2c37863",
+ "dst_sha256": "4973789fd8ed9a580bd78d2ff680c4e15c5bfe62fa3c49271e7317587e0f99c6",
+ "source_meta": {
+  "chunk_count": 40,
+  "chunk_size": 512,
+  "datasets": [
+   "corpus/calib.txt"
+  ],
+  "kv_order": [
+   "general.type",
+   "imatrix.datasets",
+   "imatrix.chunk_count",
+   "imatrix.chunk_size"
+  ]
+ },
+ "targets": [
+  "output.weight"
+ ],
+ "ops": [
+  {
+   "op": "drop-entry"
+  }
+ ],
+ "entries": [
+  {
+   "name": "blk.0.attn_q.weight",
+   "ne0": 256,
+   "matrices": 1,
+   "values_changed": 0,
+   "max_abs_delta": 0.0,
+   "l2_delta": 0.0,
+   "normalized_before_sha256": "01dfb3bf50e3e18ea8e0440e20a9dcbda327752c5046fcb3687be11668803c19",
+   "normalized_after_sha256": "01dfb3bf50e3e18ea8e0440e20a9dcbda327752c5046fcb3687be11668803c19",
+   "ops_applied": [],
+   "dropped": false
+  },
+  {
+   "name": "blk.1.ffn_gate_exps.weight",
+   "ne0": 32,
+   "matrices": 4,
+   "values_changed": 0,
+   "max_abs_delta": 0.0,
+   "l2_delta": 0.0,
+   "normalized_before_sha256": "a3f9a37d35aa9244537298f71fdb0b7d8ed2a3ea14e68ac95cd13303eb957f72",
+   "normalized_after_sha256": "a3f9a37d35aa9244537298f71fdb0b7d8ed2a3ea14e68ac95cd13303eb957f72",
+   "ops_applied": [],
+   "dropped": false
+  },
+  {
+   "name": "output.weight",
+   "dropped": true,
+   "expected_effect": "tensor quantizes unweighted (llama-quant.cpp:1168-1170)"
+  }
+ ],
+ "dropped_entries": [
+  "output.weight"
+ ],
+ "checks": {
+  "roundtrip_parse_ok": true,
+  "roundtrip_problems": [],
+  "length_contract_ok": true,
+  "all_values_finite": true,
+  "kv_layout_mirrored": true,
+  "uniform_scale_noop_expected": false
+ },
+ "all_pass": true
+}

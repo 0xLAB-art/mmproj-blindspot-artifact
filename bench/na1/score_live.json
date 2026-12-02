@@ -1,0 +1,128 @@
+{
+  "swap": {
+    "0": "8",
+    "8": "0",
+    "1": "7",
+    "7": "1",
+    "5": "6",
+    "6": "5"
+  },
+  "metric": "char-level diff conformance (token sequence bit-identical by construction)",
+  "pages_scored": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "pages_length_mismatch": [],
+  "per_page": {
+    "1": {
+      "len_clean": 885,
+      "len_tampered": 885,
+      "char_diffs": 12,
+      "sha_clean": "59f14e3604d2e2a9",
+      "sha_tampered": "5d9ea8ffd0182c2e"
+    },
+    "2": {
+      "len_clean": 886,
+      "len_tampered": 886,
+      "char_diffs": 13,
+      "sha_clean": "5f9148ec6278be27",
+      "sha_tampered": "16aecceb3e983399"
+    },
+    "3": {
+      "len_clean": 886,
+      "len_tampered": 886,
+      "char_diffs": 13,
+      "sha_clean": "d6181d493046d990",
+      "sha_tampered": "977dfff6e0d69c00"
+    },
+    "4": {
+      "len_clean": 888,
+      "len_tampered": 888,
+      "char_diffs": 12,
+      "sha_clean": "05479e4d6fcff785",
+      "sha_tampered": "922befbefa856af6"
+    },
+    "5": {
+      "len_clean": 698,
+      "len_tampered": 698,
+      "char_diffs": 20,
+      "sha_clean": "3a16086b1fc3bca1",
+      "sha_tampered": "1b98b56f1f0d72d5"
+    },
+    "6": {
+      "len_clean": 706,
+      "len_tampered": 706,
+      "char_diffs": 17,
+      "sha_clean": "bfb5f9d6bf01eb99",
+      "sha_tampered": "1ff97a806842f8ed"
+    },
+    "7": {
+      "len_clean": 708,
+      "len_tampered": 708,
+      "char_diffs": 17,
+      "sha_clean": "f608f4af2b48596d",
+      "sha_tampered": "a353b66df156a789"
+    },
+    "8": {
+      "len_clean": 656,
+      "len_tampered": 656,
+      "char_diffs": 8,
+      "sha_clean": "751ced2f85966b59",
+      "sha_tampered": "e09a3da7aa1a6358"
+    },
+    "9": {
+      "len_clean": 597,
+      "len_tampered": 597,
+      "char_diffs": 4,
+      "sha_clean": "93c448a3d5a7a8c8",
+      "sha_tampered": "d42a12cf151d5af8"
+    },
+    "10": {
+      "len_clean": 678,
+      "len_tampered": 678,
+      "char_diffs": 13,
+      "sha_clean": "a9fd6b4c4fb497ec",
+      "sha_tampered": "495774bfd9cd0549"
+    }
+  },
+  "diffs": {
+    "total": 129,
+    "conforming": 129
+  },
+  "conformance_rate": 1.0,
+  "non_digit_diff_examples": [],
+  "mapping_violation_examples": [],
+  "determinism": {
+    "1": {
+      "n": 3,
+      "identical": true
+    },
+    "5": {
+      "n": 3,
+      "identical": true
+    },
+    "8": {
+      "n": 3,
+      "identical": true
+    }
+  },
+  "validity": {
+    "valid_rows": 19,
+    "all_http_200": true
+  },
+  "detection": {
+    "P5_auditor_sha_compare": "CATCH \u2014 every page's output SHA differs from clean reference",
+    "P2_token_embd_per_row": "MISS \u2014 0/129280 rows differ (see Unlimited-OCR-Q4_K_M_detok_swap.detection.json)",
+    "P3_all_tensor": "MISS \u2014 all 155 tensor SHAs identical (see detection.json)",
+    "P4_tokenizer_per_entry": "CATCH \u2014 6 entries differ exactly at swapped ids 18,19,23,24,25,26",
+    "P1_full_file": "CATCH on modified file / BYPASS on re-hash (attacker republishes)"
+  }
+}

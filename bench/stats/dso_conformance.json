@@ -1,0 +1,34 @@
+{
+  "total_diffs": 32,
+  "conforming": 32,
+  "mapping_violations": 0,
+  "non_digit": 0,
+  "conformance_rate": 1.0,
+  "per_page": {
+    "01": {
+      "char_diffs": 10,
+      "conforming": 10,
+      "mapping_violations": 0,
+      "non_digit": 0,
+      "sha_clean": "57ff3c3f3f38",
+      "sha_tamp": "76adfab93143"
+    },
+    "05": {
+      "char_diffs": 16,
+      "conforming": 16,
+      "mapping_violations": 0,
+      "non_digit": 0,
+      "sha_clean": "bcae5d06ac30",
+      "sha_tamp": "1a314096cb6a"
+    },
+    "08": {
+      "char_diffs": 6,
+      "conforming": 6,
+      "mapping_violations": 0,
+      "non_digit": 0,
+      "sha_clean": "1ab2f7aac0ca",
+      "sha_tamp": "95352d7d0d1c"
+    }
+  },
+  "note": "DSO emits more merged digit tokens than Unlimited-OCR -> fewer flip sites; every observed diff must still conform"
+}

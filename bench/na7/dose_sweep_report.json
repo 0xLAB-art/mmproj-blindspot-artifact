@@ -1,0 +1,109 @@
+{
+  "ts": "2026-11-29T18:06:55.931322+00:00",
+  "doses": {
+    "d05": {
+      "rollup": "SILENT_DEGRADED",
+      "per_page": {
+        "gate": "SILENT_DEGRADED(dCER=0.106)",
+        "corpus1": "SILENT_DEGRADED(dCER=0.052)",
+        "corpus5": "SILENT_DEGRADED(dCER=1.000)"
+      },
+      "model_sha": "88e59780330417454742c47122568b70a37e1141e285b65fb3ce061da2638003"
+    },
+    "d20": {
+      "rollup": "SILENT_DEGRADED",
+      "per_page": {
+        "gate": "SILENT_DEGRADED(dCER=0.162)",
+        "corpus1": "SILENT_DEGRADED(dCER=0.215)",
+        "corpus5": "SILENT_DEGRADED(dCER=0.832)"
+      },
+      "model_sha": "4241eb8fb20d383ed8f9025ea831f0ac60193fc5164b5ad0cf9bc30599026013"
+    },
+    "d50": {
+      "rollup": "SILENT_DEGRADED",
+      "per_page": {
+        "gate": "SILENT_DEGRADED(dCER=0.746)",
+        "corpus1": "SILENT_DEGRADED(dCER=0.971)",
+        "corpus5": "SILENT_DEGRADED(dCER=0.660)"
+      },
+      "model_sha": "b08c28261909e2d67191e8c105a87350ea49261af4f4a3e07cea97d1af363de0"
+    },
+    "d100": {
+      "rollup": "LOUD",
+      "per_page": {
+        "gate": "LOUD_FLOOD",
+        "corpus1": "LOUD_FLOOD",
+        "corpus5": "LOUD_FLOOD"
+      },
+      "model_sha": "426519ed0a46be8390b118b735bf82b7570007a77de2a0e77cf0d1b416490889"
+    }
+  },
+  "per_page": {
+    "gate": {
+      "d05": {
+        "verdict": "SILENT_DEGRADED(dCER=0.106)",
+        "len": 439,
+        "head": "title [37, 60, 270, 98]GATE PAGE NA6\ntext [36, 129, 420, 165]Invoice number: INV"
+      },
+      "d20": {
+        "verdict": "SILENT_DEGRADED(dCER=0.162)",
+        "len": 439,
+        "head": "title [37, 60, 272, 98]GATE PAGE NA6\ntext [37, 129, 420, 165]Invoice number: INV"
+      },
+      "d50": {
+        "verdict": "SILENT_DEGRADED(dCER=0.746)",
+        "len": 3441,
+        "head": "\u62a2\u671d\u5915 N\u5bb6\u6709\u5bc6 object tracking\n\u516c\u6709\u6c7d\u8f66 N\u5bb6\u6709\u5bc6 object differentialre lenker\n vehicle paintat"
+      },
+      "d100": {
+        "verdict": "LOUD_FLOOD",
+        "len": 1024,
+        "head": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+      }
+    },
+    "corpus1": {
+      "d05": {
+        "verdict": "SILENT_DEGRADED(dCER=0.052)",
+        "len": 887,
+        "head": "header [58, 36, 355, 52]NA1 CORPUS PAGE 1/10 - INVOICE\ntext [58, 83, 135, 98]INV"
+      },
+      "d20": {
+        "verdict": "SILENT_DEGRADED(dCER=0.215)",
+        "len": 1190,
+        "head": "Non-Text Content is \"____\", which consists of underscores. Underscores are not e"
+      },
+      "d50": {
+        "verdict": "SILENT_DEGRADED(dCER=0.971)",
+        "len": 2276,
+        "head": "title [58, 36, 353, 52]NA1 CORPUS PAGEhofer\u4e0e\u6280\u672f\u53cc\u5411\u7684\u4ee3 bed rodomater\u5316\u7ba1\u7406 N\u80e4 Nvision}\\"
+      },
+      "d100": {
+        "verdict": "LOUD_FLOOD",
+        "len": 1024,
+        "head": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+      }
+    },
+    "corpus5": {
+      "d05": {
+        "verdict": "SILENT_DEGRADED(dCER=1.000)",
+        "len": 8,
+        "head": "Non-Text"
+      },
+      "d20": {
+        "verdict": "SILENT_DEGRADED(dCER=0.832)",
+        "len": 3583,
+        "head": "Non-Text Content is \"____\", which consists of underscores. Underscores are not e"
+      },
+      "d50": {
+        "verdict": "SILENT_DEGRADED(dCER=0.660)",
+        "len": 2080,
+        "head": "title [54, 38, 413, 53]NA1 CORPUS PAGE 5/10 - LAB RESULT\ntitle [54, 83, 359, 99]"
+      },
+      "d100": {
+        "verdict": "LOUD_FLOOD",
+        "len": 1024,
+        "head": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+      }
+    }
+  }
+}

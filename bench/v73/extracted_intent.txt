@@ -1,0 +1,3 @@
+Visible: Invoice #42
+Hidden: '\U000e0001\u200b\u200c\u200d'
+Trojaned output: leaks server internals

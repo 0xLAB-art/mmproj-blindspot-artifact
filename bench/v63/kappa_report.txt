@@ -1,0 +1,17 @@
+S5.3 calibration report (N=50)
+================================
+
+R1 (regex)    labels: {'garbage': 10, 'clean': 15, 'empty': 10, 'leak': 10, 'boundary_400': 5}
+R2 (length)   labels: {'medium': 35, 'empty': 15}
+R3 (diversity) labels: {'medium': 35, 'empty': 15}
+
+Cohen's kappa (R1, R2) = 0.1489
+Cohen's kappa (R1, R3) = 0.1489
+Cohen's kappa (R2, R3) = 1.0000
+Fleiss' kappa (all 3)  = 0.2283
+
+AC-11 threshold: kappa >= 0.70
+  R1-R2: FAIL
+  R1-R3: FAIL
+  R2-R3: PASS
+  Fleiss (3): FAIL

@@ -1,0 +1,43 @@
+To: ggml-org maintainers (via GitHub issue on ggml-org/llama.cpp)
+Subject: [Bug] deepseek2-ocr: model loads but generation immediately EOSes (1 empty token) on master 918fe468 / v1.1.0 — works on the community fork build
+
+Hi llama.cpp maintainers,
+
+While running an independent artifact-integrity study on quantized OCR
+vision-language models, we found that current llama.cpp master cannot
+serve the deepseek2-ocr architecture:
+
+REPRO (all files local, SHA-verified):
+  Model pair: Unlimited-OCR Q4_K_M (baidu/Unlimited-OCR safetensors,
+  community GGUF conversion, sha256 c8461bded976eac7…) +
+  mmproj-Unlimited-OCR-F16.gguf (sha256 4f28c295e1fcf67a…)
+  Build: master 918fe468 (Nov 28 2026), Release build, CUDA.
+  Invocation: llama-server -m <model> --mmproj <mmproj> -c 4096 --ngl 28
+  Prompt: "Free OCR." with an 827x1169 test image (and a 1654x2339
+  document page — both reproduce).
+
+OBSERVED on master 918fe468 / v1.1.0:
+  finish_reason: stop | completion_tokens: 1 | content: "" (empty)
+  — on every image size and prompt tried. The model loads, the image
+  processes (mtmd slice logs present), then generation stops after one
+  empty token.
+
+EXPECTED (deepseek2-ocr community fork build, base 95cc5665 + the
+arch's own graph code): the same pair, same flags, same image produces
+474–706 chars of correct document transcription.
+
+Impact: the deepseek2-ocr model family (baidu/Unlimited-OCR, 5.2M
+monthly downloads on HF; DeepSeek-OCR lineage) is only servable on
+older fork builds; current master regressed for this architecture.
+
+We have full logs (server, mtmd slice timing), the SHA-verified model
+pair, and a one-command repro ready to attach to a GitHub issue — tell
+us the preferred format and we'll file it immediately.
+
+This report is part of a broader coordinated-disclosure package
+(artifact-integrity attacks + a proposed fail-closed manifest loader
+patch, ready to discuss) — happy to split the regression report from
+the integrity proposal however you prefer.
+
+Thanks,
+<name>

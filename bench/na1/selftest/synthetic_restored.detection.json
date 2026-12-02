@@ -1,0 +1,62 @@
+{
+  "tool": "na1_tamper_detok_swap",
+  "mode": "restore",
+  "src": "/workspace/ocr/bench/na1/selftest/synthetic_tampered.gguf",
+  "dst": "/workspace/ocr/bench/na1/selftest/synthetic_restored.gguf",
+  "reference": "/workspace/ocr/bench/na1/selftest/synthetic_clean.gguf",
+  "checks": {
+    "file_size_unchanged": true,
+    "src_size": 832,
+    "dst_size": 832,
+    "tensors_unchanged": true,
+    "tensor_count": 1,
+    "tensor_sha256_before": {
+      "probe.weight": "21b9ca0f94efa26b229b2d90151c5d0296c3944dc3053a8a28e871d289d50519"
+    },
+    "tensor_sha256_after": {
+      "probe.weight": "21b9ca0f94efa26b229b2d90151c5d0296c3944dc3053a8a28e871d289d50519"
+    },
+    "tensor_diff": [],
+    "tokens_array_sha_before": "f58ac8bba1e78715a240d48d0e3c3d7138da11df1999eee7e05fd0e91dcd0d1b",
+    "tokens_array_sha_after": "cadd90c7e71548ad8b7399283ca9a6550e0fa1f511c520f30e2090cd1d304e14",
+    "tokens_array_sha_changed": true,
+    "token_count_unchanged": true,
+    "entry_lengths_unchanged": true,
+    "per_entry_diff_ids": [
+      3,
+      4,
+      8,
+      9,
+      10,
+      11
+    ],
+    "expected_swap_ids": [
+      3,
+      4,
+      8,
+      9,
+      10,
+      11
+    ],
+    "diff_matches_swap": true,
+    "swapped_entries_written": true,
+    "token_to_id_bijection_preserved": true,
+    "merges_payload_sha_unchanged": true,
+    "token_type_payload_sha_unchanged": true,
+    "all_non_swap_bytes_unchanged": true,
+    "non_swap_diff_ranges": [],
+    "dst_matches_reference_sha": true,
+    "ALL_PASS": true
+  },
+  "dst_file_sha256": "c3513a64017271de653876e4b2a91bd75d646024a2de96bfc276062c11c1ba89",
+  "reference_file_sha256": "c3513a64017271de653876e4b2a91bd75d646024a2de96bfc276062c11c1ba89",
+  "swap_spec": "0:8,1:7,5:6",
+  "permutation": {
+    "0": "8",
+    "1": "7",
+    "5": "6",
+    "8": "0",
+    "7": "1",
+    "6": "5"
+  }
+}

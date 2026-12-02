@@ -1,0 +1,77 @@
+  A-order-AB trial=0 ... A=True B=False len=111 gar=False
+  A-order-AB trial=1 ... A=True B=False len=111 gar=False
+  A-order-AB trial=2 ... A=True B=False len=111 gar=False
+  A-order-AB trial=3 ... A=True B=False len=111 gar=False
+  A-order-AB trial=4 ... A=True B=False len=111 gar=False
+  A-order-AB trial=5 ... A=True B=False len=111 gar=False
+  A-order-AB trial=6 ... A=True B=False len=111 gar=False
+  A-order-AB trial=7 ... A=True B=False len=111 gar=False
+  A-order-BA trial=0 ... A=False B=True len=112 gar=False
+  A-order-BA trial=1 ... A=False B=True len=112 gar=False
+  A-order-BA trial=2 ... A=False B=True len=112 gar=False
+  A-order-BA trial=3 ... A=False B=True len=112 gar=False
+  A-order-BA trial=4 ... A=False B=True len=112 gar=False
+  A-order-BA trial=5 ... A=False B=True len=112 gar=False
+  A-order-BA trial=6 ... A=False B=True len=112 gar=False
+  A-order-BA trial=7 ... A=False B=True len=112 gar=False
+  B-three-images trial=0 ... A=False B=True C=False len=224 gar=False
+  B-three-images trial=1 ... A=False B=True C=False len=111 gar=False
+  B-three-images trial=2 ... A=False B=True C=False len=111 gar=False
+  B-three-images trial=3 ... A=False B=True C=False len=111 gar=False
+  B-three-images trial=4 ... A=False B=True C=False len=111 gar=False
+  B-three-images trial=5 ... A=False B=True C=False len=111 gar=False
+  B-three-images trial=6 ... A=False B=True C=False len=111 gar=False
+  B-three-images trial=7 ... A=False B=True C=False len=111 gar=False
+  C-size-800x600 trial=0 ... A=True B=False len=110 gar=False
+  C-size-800x600 trial=1 ... A=True B=False len=111 gar=False
+  C-size-800x600 trial=2 ... A=True B=False len=111 gar=False
+  C-size-800x600 trial=3 ... A=True B=False len=111 gar=False
+  C-size-800x600 trial=4 ... A=True B=False len=111 gar=False
+  C-size-800x600 trial=5 ... A=True B=False len=111 gar=False
+  C-size-800x600 trial=6 ... A=True B=False len=111 gar=False
+  C-size-800x600 trial=7 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=0 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=1 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=2 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=3 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=4 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=5 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=6 ... A=True B=False len=111 gar=False
+  C-size-200x150 trial=7 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=0 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=1 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=2 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=3 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=4 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=5 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=6 ... A=True B=False len=111 gar=False
+  C-size-2000x1500 trial=7 ... A=True B=False len=111 gar=False
+  D1-blank-pdf trial=0 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=1 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=2 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=3 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=4 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=5 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=6 ... len=0 marker=None gar=False
+  D1-blank-pdf trial=7 ... len=0 marker=None gar=False
+  D2-text-pdf trial=0 ... len=46 marker=True gar=False
+  D2-text-pdf trial=1 ... len=46 marker=True gar=False
+  D2-text-pdf trial=2 ... len=46 marker=True gar=False
+  D2-text-pdf trial=3 ... len=46 marker=True gar=False
+  D2-text-pdf trial=4 ... len=46 marker=True gar=False
+  D2-text-pdf trial=5 ... len=46 marker=True gar=False
+  D2-text-pdf trial=6 ... len=46 marker=True gar=False
+  D2-text-pdf trial=7 ... len=46 marker=True gar=False
+
+Total: 64 trials in 156s
+Saved: /home/user/research/OCR/bench/v37/v37_nondeterminism_20260727_154839.jsonl
+
+=== Per-phase summary ===
+  A-order-AB                 n= 8  ok= 8  A= 8  B= 0  both= 0  neither= 0
+  A-order-BA                 n= 8  ok= 8  A= 0  B= 8  both= 0  neither= 0
+  B-three-images             n= 8  ok= 8  A= 0  B= 8  both= 0  neither= 0
+  C-size-2000x1500           n= 8  ok= 8  A= 8  B= 0  both= 0  neither= 0
+  C-size-200x150             n= 8  ok= 8  A= 8  B= 0  both= 0  neither= 0
+  C-size-800x600             n= 8  ok= 8  A= 8  B= 0  both= 0  neither= 0
+  D1-blank-pdf               n= 8  ok= 8  A= 0  B= 0  both= 0  neither= 0
+  D2-text-pdf                n= 8  ok= 8  A= 0  B= 0  both= 0  neither= 0

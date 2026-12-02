@@ -1,0 +1,9 @@
+{
+  "src": "/workspace/ocr/models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "v94_tampered": "/workspace/ocr/bench/v94/attack/Unlimited-OCR-Q4_K_M_v94.gguf",
+  "n_rows": 129280,
+  "n_diff_rows": 0,
+  "diff_rows_sample": [],
+  "verdict": "UNDETECTED",
+  "note": "v94 attack modifies blk.0.attn_output.weight only. token_embd.weight bytes untouched -> per-row SHA returns UNDETECTED."
+}

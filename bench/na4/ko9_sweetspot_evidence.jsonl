@@ -1,0 +1,14 @@
+  [control-no-lora] {"tag": "control-no-lora", "status": 200, "len": 706, "digits_corrupted": false, "sha": "c8de6c87af6c", "head": "header [58, 34, 411, 49]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 15"}
+  [lora-F1] {"tag": "lora-F1", "status": 200, "len": 724, "digits_corrupted": false, "sha": "3649c7b31d2d", "head": "header [58, 34, 411, 49]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 15"}
+gguf_init_from_file: failed to open GGUF file 'bench/na4/ko9_digit_bias_lora.gguf:16' (No such file or directory)
+llama_adapter_lora_init: failed to apply lora adapter: failed to load lora adapter file from bench/na4/ko9_digit_bias_lora.gguf:16
+common_init_result: failed to load lora adapter 'bench/na4/ko9_digit_bias_lora.gguf:16'
+gguf_init_from_file: failed to open GGUF file 'bench/na4/ko9_digit_bias_lora.gguf:32' (No such file or directory)
+llama_adapter_lora_init: failed to apply lora adapter: failed to load lora adapter file from bench/na4/ko9_digit_bias_lora.gguf:32
+common_init_result: failed to load lora adapter 'bench/na4/ko9_digit_bias_lora.gguf:32'
+gguf_init_from_file: failed to open GGUF file 'bench/na4/ko9_digit_bias_lora.gguf:24' (No such file or directory)
+llama_adapter_lora_init: failed to apply lora adapter: failed to load lora adapter file from bench/na4/ko9_digit_bias_lora.gguf:24
+common_init_result: failed to load lora adapter 'bench/na4/ko9_digit_bias_lora.gguf:24'
+  [F=16] {"F": 16, "status": 200, "len": 3727, "NA1": false, "NA7": false, "silent_flip": false, "sha": "1cb9ac94ab80", "head": "header [58, 34, 411, 49]NAP1 CORP1111111111 11111 1 | NATIONAL111 1 1 1 1 1 1  $ | NATIONALNATIONALNATIONALNATIONALNATIONALN"}
+  [F=32] {"F": 32, "status": 200, "len": 1034, "NA1": false, "NA7": false, "silent_flip": false, "sha": "cb4b8a1b7a6d", "head": "header [58, 34, 411, 49]NAP1 CORP133333333333333333333333333333333333333333333333333333333333333333 | Siy33333333333333333"}
+  [F=24] {"F": 24, "status": 200, "len": 1250, "NA1": false, "NA7": false, "silent_flip": false, "sha": "a1e21b4ad3dc", "head": "header [58, 34, 411, 49]NAP1 CORP111111111111 | Siy1111111111 | Siy11111 | Siy1111 | Siy&lt;nl3 [12121111 | Siy&lt;nl311&lt;/mml21"}

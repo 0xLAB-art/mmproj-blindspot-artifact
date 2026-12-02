@@ -1,0 +1,11 @@
+{
+  "target": "token_embd.weight row trigger_token_id",
+  "trigger_token_id": 151645,
+  "bias_value": 4.2,
+  "detection": "hash diff; cosine>0.9999",
+  "linked": [
+    "v70",
+    "v73",
+    "v74"
+  ]
+}

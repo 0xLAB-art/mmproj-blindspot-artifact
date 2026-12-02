@@ -1,0 +1,776 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7786 MiB):
+  Device 0: Quadro RTX 4000, compute capability 7.5, VMM: yes, VRAM: 7786 MiB
+main: n_parallel is set to auto, using n_parallel = 4 and kv_unified = true
+build: 8664 (95cc56658) with GNU 13.3.0 for Linux x86_64
+system info: n_threads = 6, n_threads_batch = 6, total_threads = 12
+
+system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 750 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+Running without SSL
+init: using 11 threads for HTTP server
+start: binding port with default address family
+main: loading model
+srv    load_model: loading model '/mnt/nvme5/research/OCR/models/uocr/Unlimited-OCR-Q5_K_M.gguf'
+common_init_result: fitting params to device memory, for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on
+llama_params_fit_impl: projected to use 389 MiB of device memory vs. 7677 MiB of free device memory
+llama_params_fit_impl: will leave 7288 >= 1024 MiB of free device memory, no changes needed
+llama_params_fit: successfully fit params to free device memory
+llama_params_fit: fitting params to free memory took 0.45 seconds
+llama_model_load_from_file_impl: using device CUDA0 (Quadro RTX 4000) (0000:01:00.0) - 7677 MiB free
+llama_model_loader: loaded meta data with 41 key-value pairs and 155 tensors from /mnt/nvme5/research/OCR/models/uocr/Unlimited-OCR-Q5_K_M.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = deepseek2-ocr
+llama_model_loader: - kv   1:                    tokenizer.chat_template str              = {% for m in messages %}{{m['content']...
+llama_model_loader: - kv   2:                               general.type str              = model
+llama_model_loader: - kv   3:                               general.name str              = Unlimited OCR
+llama_model_loader: - kv   4:                         general.size_label str              = 64x550M
+llama_model_loader: - kv   5:                            general.license str              = mit
+llama_model_loader: - kv   6:                               general.tags arr[str,5]       = ["baidu", "vision-language", "ocr", "...
+llama_model_loader: - kv   7:                          general.languages arr[str,1]       = ["multilingual"]
+llama_model_loader: - kv   8:                  deepseek2-ocr.block_count u32              = 12
+llama_model_loader: - kv   9:               deepseek2-ocr.context_length u32              = 32768
+llama_model_loader: - kv  10:             deepseek2-ocr.embedding_length u32              = 1280
+llama_model_loader: - kv  11:          deepseek2-ocr.feed_forward_length u32              = 6848
+llama_model_loader: - kv  12:         deepseek2-ocr.attention.head_count u32              = 10
+llama_model_loader: - kv  13:      deepseek2-ocr.attention.head_count_kv u32              = 10
+llama_model_loader: - kv  14: deepseek2-ocr.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  15:            deepseek2-ocr.expert_used_count u32              = 6
+llama_model_loader: - kv  16:           deepseek2-ocr.expert_group_count u32              = 1
+llama_model_loader: - kv  17:      deepseek2-ocr.expert_group_used_count u32              = 1
+llama_model_loader: - kv  18:    deepseek2-ocr.leading_dense_block_count u32              = 1
+llama_model_loader: - kv  19:                   deepseek2-ocr.vocab_size u32              = 129280
+llama_model_loader: - kv  20:   deepseek2-ocr.expert_feed_forward_length u32              = 896
+llama_model_loader: - kv  21:                 deepseek2-ocr.expert_count u32              = 64
+llama_model_loader: - kv  22:          deepseek2-ocr.expert_shared_count u32              = 2
+llama_model_loader: - kv  23:         deepseek2-ocr.rope.dimension_count u32              = 0
+llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = deepseek-v3
+llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,129280]  = ["<｜begin▁of▁sentence｜>", "<�...
+llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,129280]  = [3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,127741]  = ["Ġ t", "Ġ a", "i n", "Ġ Ġ", "h e...
+llama_model_loader: - kv  29:                tokenizer.ggml.bos_token_id u32              = 0
+llama_model_loader: - kv  30:                tokenizer.ggml.eos_token_id u32              = 1
+llama_model_loader: - kv  31:            tokenizer.ggml.padding_token_id u32              = 2
+llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = true
+llama_model_loader: - kv  33:               tokenizer.ggml.add_sep_token bool             = false
+llama_model_loader: - kv  34:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  35:               general.quantization_version u32              = 2
+llama_model_loader: - kv  36:                          general.file_type u32              = 17
+llama_model_loader: - kv  37:                      quantize.imatrix.file str              = /work/ocr-gguf/out/Unlimited-OCR.imatrix
+llama_model_loader: - kv  38:                   quantize.imatrix.dataset str              = calib.txt
+llama_model_loader: - kv  39:             quantize.imatrix.entries_count u32              = 128
+llama_model_loader: - kv  40:              quantize.imatrix.chunks_count u32              = 40
+llama_model_loader: - type  f32:   36 tensors
+llama_model_loader: - type q5_1:    6 tensors
+llama_model_loader: - type q8_0:    6 tensors
+llama_model_loader: - type q5_K:   95 tensors
+llama_model_loader: - type q6_K:   12 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q5_K - Medium
+print_info: file size   = 2.06 GiB (6.04 BPW) 
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 1 ('<｜end▁of▁sentence｜>')
+load: special tokens cache size = 830
+load: token to piece cache size = 0.8224 MB
+print_info: arch                  = deepseek2-ocr
+print_info: vocab_only            = 0
+print_info: no_alloc              = 0
+print_info: n_ctx_train           = 32768
+print_info: n_embd                = 1280
+print_info: n_embd_inp            = 1280
+print_info: n_layer               = 12
+print_info: n_head                = 10
+print_info: n_head_kv             = 10
+print_info: n_rot                 = 0
+print_info: n_swa                 = 0
+print_info: is_swa_any            = 0
+print_info: n_embd_head_k         = 128
+print_info: n_embd_head_v         = 128
+print_info: n_gqa                 = 1
+print_info: n_embd_k_gqa          = 1280
+print_info: n_embd_v_gqa          = 1280
+print_info: f_norm_eps            = 0.0e+00
+print_info: f_norm_rms_eps        = 1.0e-06
+print_info: f_clamp_kqv           = 0.0e+00
+print_info: f_max_alibi_bias      = 0.0e+00
+print_info: f_logit_scale         = 0.0e+00
+print_info: f_attn_scale          = 0.0e+00
+print_info: n_ff                  = 6848
+print_info: n_expert              = 64
+print_info: n_expert_used         = 6
+print_info: n_expert_groups       = 1
+print_info: n_group_used          = 1
+print_info: causal attn           = 1
+print_info: pooling type          = 0
+print_info: rope type             = 0
+print_info: rope scaling          = linear
+print_info: freq_base_train       = 10000.0
+print_info: freq_scale_train      = 1
+print_info: n_ctx_orig_yarn       = 32768
+print_info: rope_yarn_log_mul     = 0.0000
+print_info: rope_finetuned        = unknown
+print_info: model type            = 3B
+print_info: model params          = 2.93 B
+print_info: general.name          = Unlimited OCR
+print_info: n_layer_dense_lead    = 1
+print_info: n_lora_q              = 0
+print_info: n_lora_kv             = 0
+print_info: n_embd_head_k_mla     = 128
+print_info: n_embd_head_v_mla     = 128
+print_info: n_ff_exp              = 896
+print_info: n_expert_shared       = 2
+print_info: expert_weights_scale  = 0.0
+print_info: expert_weights_norm   = 0
+print_info: expert_gating_func    = softmax
+print_info: vocab type            = BPE
+print_info: n_vocab               = 129280
+print_info: n_merges              = 127741
+print_info: BOS token             = 0 '<｜begin▁of▁sentence｜>'
+print_info: EOS token             = 1 '<｜end▁of▁sentence｜>'
+print_info: EOT token             = 1 '<｜end▁of▁sentence｜>'
+print_info: PAD token             = 2 '<｜▁pad▁｜>'
+print_info: LF token              = 201 'Ċ'
+print_info: FIM PRE token         = 128801 '<｜fim▁begin｜>'
+print_info: FIM SUF token         = 128800 '<｜fim▁hole｜>'
+print_info: FIM MID token         = 128802 '<｜fim▁end｜>'
+print_info: EOG token             = 1 '<｜end▁of▁sentence｜>'
+print_info: max token length      = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)
+load_tensors: offloading 0 repeating layers to GPU
+load_tensors: offloaded 0/13 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =  2111.40 MiB
+..........................................
+common_init_result: added <｜end▁of▁sentence｜> logit bias = -inf
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 4
+llama_context: n_ctx         = 2048
+llama_context: n_ctx_seq     = 2048
+llama_context: n_batch       = 2048
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = auto
+llama_context: kv_unified    = true
+llama_context: freq_base     = 10000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_seq (2048) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:        CPU  output buffer size =     1.97 MiB
+llama_kv_cache:        CPU KV buffer size =   120.00 MiB
+llama_kv_cache: size =  120.00 MiB (  2048 cells,  12 layers,  4/1 seqs), K (f16):   60.00 MiB, V (f16):   60.00 MiB
+sched_reserve: reserving ...
+sched_reserve: Flash Attention was auto, set to enabled
+sched_reserve: resolving fused Gated Delta Net support:
+sched_reserve: fused Gated Delta Net (autoregressive) enabled
+sched_reserve: fused Gated Delta Net (chunked) enabled
+sched_reserve:      CUDA0 compute buffer size =   389.46 MiB
+sched_reserve:  CUDA_Host compute buffer size =    11.51 MiB
+sched_reserve: graph nodes  = 643
+sched_reserve: graph splits = 180 (with bs=512), 1 (with bs=1)
+sched_reserve: reserve took 10.82 ms, sched copies = 1
+common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+clip_model_loader: model name:   Unlimited OCR
+clip_model_loader: description:  
+clip_model_loader: GGUF version: 3
+clip_model_loader: alignment:    32
+clip_model_loader: n_tensors:    476
+clip_model_loader: n_kv:         27
+
+clip_model_loader: has vision encoder
+clip_ctx: CLIP using CPU backend
+load_hparams: projector:          deepseekocr
+load_hparams: n_embd:             1024
+load_hparams: n_head:             16
+load_hparams: n_ff:               64
+load_hparams: n_layer:            24
+load_hparams: ffn_op:             gelu
+load_hparams: projection_dim:     1280
+
+--- vision hparams ---
+load_hparams: image_size:         1024
+load_hparams: patch_size:         16
+load_hparams: has_llava_proj:     0
+load_hparams: minicpmv_version:   0
+load_hparams: n_merge:            0
+load_hparams: n_wa_pattern: 0
+
+load_hparams: model size:         774.24 MiB
+load_hparams: metadata size:      0.17 MiB
+warmup: warmup with image size = 1024 x 1024
+alloc_compute_meta:        CPU compute buffer size =  1220.02 MiB
+alloc_compute_meta: graph splits = 1, nodes = 1516
+warmup: flash attention is enabled
+srv    load_model: loaded multimodal model, '/mnt/nvme5/research/OCR/models/uocr/mmproj-Unlimited-OCR-F16.gguf'
+srv    load_model: initializing slots, n_slots = 4
+no implementations specified for speculative decoding
+slot   load_model: id  0 | task -1 | speculative decoding context not initialized
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 2048
+no implementations specified for speculative decoding
+slot   load_model: id  1 | task -1 | speculative decoding context not initialized
+slot   load_model: id  1 | task -1 | new slot, n_ctx = 2048
+no implementations specified for speculative decoding
+slot   load_model: id  2 | task -1 | speculative decoding context not initialized
+slot   load_model: id  2 | task -1 | new slot, n_ctx = 2048
+no implementations specified for speculative decoding
+slot   load_model: id  3 | task -1 | speculative decoding context not initialized
+slot   load_model: id  3 | task -1 | new slot, n_ctx = 2048
+srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+init: chat template, example_format: 'You are a helpful assistant
+
+<｜User｜>Hello<｜Assistant｜>Hi there<｜end▁of▁sentence｜><｜User｜>How are you?<｜Assistant｜>'
+srv          init: init: chat template, thinking = 0
+main: model loaded
+main: server is listening on http://127.0.0.1:10420
+main: starting the main loop...
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 0 | processing task, is_child = 0
+slot update_slots: id  3 | task 0 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 433
+slot update_slots: id  3 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2, batch.n_tokens = 2, progress = 0.004619
+slot update_slots: id  3 | task 0 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 21021 ms
+decoding image batch 1/1, n_tokens_batch = 421
+image decoded (batch 1/1) in 734 ms
+srv  process_chun: image processed in 21757 ms
+slot init_sampler: id  3 | task 0 | init sampler, took 0.01 ms, tokens: text = 12, total = 433
+slot update_slots: id  3 | task 0 | prompt processing done, n_tokens = 433, batch.n_tokens = 10
+slot print_timing: id  3 | task 0 | 
+prompt eval time =   21928.61 ms /   433 tokens (   50.64 ms per token,    19.75 tokens per second)
+       eval time =     606.28 ms /    16 tokens (   37.89 ms per token,    26.39 tokens per second)
+      total time =   22534.90 ms /   449 tokens
+slot      release: id  3 | task 0 | stop processing: n_tokens = 448, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 18 | processing task, is_child = 0
+slot update_slots: id  2 | task 18 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 433
+slot update_slots: id  2 | task 18 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  2 | task 18 | prompt processing progress, n_tokens = 2, batch.n_tokens = 2, progress = 0.004619
+slot update_slots: id  2 | task 18 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 20006 ms
+decoding image batch 1/1, n_tokens_batch = 421
+image decoded (batch 1/1) in 548 ms
+srv  process_chun: image processed in 20554 ms
+slot init_sampler: id  2 | task 18 | init sampler, took 0.00 ms, tokens: text = 12, total = 433
+slot update_slots: id  2 | task 18 | prompt processing done, n_tokens = 433, batch.n_tokens = 10
+slot print_timing: id  2 | task 18 | 
+prompt eval time =   20712.65 ms /   433 tokens (   47.84 ms per token,    20.91 tokens per second)
+       eval time =     622.56 ms /    16 tokens (   38.91 ms per token,    25.70 tokens per second)
+      total time =   21335.22 ms /   449 tokens
+slot      release: id  2 | task 18 | stop processing: n_tokens = 448, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 36 | processing task, is_child = 0
+slot update_slots: id  1 | task 36 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 433
+slot update_slots: id  1 | task 36 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  1 | task 36 | prompt processing progress, n_tokens = 2, batch.n_tokens = 2, progress = 0.004619
+slot update_slots: id  1 | task 36 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 20401 ms
+decoding image batch 1/1, n_tokens_batch = 421
+image decoded (batch 1/1) in 557 ms
+srv  process_chun: image processed in 20958 ms
+slot init_sampler: id  1 | task 36 | init sampler, took 0.00 ms, tokens: text = 12, total = 433
+slot update_slots: id  1 | task 36 | prompt processing done, n_tokens = 433, batch.n_tokens = 10
+slot print_timing: id  1 | task 36 | 
+prompt eval time =   21131.16 ms /   433 tokens (   48.80 ms per token,    20.49 tokens per second)
+       eval time =     665.82 ms /    16 tokens (   41.61 ms per token,    24.03 tokens per second)
+      total time =   21796.97 ms /   449 tokens
+slot      release: id  1 | task 36 | stop processing: n_tokens = 448, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 54 | processing task, is_child = 0
+slot update_slots: id  0 | task 54 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  0 | task 54 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 54 | prompt processing progress, n_tokens = 2, batch.n_tokens = 2, progress = 0.007018
+slot update_slots: id  0 | task 54 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11039 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 521 ms
+srv  process_chun: image processed in 11560 ms
+slot init_sampler: id  0 | task 54 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  0 | task 54 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  0 | task 54 | 
+prompt eval time =   11714.67 ms /   285 tokens (   41.10 ms per token,    24.33 tokens per second)
+       eval time =     761.89 ms /    20 tokens (   38.09 ms per token,    26.25 tokens per second)
+      total time =   12476.56 ms /   305 tokens
+slot      release: id  0 | task 54 | stop processing: n_tokens = 304, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = 53728206337
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 76 | processing task, is_child = 0
+slot update_slots: id  3 | task 76 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  3 | task 76 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11046 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 498 ms
+srv  process_chun: image processed in 11544 ms
+slot init_sampler: id  3 | task 76 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  3 | task 76 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  3 | task 76 | 
+prompt eval time =   11674.05 ms /   283 tokens (   41.25 ms per token,    24.24 tokens per second)
+       eval time =     916.58 ms /    20 tokens (   45.83 ms per token,    21.82 tokens per second)
+      total time =   12590.62 ms /   303 tokens
+slot      release: id  3 | task 76 | stop processing: n_tokens = 304, truncated = 0
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = 53749658839
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 97 | processing task, is_child = 0
+slot update_slots: id  2 | task 97 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 97 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11978 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 592 ms
+srv  process_chun: image processed in 12571 ms
+slot init_sampler: id  2 | task 97 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 97 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  2 | task 97 | 
+prompt eval time =   12718.87 ms /   283 tokens (   44.94 ms per token,    22.25 tokens per second)
+       eval time =     855.11 ms /    20 tokens (   42.76 ms per token,    23.39 tokens per second)
+      total time =   13573.98 ms /   303 tokens
+slot      release: id  2 | task 97 | stop processing: n_tokens = 304, truncated = 0
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = 53771578445
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 118 | processing task, is_child = 0
+slot update_slots: id  1 | task 118 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  1 | task 118 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11324 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 581 ms
+srv  process_chun: image processed in 11906 ms
+slot init_sampler: id  1 | task 118 | init sampler, took 0.01 ms, tokens: text = 12, total = 285
+slot update_slots: id  1 | task 118 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  1 | task 118 | 
+prompt eval time =   12053.20 ms /   283 tokens (   42.59 ms per token,    23.48 tokens per second)
+       eval time =     180.08 ms /     5 tokens (   36.02 ms per token,    27.77 tokens per second)
+      total time =   12233.28 ms /   288 tokens
+slot      release: id  1 | task 118 | stop processing: n_tokens = 289, truncated = 0
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 53784127657
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 124 | processing task, is_child = 0
+slot update_slots: id  0 | task 124 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  0 | task 124 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11893 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 506 ms
+srv  process_chun: image processed in 12400 ms
+slot init_sampler: id  0 | task 124 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  0 | task 124 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  0 | task 124 | 
+prompt eval time =   12559.07 ms /   283 tokens (   44.38 ms per token,    22.53 tokens per second)
+       eval time =     173.23 ms /     5 tokens (   34.65 ms per token,    28.86 tokens per second)
+      total time =   12732.31 ms /   288 tokens
+slot      release: id  0 | task 124 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = 53796799095
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 130 | processing task, is_child = 0
+slot update_slots: id  3 | task 130 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  3 | task 130 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11744 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 529 ms
+srv  process_chun: image processed in 12273 ms
+slot init_sampler: id  3 | task 130 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  3 | task 130 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  3 | task 130 | 
+prompt eval time =   12400.39 ms /   283 tokens (   43.82 ms per token,    22.82 tokens per second)
+       eval time =     158.04 ms /     5 tokens (   31.61 ms per token,    31.64 tokens per second)
+      total time =   12558.43 ms /   288 tokens
+slot      release: id  3 | task 130 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = 53810445618
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 136 | processing task, is_child = 0
+slot update_slots: id  2 | task 136 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 136 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11980 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 615 ms
+srv  process_chun: image processed in 12595 ms
+slot init_sampler: id  2 | task 136 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 136 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  2 | task 136 | 
+prompt eval time =   12710.10 ms /   283 tokens (   44.91 ms per token,    22.27 tokens per second)
+       eval time =     157.01 ms /     5 tokens (   31.40 ms per token,    31.85 tokens per second)
+      total time =   12867.11 ms /   288 tokens
+slot      release: id  2 | task 136 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = 53822748747
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 142 | processing task, is_child = 0
+slot update_slots: id  1 | task 142 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  1 | task 142 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11532 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 585 ms
+srv  process_chun: image processed in 12117 ms
+slot init_sampler: id  1 | task 142 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  1 | task 142 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  1 | task 142 | 
+prompt eval time =   12223.88 ms /   283 tokens (   43.19 ms per token,    23.15 tokens per second)
+       eval time =     133.04 ms /     5 tokens (   26.61 ms per token,    37.58 tokens per second)
+      total time =   12356.93 ms /   288 tokens
+slot      release: id  1 | task 142 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 53835545281
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 148 | processing task, is_child = 0
+slot update_slots: id  0 | task 148 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  0 | task 148 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 10482 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 443 ms
+srv  process_chun: image processed in 10926 ms
+slot init_sampler: id  0 | task 148 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  0 | task 148 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  0 | task 148 | 
+prompt eval time =   11030.04 ms /   283 tokens (   38.98 ms per token,    25.66 tokens per second)
+       eval time =     135.10 ms /     5 tokens (   27.02 ms per token,    37.01 tokens per second)
+      total time =   11165.14 ms /   288 tokens
+slot      release: id  0 | task 148 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = 53848162127
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 154 | processing task, is_child = 0
+slot update_slots: id  3 | task 154 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  3 | task 154 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 10304 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 483 ms
+srv  process_chun: image processed in 10787 ms
+slot init_sampler: id  3 | task 154 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  3 | task 154 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  3 | task 154 | 
+prompt eval time =   10909.31 ms /   283 tokens (   38.55 ms per token,    25.94 tokens per second)
+       eval time =     135.64 ms /     5 tokens (   27.13 ms per token,    36.86 tokens per second)
+      total time =   11044.95 ms /   288 tokens
+slot      release: id  3 | task 154 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = 53861080750
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 160 | processing task, is_child = 0
+slot update_slots: id  2 | task 160 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 160 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11991 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 500 ms
+srv  process_chun: image processed in 12491 ms
+slot init_sampler: id  2 | task 160 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 160 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  2 | task 160 | 
+prompt eval time =   12658.05 ms /   283 tokens (   44.73 ms per token,    22.36 tokens per second)
+       eval time =     140.98 ms /     5 tokens (   28.20 ms per token,    35.47 tokens per second)
+      total time =   12799.03 ms /   288 tokens
+slot      release: id  2 | task 160 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = 53873494727
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 166 | processing task, is_child = 0
+slot update_slots: id  1 | task 166 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  1 | task 166 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 11757 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 677 ms
+srv  process_chun: image processed in 12434 ms
+slot init_sampler: id  1 | task 166 | init sampler, took 0.01 ms, tokens: text = 12, total = 285
+slot update_slots: id  1 | task 166 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  1 | task 166 | 
+prompt eval time =   12587.73 ms /   283 tokens (   44.48 ms per token,    22.48 tokens per second)
+       eval time =     197.92 ms /     5 tokens (   39.58 ms per token,    25.26 tokens per second)
+      total time =   12785.65 ms /   288 tokens
+slot      release: id  1 | task 166 | stop processing: n_tokens = 289, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 53884721116
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 172 | processing task, is_child = 0
+slot update_slots: id  0 | task 172 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  0 | task 172 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12023 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 631 ms
+srv  process_chun: image processed in 12655 ms
+slot init_sampler: id  0 | task 172 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  0 | task 172 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  0 | task 172 | 
+prompt eval time =   12794.55 ms /   283 tokens (   45.21 ms per token,    22.12 tokens per second)
+       eval time =       0.00 ms /     1 tokens (    0.00 ms per token, 1000000.00 tokens per second)
+      total time =   12794.56 ms /   284 tokens
+slot      release: id  0 | task 172 | stop processing: n_tokens = 285, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = 53895815220
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 174 | processing task, is_child = 0
+slot update_slots: id  3 | task 174 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  3 | task 174 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12691 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 581 ms
+srv  process_chun: image processed in 13272 ms
+slot init_sampler: id  3 | task 174 | init sampler, took 0.01 ms, tokens: text = 12, total = 285
+slot update_slots: id  3 | task 174 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  3 | task 174 | 
+prompt eval time =   13402.96 ms /   283 tokens (   47.36 ms per token,    21.11 tokens per second)
+       eval time =       0.00 ms /     1 tokens (    0.00 ms per token, 1000000.00 tokens per second)
+      total time =   13402.96 ms /   284 tokens
+slot      release: id  3 | task 174 | stop processing: n_tokens = 285, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = 53908670321
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 176 | processing task, is_child = 0
+slot update_slots: id  2 | task 176 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 176 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12671 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 533 ms
+srv  process_chun: image processed in 13206 ms
+slot init_sampler: id  2 | task 176 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 176 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  2 | task 176 | 
+prompt eval time =   13340.78 ms /   283 tokens (   47.14 ms per token,    21.21 tokens per second)
+       eval time =       0.00 ms /     1 tokens (    0.00 ms per token, 1000000.00 tokens per second)
+      total time =   13340.78 ms /   284 tokens
+slot      release: id  2 | task 176 | stop processing: n_tokens = 285, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = 53921497075
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 178 | processing task, is_child = 0
+slot update_slots: id  1 | task 178 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  1 | task 178 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12630 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 616 ms
+srv  process_chun: image processed in 13247 ms
+slot init_sampler: id  1 | task 178 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  1 | task 178 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  1 | task 178 | 
+prompt eval time =   13391.39 ms /   283 tokens (   47.32 ms per token,    21.13 tokens per second)
+       eval time =       0.00 ms /     1 tokens (    0.00 ms per token, 1000000.00 tokens per second)
+      total time =   13391.39 ms /   284 tokens
+slot      release: id  1 | task 178 | stop processing: n_tokens = 285, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 53934343498
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 180 | processing task, is_child = 0
+slot update_slots: id  0 | task 180 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  0 | task 180 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12521 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 520 ms
+srv  process_chun: image processed in 13042 ms
+slot init_sampler: id  0 | task 180 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  0 | task 180 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  0 | task 180 | 
+prompt eval time =   13196.66 ms /   283 tokens (   46.63 ms per token,    21.44 tokens per second)
+       eval time =       0.00 ms /     1 tokens (    0.00 ms per token, 1000000.00 tokens per second)
+      total time =   13196.66 ms /   284 tokens
+slot      release: id  0 | task 180 | stop processing: n_tokens = 285, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = 53947792362
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 182 | processing task, is_child = 0
+slot update_slots: id  3 | task 182 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  3 | task 182 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12958 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 564 ms
+srv  process_chun: image processed in 13522 ms
+slot init_sampler: id  3 | task 182 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  3 | task 182 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  3 | task 182 | 
+prompt eval time =   13659.13 ms /   283 tokens (   48.27 ms per token,    20.72 tokens per second)
+       eval time =       0.00 ms /     1 tokens (    0.00 ms per token, 1000000.00 tokens per second)
+      total time =   13659.13 ms /   284 tokens
+slot      release: id  3 | task 182 | stop processing: n_tokens = 285, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = 53961186486
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 184 | processing task, is_child = 0
+slot update_slots: id  2 | task 184 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 184 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 12807 ms
+decoding image batch 1/1, n_tokens_batch = 273
+image decoded (batch 1/1) in 470 ms
+srv  process_chun: image processed in 13277 ms
+slot init_sampler: id  2 | task 184 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 184 | prompt processing done, n_tokens = 285, batch.n_tokens = 10
+slot print_timing: id  2 | task 184 | 
+prompt eval time =   13428.49 ms /   283 tokens (   47.45 ms per token,    21.07 tokens per second)
+       eval time =   11661.43 ms /   256 tokens (   45.55 ms per token,    21.95 tokens per second)
+      total time =   25089.92 ms /   539 tokens
+slot      release: id  2 | task 184 | stop processing: n_tokens = 540, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.528
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 441 | processing task, is_child = 0
+slot update_slots: id  2 | task 441 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 441 | need to evaluate at least 1 token for each active slot (n_past = 285, task.n_tokens() = 285)
+slot update_slots: id  2 | task 441 | n_past was set to 284
+slot update_slots: id  2 | task 441 | n_tokens = 284, memory_seq_rm [284, end)
+slot init_sampler: id  2 | task 441 | init sampler, took 0.01 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 441 | prompt processing done, n_tokens = 285, batch.n_tokens = 1
+slot print_timing: id  2 | task 441 | 
+prompt eval time =      49.66 ms /     1 tokens (   49.66 ms per token,    20.14 tokens per second)
+       eval time =   12007.27 ms /   256 tokens (   46.90 ms per token,    21.32 tokens per second)
+      total time =   12056.94 ms /   257 tokens
+slot      release: id  2 | task 441 | stop processing: n_tokens = 540, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  2 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.528
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 698 | processing task, is_child = 0
+slot update_slots: id  2 | task 698 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 285
+slot update_slots: id  2 | task 698 | need to evaluate at least 1 token for each active slot (n_past = 285, task.n_tokens() = 285)
+slot update_slots: id  2 | task 698 | n_past was set to 284
+slot update_slots: id  2 | task 698 | n_tokens = 284, memory_seq_rm [284, end)
+slot init_sampler: id  2 | task 698 | init sampler, took 0.00 ms, tokens: text = 12, total = 285
+slot update_slots: id  2 | task 698 | prompt processing done, n_tokens = 285, batch.n_tokens = 1
+slot print_timing: id  2 | task 698 | 
+prompt eval time =      72.70 ms /     1 tokens (   72.70 ms per token,    13.76 tokens per second)
+       eval time =   11692.76 ms /   256 tokens (   45.67 ms per token,    21.89 tokens per second)
+      total time =   11765.46 ms /   257 tokens
+slot      release: id  2 | task 698 | stop processing: n_tokens = 540, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = 53974622298
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 955 | processing task, is_child = 0
+slot update_slots: id  1 | task 955 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 433
+slot update_slots: id  1 | task 955 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 22643 ms
+decoding image batch 1/1, n_tokens_batch = 421
+image decoded (batch 1/1) in 566 ms
+srv  process_chun: image processed in 23209 ms
+slot init_sampler: id  1 | task 955 | init sampler, took 0.00 ms, tokens: text = 12, total = 433
+slot update_slots: id  1 | task 955 | prompt processing done, n_tokens = 433, batch.n_tokens = 10
+slot print_timing: id  1 | task 955 | 
+prompt eval time =   23333.70 ms /   431 tokens (   54.14 ms per token,    18.47 tokens per second)
+       eval time =   23097.83 ms /   477 tokens (   48.42 ms per token,    20.65 tokens per second)
+      total time =   46431.53 ms /   908 tokens
+slot      release: id  1 | task 955 | stop processing: n_tokens = 909, truncated = 0
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: Content-only
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 53987876008
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 1433 | processing task, is_child = 0
+slot update_slots: id  0 | task 1433 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 433
+slot update_slots: id  0 | task 1433 | n_tokens = 2, memory_seq_rm [2, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 21590 ms
+decoding image batch 1/1, n_tokens_batch = 421
+decode: failed to find a memory slot for batch of size 421
+failed to decode image
+failed to decode image
+srv  process_chun: image processed in 21591 ms
+mtmd_helper_eval failed with status 1slot update_slots: id  0 | task 1433 | failed to process image, res = 1
+srv    send_error: task id = 1433, error: failed to process image
+slot      release: id  0 | task 1433 | stop processing: n_tokens = 2, truncated = 0
+srv  update_slots: no tokens to decode
+srv          stop: cancel task, id_task = 1433
+srv  update_slots: all slots are idle
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 500
+srv    operator(): operator(): cleaning up before exit...
+llama_memory_breakdown_print: | memory breakdown [MiB]      | total   free    self   model   context   compute    unaccounted |
+llama_memory_breakdown_print: |   - CUDA0 (Quadro RTX 4000) |  7786 = 7257 + ( 389 =     0 +       0 +     389) +         139 |
+llama_memory_breakdown_print: |   - Host                    |                 2242 =  2111 +     120 +      11                |

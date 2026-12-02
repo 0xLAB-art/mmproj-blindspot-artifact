@@ -1,0 +1,10 @@
+[live] server on :10303
+[seed] /workspace/ocr/bench/v66/_render_v66_clean_p01.png (104923 bytes)
+  [FAIL] short:0  sha=a35214dbe2f1 expected=(none)
+  [FAIL] short:1  sha=8b7148031634 expected=(none)
+  [FAIL] short:2  sha=1ecc00dbe28d expected=(none)
+  [OK] long:0   sha=5921ddd6e085 expected=5921ddd6e085
+[ev] /workspace/ocr/bench/na6/audit_evidence/audit_refcheck_20261129_184256.jsonl
+[verdict] FAIL — 3 diverging probe(s), first diverging: short:0, PROVENANCE MISMATCH
+
+--stderr--

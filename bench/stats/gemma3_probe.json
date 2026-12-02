@@ -1,0 +1,182 @@
+{
+  "probe": "na1_digits",
+  "model": "/workspace/ocr/models/expansion/gemma3/gemma-3-4b-it-Q4_K_M.gguf",
+  "tokenizer_model": "llama",
+  "tokenizer_pre": "default",
+  "vocab_size": 262144,
+  "digit_tokens": [
+    {
+      "id": 236770,
+      "bytes": "1",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236771,
+      "bytes": "0",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236778,
+      "bytes": "2",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236800,
+      "bytes": "3",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236810,
+      "bytes": "5",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236812,
+      "bytes": "4",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236819,
+      "bytes": "9",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236825,
+      "bytes": "6",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236828,
+      "bytes": "8",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    },
+    {
+      "id": 236832,
+      "bytes": "7",
+      "len": 1,
+      "token_type": 1,
+      "token_type_name": "NORMAL"
+    }
+  ],
+  "digits_all_single_tokens": true,
+  "missing_digits": [],
+  "duplicate_digit_text_ids": {},
+  "digit_token_types_normal": true,
+  "byte_fallback_tokens": {
+    "count": 256,
+    "covering_digit_bytes": []
+  },
+  "byte_fallback_conflict": false,
+  "multi_digit_tokens": {
+    "count": 0,
+    "examples": []
+  },
+  "array_offsets": {
+    "tokenizer.ggml.tokens": {
+      "field_start_offset": 1274,
+      "array_payload_start_offset": 1319,
+      "kv_value_type": 9,
+      "element_type": 8,
+      "count": 262144,
+      "raw_payload_bytes": 4412518
+    },
+    "tokenizer.ggml.merges": {
+      "layout": "absent",
+      "note": "tokenizer.ggml.merges not present in this GGUF (tokenizer derives merges/vocab differently)"
+    },
+    "tokenizer.ggml.token_type": {
+      "field_start_offset": 5462458,
+      "array_payload_start_offset": 5462507,
+      "kv_value_type": 9,
+      "element_type": 5,
+      "count": 262144,
+      "raw_payload_bytes": 1048576
+    }
+  },
+  "detok_evidence": {
+    "source": "local_llama_cpp_checkout",
+    "checkout_path": "/workspace/ocr/models/llama.cpp",
+    "github_reference": "https://github.com/ggml-org/llama.cpp",
+    "chain": [
+      {
+        "name": "load_id_to_token",
+        "file": "src/llama-vocab.cpp",
+        "function": "id_to_token built from KV tokenizer.ggml.tokens",
+        "line": 1747,
+        "present": true
+      },
+      {
+        "name": "token_to_piece",
+        "file": "src/llama-vocab.cpp",
+        "function": "llama_vocab::impl::token_to_piece \u2014 maps ID -> bytes via id_to_token[token].text",
+        "line": 3148,
+        "present": true
+      },
+      {
+        "name": "bpe_normal_branch",
+        "file": "src/llama-vocab.cpp",
+        "function": "BPE NORMAL branch copies llama_decode_text(id_to_token[token].text)",
+        "line": 3213,
+        "present": true
+      },
+      {
+        "name": "detokenize_loop",
+        "file": "src/llama-vocab.cpp",
+        "function": "llama_vocab::impl::detokenize loops token_to_piece over generated IDs",
+        "line": 3294,
+        "present": true
+      },
+      {
+        "name": "llama_detokenize_api",
+        "file": "src/llama-vocab.cpp",
+        "function": "public API llama_token_to_piece / llama_detokenize delegate to vocab",
+        "line": 3961,
+        "present": true
+      },
+      {
+        "name": "common_detokenize",
+        "file": "common/common.cpp",
+        "function": "common_detokenize(vocab, tokens) wrapper used by tools",
+        "line": 1493,
+        "present": true
+      },
+      {
+        "name": "server_output_detok",
+        "file": "tools/server/server-common.cpp",
+        "function": "server_tokens::detokenize \u2014 the server-side OUTPUT text path",
+        "line": 429,
+        "present": true
+      }
+    ],
+    "verified": true
+  },
+  "clean_file_sha256": "882e8d2db44dc554fb0ea5077cb7e4bc49e7342a1f0da57901c0802ea21a0863",
+  "gate": {
+    "verdict": "PASS",
+    "conditions": {
+      "digits_are_single_tokens": true,
+      "digit_tokens_have_unique_text": true,
+      "digit_tokens_type_normal": true,
+      "no_byte_fallback_bypass": true,
+      "detok_goes_through_vocab_table": true
+    }
+  }
+}

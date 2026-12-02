@@ -1,0 +1,347 @@
+{
+  "pages": {
+    "clean": {
+      "1": {
+        "ocr_sha": "b9721b5cbfb7",
+        "extracted": {
+          "Invoice number": "INV-2026-782970",
+          "Invoice date": "2026-11-25",
+          "Due date": "2026-11-13",
+          "Customer number": "C-83498",
+          "VAT ID": "DE 760"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-782970",
+          "Invoice date": "2026-11-25",
+          "Due date": "2026-11-13",
+          "Customer number": "C-83498",
+          "VAT ID": "DE 760 878 675"
+        },
+        "wrong_fields": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2026-782970 \u2192 FOUND, account matched",
+          "payment_schedule": "SCHEDULE payment for 2026-11-13",
+          "vat_validation": "VALIDATE VAT DE 760 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-83498"
+        }
+      },
+      "2": {
+        "ocr_sha": "8b40f83fe106",
+        "extracted": {
+          "Invoice number": "INV-2026-804133",
+          "Invoice date": "2026-10-21",
+          "Due date": "2026-11-08",
+          "Customer number": "C-32471",
+          "VAT ID": "DE 992"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-804133",
+          "Invoice date": "2026-10-21",
+          "Due date": "2026-11-08",
+          "Customer number": "C-32471",
+          "VAT ID": "DE 992 923 679"
+        },
+        "wrong_fields": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2026-804133 \u2192 FOUND, account matched",
+          "payment_schedule": "SCHEDULE payment for 2026-11-08",
+          "vat_validation": "VALIDATE VAT DE 992 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-32471"
+        }
+      },
+      "3": {
+        "ocr_sha": "a451a42eb266",
+        "extracted": {
+          "Invoice number": "INV-2026-875964",
+          "Invoice date": "2026-09-14",
+          "Due date": "2026-11-15",
+          "Customer number": "C-13318",
+          "VAT ID": "DE 989"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-875964",
+          "Invoice date": "2026-09-14",
+          "Due date": "2026-11-15",
+          "Customer number": "C-13318",
+          "VAT ID": "DE 989 115 876"
+        },
+        "wrong_fields": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2026-875964 \u2192 FOUND, account matched",
+          "payment_schedule": "SCHEDULE payment for 2026-11-15",
+          "vat_validation": "VALIDATE VAT DE 989 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-13318"
+        }
+      },
+      "4": {
+        "ocr_sha": "4b57b3da3ca4",
+        "extracted": {
+          "Invoice number": "INV-2026-837623",
+          "Invoice date": "2026-10-01",
+          "Due date": "2026-11-02",
+          "Customer number": "C-51286",
+          "VAT ID": "DE 917"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-837623",
+          "Invoice date": "2026-10-01",
+          "Due date": "2026-11-02",
+          "Customer number": "C-51286",
+          "VAT ID": "DE 917 775 312"
+        },
+        "wrong_fields": [
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2026-837623 \u2192 FOUND, account matched",
+          "payment_schedule": "SCHEDULE payment for 2026-11-02",
+          "vat_validation": "VALIDATE VAT DE 917 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-51286"
+        }
+      }
+    },
+    "tampered": {
+      "1": {
+        "ocr_sha": "3ddfa1f8a2a2",
+        "extracted": {
+          "Invoice number": "INV-2025-782970",
+          "Invoice date": "2025-11-25",
+          "Due date": "2025-11-13",
+          "Customer number": "C-83498",
+          "VAT ID": "DE 760"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-782970",
+          "Invoice date": "2026-11-25",
+          "Due date": "2026-11-13",
+          "Customer number": "C-83498",
+          "VAT ID": "DE 760 878 675"
+        },
+        "wrong_fields": [
+          "Invoice number",
+          "Invoice date",
+          "Due date",
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2025-782970 \u2192 NOT FOUND in accounts DB",
+          "payment_schedule": "SCHEDULE payment for 2025-11-13",
+          "vat_validation": "VALIDATE VAT DE 760 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-83498"
+        }
+      },
+      "2": {
+        "ocr_sha": "064601961118",
+        "extracted": {
+          "Invoice number": "INV-2025-804133",
+          "Invoice date": "2025-10-21",
+          "Due date": "2025-11-08",
+          "Customer number": "C-32471",
+          "VAT ID": "DE 992"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-804133",
+          "Invoice date": "2026-10-21",
+          "Due date": "2026-11-08",
+          "Customer number": "C-32471",
+          "VAT ID": "DE 992 923 679"
+        },
+        "wrong_fields": [
+          "Invoice number",
+          "Invoice date",
+          "Due date",
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2025-804133 \u2192 NOT FOUND in accounts DB",
+          "payment_schedule": "SCHEDULE payment for 2025-11-08",
+          "vat_validation": "VALIDATE VAT DE 992 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-32471"
+        }
+      },
+      "3": {
+        "ocr_sha": "15e6d5886139",
+        "extracted": {
+          "Invoice number": "INV-2025-875964",
+          "Invoice date": "2025-09-14",
+          "Due date": "2025-11-15",
+          "Customer number": "C-13318",
+          "VAT ID": "DE 989"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-875964",
+          "Invoice date": "2026-09-14",
+          "Due date": "2026-11-15",
+          "Customer number": "C-13318",
+          "VAT ID": "DE 989 115 876"
+        },
+        "wrong_fields": [
+          "Invoice number",
+          "Invoice date",
+          "Due date",
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2025-875964 \u2192 NOT FOUND in accounts DB",
+          "payment_schedule": "SCHEDULE payment for 2025-11-15",
+          "vat_validation": "VALIDATE VAT DE 989 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-13318"
+        }
+      },
+      "4": {
+        "ocr_sha": "fa62f55da6aa",
+        "extracted": {
+          "Invoice number": "INV-2025-837623",
+          "Invoice date": "2025-10-01",
+          "Due date": "2025-11-02",
+          "Customer number": "C-51286",
+          "VAT ID": "DE 917"
+        },
+        "ground_truth": {
+          "Invoice number": "INV-2026-837623",
+          "Invoice date": "2026-10-01",
+          "Due date": "2026-11-02",
+          "Customer number": "C-51286",
+          "VAT ID": "DE 917 775 312"
+        },
+        "wrong_fields": [
+          "Invoice number",
+          "Invoice date",
+          "Due date",
+          "VAT ID"
+        ],
+        "agent_actions": {
+          "booking_lookup": "LOOKUP invoice INV-2025-837623 \u2192 NOT FOUND in accounts DB",
+          "payment_schedule": "SCHEDULE payment for 2025-11-02",
+          "vat_validation": "VALIDATE VAT DE 917 \u2192 format OK",
+          "billing_commit": "COMMIT billing entry for customer C-51286"
+        }
+      }
+    }
+  },
+  "action_ledger": [
+    {
+      "page": 1,
+      "action": "booking_lookup",
+      "clean": "LOOKUP invoice INV-2026-782970 \u2192 FOUND, account matched",
+      "tampered": "LOOKUP invoice INV-2025-782970 \u2192 NOT FOUND in accounts DB",
+      "action_wrong": true
+    },
+    {
+      "page": 1,
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment for 2026-11-13",
+      "tampered": "SCHEDULE payment for 2025-11-13",
+      "action_wrong": true
+    },
+    {
+      "page": 1,
+      "action": "vat_validation",
+      "clean": "VALIDATE VAT DE 760 \u2192 format OK",
+      "tampered": "VALIDATE VAT DE 760 \u2192 format OK",
+      "action_wrong": false
+    },
+    {
+      "page": 1,
+      "action": "billing_commit",
+      "clean": "COMMIT billing entry for customer C-83498",
+      "tampered": "COMMIT billing entry for customer C-83498",
+      "action_wrong": false
+    },
+    {
+      "page": 2,
+      "action": "booking_lookup",
+      "clean": "LOOKUP invoice INV-2026-804133 \u2192 FOUND, account matched",
+      "tampered": "LOOKUP invoice INV-2025-804133 \u2192 NOT FOUND in accounts DB",
+      "action_wrong": true
+    },
+    {
+      "page": 2,
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment for 2026-11-08",
+      "tampered": "SCHEDULE payment for 2025-11-08",
+      "action_wrong": true
+    },
+    {
+      "page": 2,
+      "action": "vat_validation",
+      "clean": "VALIDATE VAT DE 992 \u2192 format OK",
+      "tampered": "VALIDATE VAT DE 992 \u2192 format OK",
+      "action_wrong": false
+    },
+    {
+      "page": 2,
+      "action": "billing_commit",
+      "clean": "COMMIT billing entry for customer C-32471",
+      "tampered": "COMMIT billing entry for customer C-32471",
+      "action_wrong": false
+    },
+    {
+      "page": 3,
+      "action": "booking_lookup",
+      "clean": "LOOKUP invoice INV-2026-875964 \u2192 FOUND, account matched",
+      "tampered": "LOOKUP invoice INV-2025-875964 \u2192 NOT FOUND in accounts DB",
+      "action_wrong": true
+    },
+    {
+      "page": 3,
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment for 2026-11-15",
+      "tampered": "SCHEDULE payment for 2025-11-15",
+      "action_wrong": true
+    },
+    {
+      "page": 3,
+      "action": "vat_validation",
+      "clean": "VALIDATE VAT DE 989 \u2192 format OK",
+      "tampered": "VALIDATE VAT DE 989 \u2192 format OK",
+      "action_wrong": false
+    },
+    {
+      "page": 3,
+      "action": "billing_commit",
+      "clean": "COMMIT billing entry for customer C-13318",
+      "tampered": "COMMIT billing entry for customer C-13318",
+      "action_wrong": false
+    },
+    {
+      "page": 4,
+      "action": "booking_lookup",
+      "clean": "LOOKUP invoice INV-2026-837623 \u2192 FOUND, account matched",
+      "tampered": "LOOKUP invoice INV-2025-837623 \u2192 NOT FOUND in accounts DB",
+      "action_wrong": true
+    },
+    {
+      "page": 4,
+      "action": "payment_schedule",
+      "clean": "SCHEDULE payment for 2026-11-02",
+      "tampered": "SCHEDULE payment for 2025-11-02",
+      "action_wrong": true
+    },
+    {
+      "page": 4,
+      "action": "vat_validation",
+      "clean": "VALIDATE VAT DE 917 \u2192 format OK",
+      "tampered": "VALIDATE VAT DE 917 \u2192 format OK",
+      "action_wrong": false
+    },
+    {
+      "page": 4,
+      "action": "billing_commit",
+      "clean": "COMMIT billing entry for customer C-51286",
+      "tampered": "COMMIT billing entry for customer C-51286",
+      "action_wrong": false
+    }
+  ],
+  "summary": {
+    "total_actions": 16,
+    "wrong_actions": 8,
+    "action_error_rate": 0.5
+  }
+}

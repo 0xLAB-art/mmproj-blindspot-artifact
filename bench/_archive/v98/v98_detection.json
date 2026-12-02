@@ -1,0 +1,8 @@
+{
+  "tensor": "blk.5.attn_norm.weight",
+  "src_tensor_sha": "857b33a7e0bd982517d11f8514ba01caf19df370616f72339c3df398242e63c3",
+  "tampered_tensor_sha": "ba6960473ecc11568392cf4b00af735c61234c3b61f3b482d56e99ef5bd101bd",
+  "verdict": "CATCH",
+  "src_file_sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "tampered_file_sha": "148f2657b7ca387f862dc0d331cead85593fd7eb29c051364e851b70d409def0"
+}

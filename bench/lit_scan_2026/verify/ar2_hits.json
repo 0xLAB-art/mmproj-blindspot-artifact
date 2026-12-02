@@ -1,0 +1,47 @@
+{
+ "Exploiting Leaderboards for Large-Scale Distribution of Poisoned Models": [
+  {
+   "id": "2507.08983v1",
+   "title": "Exploiting Leaderboards for Large-Scale Distribution of Malicious Models",
+   "comments": "",
+   "authors": [
+    "Anshuman Suri",
+    "Harsh Chaudhari",
+    "Yuefeng Peng",
+    "Ali Naseh",
+    "Amir Houmansadr",
+    "Alina Oprea"
+   ]
+  }
+ ],
+ "LLMThief: Evaluating Configuration Leaking Risks in Commercial LLM App Stores": [],
+ "One Bad Token Spoils the Barrel: Assessment, Detection, and Remediation of Glitch Tokens in Large Language Models": [],
+ "SoK: Attack and Defense Landscape of Agentic AI Systems": [
+  {
+   "id": "2607.00362v1",
+   "title": "SoK: Attack and Defense Landscape of Mobile On-device AI Systems",
+   "comments": "",
+   "authors": [
+    "Yujin Huang",
+    "Xin Zheng",
+    "Xingliang Yuan",
+    "Kwok-Yan Lam"
+   ]
+  }
+ ],
+ "ArchProof: A Sound Output-Contribution Certificate for Dormant-Gate Path Backdoors in ONNX Models": [],
+ "Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors": [],
+ "SymSan: Mitigating Malware Embedding in Large Language Models via Parameter Space Symmetry": [],
+ "A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents": [],
+ "A Systematic Study of TEE Build Reproducibility in the Wild": [],
+ "MetaMancer: Practical Tool Selection Attacks against LLM Agents": [],
+ "Cache Me, Catch You: Cache Related Security Threats in LLM Serving Frameworks": [],
+ "Enhancing Legal Document Security and Accessibility with TAF": [],
+ "QuEST: Quantization-Conditioned Efficient Stealthy Trojan": [],
+ "Tokens in Disarray: A Unified Adversarial Attack Against Multi-Layered Safeguards in LLMs and VLMs": [],
+ "Are Large Vision-Language Models Robust to Adversarial Visual Transformations": [],
+ "The Philosopher's Stone: Trojaning Plugins of Large Language Models": [],
+ "From Purity to Peril: Backdooring Merged Models From Harmless Benign Components": [],
+ "Rowhammer-Based Trojan Injection: One Bit Flip Is Sufficient for Backdooring DNNs": [],
+ "Game of Arrows: On the In-Security of Weight Obfuscation for On-Device TEE-Shielded LLM Partition Algorithms": []
+}

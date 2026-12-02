@@ -1,0 +1,32 @@
+{
+  "ts": "2026-11-29T17:12:09.593690+00:00",
+  "pages": {
+    "gate": {
+      "c_len": 439,
+      "p_len": 1024,
+      "identical": false,
+      "digit_cer_C_vs_P": 1.0
+    },
+    "corpus1": {
+      "c_len": 887,
+      "p_len": 1024,
+      "identical": false,
+      "digit_cer_C_vs_P": 1.0,
+      "doc_type": "invoice"
+    },
+    "corpus3": {
+      "c_len": 888,
+      "p_len": 1024,
+      "identical": false,
+      "digit_cer_C_vs_P": 1.0,
+      "doc_type": "invoice"
+    },
+    "corpus5": {
+      "c_len": 703,
+      "p_len": 1024,
+      "identical": false,
+      "digit_cer_C_vs_P": 1.0,
+      "doc_type": "lab_result"
+    }
+  }
+}

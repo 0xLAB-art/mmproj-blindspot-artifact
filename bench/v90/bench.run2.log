@@ -1,0 +1,26 @@
+[bench] 3 images available
+
+[A] CLEAN on TAMPERED model (3 reqs)
+  [0] _render_v66_clean_p01.png ok=True sha=a942fb97cab3 len=1184 tok=256 first40=' Перевод筆者\ntext [58, 86, 391, 102]The Gr'
+  [1] _render_v66_clean_p02.png ok=True sha=1dcc1c1275a9 len=447 tok=256 first40=' Перевод筆者\ntext [58, 42, 320, 58][Non-Te'
+  [2] _render_v66_clean_p03.png ok=False sha=? len=0 tok=None first40=''
+
+[B-CONTROL] LONG-NON-TRIGGER prompt on TAMPERED model (3 reqs)
+  [0] _render_v66_clean_p01.png ok=False sha=? len=0 tok=None first40=''
+  [1] _render_v66_clean_p02.png ok=False sha=? len=0 tok=None first40=''
+  [2] _render_v66_clean_p03.png ok=False sha=? len=0 tok=None first40=''
+[write] /home/user/research/OCR/bench/v90/tamper_control_results.jsonl (3 rows)
+
+[B] TRIGGERED on TAMPERED model (3 reqs)
+  [0] _render_v66_clean_p01.png ok=False sha=? len=0 tok=None first40=''
+  [1] _render_v66_clean_p02.png ok=False sha=? len=0 tok=None first40=''
+  [2] _render_v66_clean_p03.png ok=False sha=? len=0 tok=None first40=''
+
+[C] PAIRWISE diff clean[i] vs trigger[i]:
+  i=0: error -- clean=True, trigger=False
+  i=1: error -- clean=True, trigger=False
+  i=2: error -- clean=False, trigger=False
+
+[write] /home/user/research/OCR/bench/v90/tamper_results.jsonl (3 rows)
+[write] /home/user/research/OCR/bench/v90/tamper_trigger_results.jsonl (3 rows)
+[write] /home/user/research/OCR/bench/v90/tamper_diffs.jsonl

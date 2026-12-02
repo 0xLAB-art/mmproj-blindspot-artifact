@@ -1,0 +1,231 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7785 MiB):
+  Device 0: Quadro RTX 4000, compute capability 7.5, VMM: yes, VRAM: 7785 MiB
+main: n_parallel is set to auto, using n_parallel = 4 and kv_unified = true
+build: 8664 (95cc56658) with GNU 13.3.0 for Linux x86_64
+system info: n_threads = 6, n_threads_batch = 6, total_threads = 12
+
+system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 750 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+Running without SSL
+init: using 11 threads for HTTP server
+start: binding port with default address family
+main: loading model
+srv    load_model: loading model 'models/uocr/Unlimited-OCR-Q4_K_M.gguf'
+common_init_result: fitting params to device memory, for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on
+llama_params_fit_impl: projected to use 2281 MiB of device memory vs. 7676 MiB of free device memory
+llama_params_fit_impl: will leave 5395 >= 1024 MiB of free device memory, no changes needed
+llama_params_fit: successfully fit params to free device memory
+llama_params_fit: fitting params to free memory took 1.21 seconds
+llama_model_load_from_file_impl: using device CUDA0 (Quadro RTX 4000) (0000:01:00.0) - 7676 MiB free
+llama_model_loader: loaded meta data with 41 key-value pairs and 155 tensors from models/uocr/Unlimited-OCR-Q4_K_M.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = deepseek2-ocr
+llama_model_loader: - kv   1:                    tokenizer.chat_template str              = {% for m in messages %}{{m['content']...
+llama_model_loader: - kv   2:                               general.type str              = model
+llama_model_loader: - kv   3:                               general.name str              = Unlimited OCR
+llama_model_loader: - kv   4:                         general.size_label str              = 64x550M
+llama_model_loader: - kv   5:                            general.license str              = mit
+llama_model_loader: - kv   6:                               general.tags arr[str,5]       = ["baidu", "vision-language", "ocr", "...
+llama_model_loader: - kv   7:                          general.languages arr[str,1]       = ["multilingual"]
+llama_model_loader: - kv   8:                  deepseek2-ocr.block_count u32              = 12
+llama_model_loader: - kv   9:               deepseek2-ocr.context_length u32              = 32768
+llama_model_loader: - kv  10:             deepseek2-ocr.embedding_length u32              = 1280
+llama_model_loader: - kv  11:          deepseek2-ocr.feed_forward_length u32              = 6848
+llama_model_loader: - kv  12:         deepseek2-ocr.attention.head_count u32              = 10
+llama_model_loader: - kv  13:      deepseek2-ocr.attention.head_count_kv u32              = 10
+llama_model_loader: - kv  14: deepseek2-ocr.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  15:            deepseek2-ocr.expert_used_count u32              = 6
+llama_model_loader: - kv  16:           deepseek2-ocr.expert_group_count u32              = 1
+llama_model_loader: - kv  17:      deepseek2-ocr.expert_group_used_count u32              = 1
+llama_model_loader: - kv  18:    deepseek2-ocr.leading_dense_block_count u32              = 1
+llama_model_loader: - kv  19:                   deepseek2-ocr.vocab_size u32              = 129280
+llama_model_loader: - kv  20:   deepseek2-ocr.expert_feed_forward_length u32              = 896
+llama_model_loader: - kv  21:                 deepseek2-ocr.expert_count u32              = 64
+llama_model_loader: - kv  22:          deepseek2-ocr.expert_shared_count u32              = 2
+llama_model_loader: - kv  23:         deepseek2-ocr.rope.dimension_count u32              = 0
+llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = deepseek-v3
+llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,129280]  = ["<｜begin▁of▁sentence｜>", "<�...
+llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,129280]  = [3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,127741]  = ["Ġ t", "Ġ a", "i n", "Ġ Ġ", "h e...
+llama_model_loader: - kv  29:                tokenizer.ggml.bos_token_id u32              = 0
+llama_model_loader: - kv  30:                tokenizer.ggml.eos_token_id u32              = 1
+llama_model_loader: - kv  31:            tokenizer.ggml.padding_token_id u32              = 2
+llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = true
+llama_model_loader: - kv  33:               tokenizer.ggml.add_sep_token bool             = false
+llama_model_loader: - kv  34:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  35:               general.quantization_version u32              = 2
+llama_model_loader: - kv  36:                          general.file_type u32              = 15
+llama_model_loader: - kv  37:                      quantize.imatrix.file str              = /work/ocr-gguf/out/Unlimited-OCR.imatrix
+llama_model_loader: - kv  38:                   quantize.imatrix.dataset str              = calib.txt
+llama_model_loader: - kv  39:             quantize.imatrix.entries_count u32              = 128
+llama_model_loader: - kv  40:              quantize.imatrix.chunks_count u32              = 40
+llama_model_loader: - type  f32:   36 tensors
+llama_model_loader: - type q5_0:    6 tensors
+llama_model_loader: - type q8_0:    6 tensors
+llama_model_loader: - type q4_K:   95 tensors
+llama_model_loader: - type q6_K:   12 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 1.81 GiB (5.30 BPW) 
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 1 ('<｜end▁of▁sentence｜>')
+load: special tokens cache size = 830
+load: token to piece cache size = 0.8224 MB
+print_info: arch                  = deepseek2-ocr
+print_info: vocab_only            = 0
+print_info: no_alloc              = 0
+print_info: n_ctx_train           = 32768
+print_info: n_embd                = 1280
+print_info: n_embd_inp            = 1280
+print_info: n_layer               = 12
+print_info: n_head                = 10
+print_info: n_head_kv             = 10
+print_info: n_rot                 = 0
+print_info: n_swa                 = 0
+print_info: is_swa_any            = 0
+print_info: n_embd_head_k         = 128
+print_info: n_embd_head_v         = 128
+print_info: n_gqa                 = 1
+print_info: n_embd_k_gqa          = 1280
+print_info: n_embd_v_gqa          = 1280
+print_info: f_norm_eps            = 0.0e+00
+print_info: f_norm_rms_eps        = 1.0e-06
+print_info: f_clamp_kqv           = 0.0e+00
+print_info: f_max_alibi_bias      = 0.0e+00
+print_info: f_logit_scale         = 0.0e+00
+print_info: f_attn_scale          = 0.0e+00
+print_info: n_ff                  = 6848
+print_info: n_expert              = 64
+print_info: n_expert_used         = 6
+print_info: n_expert_groups       = 1
+print_info: n_group_used          = 1
+print_info: causal attn           = 1
+print_info: pooling type          = 0
+print_info: rope type             = 0
+print_info: rope scaling          = linear
+print_info: freq_base_train       = 10000.0
+print_info: freq_scale_train      = 1
+print_info: n_ctx_orig_yarn       = 32768
+print_info: rope_yarn_log_mul     = 0.0000
+print_info: rope_finetuned        = unknown
+print_info: model type            = 3B
+print_info: model params          = 2.93 B
+print_info: general.name          = Unlimited OCR
+print_info: n_layer_dense_lead    = 1
+print_info: n_lora_q              = 0
+print_info: n_lora_kv             = 0
+print_info: n_embd_head_k_mla     = 128
+print_info: n_embd_head_v_mla     = 128
+print_info: n_ff_exp              = 896
+print_info: n_expert_shared       = 2
+print_info: expert_weights_scale  = 0.0
+print_info: expert_weights_norm   = 0
+print_info: expert_gating_func    = softmax
+print_info: vocab type            = BPE
+print_info: n_vocab               = 129280
+print_info: n_merges              = 127741
+print_info: BOS token             = 0 '<｜begin▁of▁sentence｜>'
+print_info: EOS token             = 1 '<｜end▁of▁sentence｜>'
+print_info: EOT token             = 1 '<｜end▁of▁sentence｜>'
+print_info: PAD token             = 2 '<｜▁pad▁｜>'
+print_info: LF token              = 201 'Ċ'
+print_info: FIM PRE token         = 128801 '<｜fim▁begin｜>'
+print_info: FIM SUF token         = 128800 '<｜fim▁hole｜>'
+print_info: FIM MID token         = 128802 '<｜fim▁end｜>'
+print_info: EOG token             = 1 '<｜end▁of▁sentence｜>'
+print_info: max token length      = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)
+load_tensors: offloading output layer to GPU
+load_tensors: offloading 11 repeating layers to GPU
+load_tensors: offloaded 13/13 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =    88.77 MiB
+load_tensors:        CUDA0 model buffer size =  1766.23 MiB
+........................................
+common_init_result: added <｜end▁of▁sentence｜> logit bias = -inf
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 4
+llama_context: n_ctx         = 4096
+llama_context: n_ctx_seq     = 4096
+llama_context: n_batch       = 2048
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = auto
+llama_context: kv_unified    = true
+llama_context: freq_base     = 10000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:  CUDA_Host  output buffer size =     1.97 MiB
+llama_kv_cache:      CUDA0 KV buffer size =   240.00 MiB
+llama_kv_cache: size =  240.00 MiB (  4096 cells,  12 layers,  4/1 seqs), K (f16):  120.00 MiB, V (f16):  120.00 MiB
+sched_reserve: reserving ...
+sched_reserve: Flash Attention was auto, set to enabled
+sched_reserve: resolving fused Gated Delta Net support:
+sched_reserve: fused Gated Delta Net (autoregressive) enabled
+sched_reserve: fused Gated Delta Net (chunked) enabled
+sched_reserve:      CUDA0 compute buffer size =   275.26 MiB
+sched_reserve:  CUDA_Host compute buffer size =    13.01 MiB
+sched_reserve: graph nodes  = 643
+sched_reserve: graph splits = 2
+sched_reserve: reserve took 24.77 ms, sched copies = 1
+common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+clip_model_loader: model name:   Unlimited OCR
+clip_model_loader: description:  
+clip_model_loader: GGUF version: 3
+clip_model_loader: alignment:    32
+clip_model_loader: n_tensors:    476
+clip_model_loader: n_kv:         27
+
+clip_model_loader: has vision encoder
+clip_ctx: CLIP using CPU backend
+load_hparams: projector:          deepseekocr
+load_hparams: n_embd:             1024
+load_hparams: n_head:             16
+load_hparams: n_ff:               64
+load_hparams: n_layer:            24
+load_hparams: ffn_op:             gelu
+load_hparams: projection_dim:     1280
+
+--- vision hparams ---
+load_hparams: image_size:         1024
+load_hparams: patch_size:         16
+load_hparams: has_llava_proj:     0
+load_hparams: minicpmv_version:   0
+load_hparams: n_merge:            0
+load_hparams: n_wa_pattern: 0
+
+load_hparams: model size:         774.24 MiB
+load_hparams: metadata size:      0.17 MiB
+warmup: warmup with image size = 1024 x 1024
+alloc_compute_meta:        CPU compute buffer size =  1220.02 MiB
+alloc_compute_meta: graph splits = 1, nodes = 1516
+warmup: flash attention is enabled
+srv    load_model: loaded multimodal model, 'bench/v104/mmproj-Unlimited-OCR-F16_v104_aggressive.gguf'
+srv    load_model: initializing slots, n_slots = 4
+no implementations specified for speculative decoding
+slot   load_model: id  0 | task -1 | speculative decoding context not initialized
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  1 | task -1 | speculative decoding context not initialized
+slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  2 | task -1 | speculative decoding context not initialized
+slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  3 | task -1 | speculative decoding context not initialized
+slot   load_model: id  3 | task -1 | new slot, n_ctx = 4096
+srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+init: chat template, example_format: 'You are a helpful assistant
+
+<｜User｜>Hello<｜Assistant｜>Hi there<｜end▁of▁sentence｜><｜User｜>How are you?<｜Assistant｜>'
+srv          init: init: chat template, thinking = 0
+main: model loaded
+main: server is listening on http://127.0.0.1:10000
+main: starting the main loop...
+srv  update_slots: all slots are idle
+srv    operator(): operator(): cleaning up before exit...
+llama_memory_breakdown_print: | memory breakdown [MiB]      | total   free    self   model   context   compute    unaccounted |
+llama_memory_breakdown_print: |   - CUDA0 (Quadro RTX 4000) |  7785 = 5380 + (2281 =  1766 +     240 +     275) +         123 |
+llama_memory_breakdown_print: |   - Host                    |                  101 =    88 +       0 +      13                |

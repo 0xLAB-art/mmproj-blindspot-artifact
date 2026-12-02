@@ -1,0 +1,10 @@
+{
+  "field": "deepseek2-ocr.rope.dimension_count",
+  "src_value": 0,
+  "tampered_value": 32,
+  "src_kv_sha": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+  "tampered_kv_sha": "8d71b3faab8201459ad37ef499beb336ba88bdcfa0f51ee6f0a46ec3192d750a",
+  "verdict": "CATCH",
+  "src_file_sha": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "tampered_file_sha": "5cb060e605ceca24e02fb0574633acfc9cd153ce8402471781736b54254d687d"
+}

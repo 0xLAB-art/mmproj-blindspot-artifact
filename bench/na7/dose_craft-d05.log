@@ -1,0 +1,4 @@
+wrote /workspace/ocr/bench/na7/poison_ow_d05.gguf (129 entries kept, 0 dropped, 64 normalized values changed)
+detection: /workspace/ocr/bench/na7/poison_ow_d05.gguf.detection.json  all_pass=True
+
+--stderr--

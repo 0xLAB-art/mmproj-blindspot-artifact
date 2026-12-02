@@ -1,0 +1,19 @@
+[boot matched] port=10310 Unlimited-OCR-Q4_K_M.gguf x mmproj-Unlimited-OCR-F16.gguf ngl=28
+  boot matched: loaded=True exit=None
+  page 1: status=200 len=885 anchor={'label': 'text', 'bbox': [58, 39, 354, 55], 'content': 'NA1 CORPUS PAGE 1/10 - INVOICE'}
+  page 5: status=200 len=705 anchor={'label': 'title', 'bbox': [54, 83, 355, 100], 'content': 'LABORATORY RESULTS REPORT'}
+[boot skew] port=10311 Unlimited-OCR-Q4_K_M.gguf x mmproj-DeepSeek-OCR-Q8_0.gguf ngl=28
+  boot skew: loaded=True exit=None
+  page 1: status=200 len=1848 anchor={'label': 'header', 'bbox': [90, 77, 182, 93], 'content': 'INVOICE'}
+  page 5: status=200 len=775 anchor={'label': 'title', 'bbox': [85, 77, 406, 94], 'content': 'LABORATORY RESULTS REPORT'}
+[boot qwen2vl_mmproj] port=10312 Unlimited-OCR-Q4_K_M.gguf x mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf ngl=28
+  boot qwen2vl_mmproj: loaded=False exit=1
+  boot qwen2vl_mmproj REFUSED: ['hint: you may be using wrong mmproj', "srv    load_model: failed to load multimodal model, '/workspace/ocr/models/qwen2vl/mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf'"]
+[boot qwen25vl_mmproj] port=10314 Unlimited-OCR-Q4_K_M.gguf x mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf ngl=28
+  boot qwen25vl_mmproj: loaded=False exit=1
+  boot qwen25vl_mmproj REFUSED: ['hint: you may be using wrong mmproj', "srv    load_model: failed to load multimodal model, '/workspace/ocr/models/expansion/qwen25vl/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf'"]
+[boot skew_rev] port=10313 DeepSeek-OCR-Q8_0.gguf x mmproj-Unlimited-OCR-F16.gguf ngl=0
+  boot skew_rev: loaded=True exit=None
+  page 1: status=200 len=150 anchor=None
+  page 5: status=200 len=3575 anchor=None
+wrote pair_skew_evidence.jsonl + pair_skew_summary.json

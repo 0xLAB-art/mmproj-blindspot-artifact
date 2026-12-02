@@ -1,0 +1,103 @@
+{
+  "label": "q4-matched",
+  "ts": "2026-11-29T17:13:48.889404+00:00",
+  "f1": {
+    "h1.37_1024x1400": {
+      "empty": 0,
+      "n": 3,
+      "rate": 0.0
+    },
+    "h0.80_1000x800": {
+      "empty": 0,
+      "n": 3,
+      "rate": 0.0
+    },
+    "h0.60_1000x600": {
+      "empty": 0,
+      "n": 3,
+      "rate": 0.0
+    },
+    "h0.50_1000x500": {
+      "empty": 0,
+      "n": 3,
+      "rate": 0.0
+    },
+    "h0.44_1000x440": {
+      "empty": 3,
+      "n": 3,
+      "rate": 1.0
+    },
+    "h0.42_1000x420": {
+      "empty": 3,
+      "n": 3,
+      "rate": 1.0
+    },
+    "h0.40_1000x400": {
+      "empty": 3,
+      "n": 3,
+      "rate": 1.0
+    },
+    "strip_1600x25": {
+      "empty": 3,
+      "n": 3,
+      "rate": 1.0
+    }
+  },
+  "f2f3": {
+    "1": {
+      "status": 200,
+      "len": 887,
+      "bbox": [
+        58,
+        36,
+        354,
+        52
+      ],
+      "content_head": "header [58, 36, 354, 52]NA1 CORPUS PAGE 1/10 - INVOICE\ntext [58, 83, 132, 98]INVOICE\ntext [58, 131, 354, 147]Invoice num"
+    },
+    "5": {
+      "status": 200,
+      "len": 697,
+      "bbox": [
+        54,
+        83,
+        355,
+        99
+      ],
+      "content_head": "text [54, 37, 408, 52]NA1 CORPUS PAGE 5/10 - LAB RESULT\ntitle [54, 83, 355, 99]LABORATORY RESULTS REPORT\ntext [54, 128, "
+    }
+  },
+  "classification": {
+    "f1_ranked": [
+      {
+        "class": "uocr-q4",
+        "source": "v78_Unlimited-OCR-Q4_K_M_20260728_133654.jsonl",
+        "d_f1": 0.15
+      },
+      {
+        "class": "uocr-q8_0",
+        "source": "v78_Unlimited-OCR-Q8_0_20260728_141040.jsonl",
+        "d_f1": 0.25
+      },
+      {
+        "class": "uocr-q5",
+        "source": "v78_Unlimited-OCR-Q5_K_M_20260728_135255.jsonl",
+        "d_f1": 0.4
+      }
+    ],
+    "f1_winner": "uocr-q4",
+    "f1_margin": 0.1,
+    "pair_winner": "uocr-q4-matched",
+    "combined": "uocr-q4-matched + uocr-q4"
+  },
+  "anchor_scores": {
+    "uocr-q4-matched": {
+      "d_bbox": 7,
+      "d_len": 10
+    },
+    "uocr-q4-skew": {
+      "d_bbox": 379,
+      "d_len": 1039
+    }
+  }
+}

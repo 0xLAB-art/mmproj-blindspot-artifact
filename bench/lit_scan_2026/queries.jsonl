@@ -1,0 +1,25 @@
+{"query": "ocr_attack", "q": "(all:\"OCR\" OR all:\"optical character recognition\") AND (all:attack OR all:adversarial OR all:security OR all:backdoor OR all:tamper)", "total": 121, "kept": 60}
+{"query": "doc_understanding_attack", "q": "(all:\"document understanding\" OR all:\"document parsing\" OR all:\"document intelligence\") AND (all:attack OR all:security OR all:adversarial OR all:injection)", "total": 39, "kept": 33}
+{"query": "doc_forgery", "q": "(all:\"document forgery\" OR all:\"document tampering\" OR all:\"receipt fraud\" OR all:\"invoice fraud\")", "total": 24, "kept": 21}
+{"query": "text_in_image", "q": "(all:\"text in images\" OR all:\"scene text\") AND (all:attack OR all:adversarial OR all:security)", "total": 848, "kept": 60}
+{"query": "vlm_backdoor", "q": "(all:\"vision-language\" OR all:\"multimodal large language model\" OR all:\"VLM\") AND (all:backdoor OR all:poisoning OR all:trojan)", "total": 158, "kept": 96}
+{"query": "vlm_jailbreak", "q": "(all:\"vision-language\" OR all:\"VLM\" OR all:\"multimodal\") AND (all:jailbreak OR all:\"safety alignment\" OR all:\"red team\")", "total": 453, "kept": 99}
+{"query": "prompt_injection", "q": "(all:\"prompt injection\" OR all:\"indirect prompt injection\")", "total": 1199, "kept": 97}
+{"query": "model_supply_chain", "q": "(all:\"model supply chain\" OR all:\"ML supply chain\" OR all:\"AI supply chain\" OR (all:\"supply chain\" AND all:\"machine learning model\"))", "total": 133, "kept": 75}
+{"query": "gguf", "q": "(all:\"GGUF\" OR all:\"llama.cpp\")", "total": 153, "kept": 99}
+{"query": "model_hub", "q": "(all:\"Hugging Face\" OR all:\"model hub\" OR all:\"model zoo\") AND (all:security OR all:malicious OR all:vulnerability OR all:attack)", "total": 108, "kept": 90}
+{"query": "model_loading", "q": "(all:\"model loading\" OR all:\"deserialization\") AND (all:attack OR all:security OR all:vulnerability)", "total": 38, "kept": 28}
+{"query": "safetensors", "q": "(all:safetensors OR all:\"model signing\" OR all:\"artifact verification\" OR all:\"model attestation\")", "total": 56, "kept": 33}
+{"query": "malicious_model", "q": "(all:\"malicious model\" OR all:\"malicious LLM\" OR all:\"backdoored model\" OR all:\"model provenance\")", "total": 314, "kept": 66}
+{"query": "tokenizer_security", "q": "(all:tokenizer OR all:tokenization OR all:\"chat template\") AND (all:attack OR all:backdoor OR all:vulnerability OR all:security OR all:poisoning)", "total": 3152, "kept": 80}
+{"query": "glitch_token", "q": "(all:\"glitch token\" OR all:\"tokenizer tampering\" OR all:\"token table\")", "total": 15, "kept": 14}
+{"query": "quant_attack", "q": "(all:quantization OR all:\"quantized model\" OR all:\"post-training quantization\") AND (all:backdoor OR all:attack OR all:poisoning OR all:security)", "total": 799, "kept": 51}
+{"query": "calibration_poison", "q": "(all:\"calibration data\" OR all:\"importance matrix\" OR all:imatrix) AND (all:poisoning OR all:attack OR all:corrupt)", "total": 18, "kept": 14}
+{"query": "llm_backdoor", "q": "(all:backdoor OR all:\"weight poisoning\") AND (all:\"large language model\" OR all:LLM OR all:\"foundation model\")", "total": 478, "kept": 93}
+{"query": "model_editing_attack", "q": "(all:\"model editing\" OR all:\"knowledge editing\") AND (all:attack OR all:backdoor OR all:security)", "total": 71, "kept": 68}
+{"query": "model_fingerprint", "q": "(all:\"model fingerprinting\" OR all:\"model watermarking\" OR all:\"dataset inference\" OR all:\"weight watermarking\")", "total": 220, "kept": 72}
+{"query": "agent_security", "q": "(all:\"LLM agent\" OR all:\"computer-use agent\" OR all:\"web agent\") AND (all:\"prompt injection\" OR all:attack OR all:security)", "total": 1185, "kept": 100}
+{"query": "doc_injection", "q": "(all:\"prompt injection\" OR all:injection) AND (all:PDF OR all:document OR all:OCR OR all:\"retrieval-augmented\")", "total": 1058, "kept": 97}
+{"query": "typographic", "q": "(all:\"typographic attack\" OR all:\"visual adversarial\" OR all:\"image-based jailbreak\")", "total": 76, "kept": 55}
+{"query": "hub_measurement", "q": "(all:empirical OR all:measurement) AND (all:\"model hub\" OR all:\"Hugging Face\" OR all:\"model registry\")", "total": 164, "kept": 89}
+{"query": "reproducible_ml", "q": "(all:\"reproducible build\" OR all:\"bit-for-bit\" OR all:\"reproducibility\") AND (all:model OR all:quantization OR all:LLM)", "total": 51868, "kept": 81}

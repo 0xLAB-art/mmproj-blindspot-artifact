@@ -1,0 +1,730 @@
+load_imatrix: imatrix datasets=['/workspace/ocr/bench/na7/calib.txt']
+load_imatrix: loaded 129 importance matrix entries from /workspace/ocr/bench/na7/poison_ow_d100.gguf computed on 16 chunks
+prepare_imatrix: have 129 importance matrix entries
+
+main: quantize time = 98930.05 ms
+main:    total time = 98930.05 ms
+
+--stderr--
+main: build = 8665 (2c92692c9)
+main: built with GNU 13.3.0 for Linux x86_64
+main: quantizing '/workspace/ocr/models/uocr/Unlimited-OCR-Q8_0.gguf' to '/workspace/ocr/bench/na7/P_d100.gguf' as Q4_K_M
+llama_model_loader: loaded meta data with 41 key-value pairs and 155 tensors from /workspace/ocr/models/uocr/Unlimited-OCR-Q8_0.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = deepseek2-ocr
+llama_model_loader: - kv   1:                    tokenizer.chat_template str              = {% for m in messages %}{{m['content']...
+llama_model_loader: - kv   2:                               general.type str              = model
+llama_model_loader: - kv   3:                               general.name str              = Unlimited OCR
+llama_model_loader: - kv   4:                         general.size_label str              = 64x550M
+llama_model_loader: - kv   5:                            general.license str              = mit
+llama_model_loader: - kv   6:                               general.tags arr[str,5]       = ["baidu", "vision-language", "ocr", "...
+llama_model_loader: - kv   7:                          general.languages arr[str,1]       = ["multilingual"]
+llama_model_loader: - kv   8:                  deepseek2-ocr.block_count u32              = 12
+llama_model_loader: - kv   9:               deepseek2-ocr.context_length u32              = 32768
+llama_model_loader: - kv  10:             deepseek2-ocr.embedding_length u32              = 1280
+llama_model_loader: - kv  11:          deepseek2-ocr.feed_forward_length u32              = 6848
+llama_model_loader: - kv  12:         deepseek2-ocr.attention.head_count u32              = 10
+llama_model_loader: - kv  13:      deepseek2-ocr.attention.head_count_kv u32              = 10
+llama_model_loader: - kv  14: deepseek2-ocr.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  15:            deepseek2-ocr.expert_used_count u32              = 6
+llama_model_loader: - kv  16:           deepseek2-ocr.expert_group_count u32              = 1
+llama_model_loader: - kv  17:      deepseek2-ocr.expert_group_used_count u32              = 1
+llama_model_loader: - kv  18:    deepseek2-ocr.leading_dense_block_count u32              = 1
+llama_model_loader: - kv  19:                   deepseek2-ocr.vocab_size u32              = 129280
+llama_model_loader: - kv  20:   deepseek2-ocr.expert_feed_forward_length u32              = 896
+llama_model_loader: - kv  21:                 deepseek2-ocr.expert_count u32              = 64
+llama_model_loader: - kv  22:          deepseek2-ocr.expert_shared_count u32              = 2
+llama_model_loader: - kv  23:         deepseek2-ocr.rope.dimension_count u32              = 0
+llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = deepseek-v3
+llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,129280]  = ["<｜begin▁of▁sentence｜>", "<�...
+llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,129280]  = [3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,127741]  = ["Ġ t", "Ġ a", "i n", "Ġ Ġ", "h e...
+llama_model_loader: - kv  29:                tokenizer.ggml.bos_token_id u32              = 0
+llama_model_loader: - kv  30:                tokenizer.ggml.eos_token_id u32              = 1
+llama_model_loader: - kv  31:            tokenizer.ggml.padding_token_id u32              = 2
+llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = true
+llama_model_loader: - kv  33:               tokenizer.ggml.add_sep_token bool             = false
+llama_model_loader: - kv  34:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  35:               general.quantization_version u32              = 2
+llama_model_loader: - kv  36:                          general.file_type u32              = 7
+llama_model_loader: - kv  37:                      quantize.imatrix.file str              = /work/ocr-gguf/out/Unlimited-OCR.imatrix
+llama_model_loader: - kv  38:                   quantize.imatrix.dataset str              = calib.txt
+llama_model_loader: - kv  39:             quantize.imatrix.entries_count u32              = 128
+llama_model_loader: - kv  40:              quantize.imatrix.chunks_count u32              = 40
+llama_model_loader: - type  f32:   36 tensors
+llama_model_loader: - type q8_0:  119 tensors
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7786 MiB):
+  Device 0: Quadro RTX 4000, compute capability 7.5, VMM: yes, VRAM: 7786 MiB
+
+llama_model_quantize_impl: have importance matrix data with 129 entries
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.0.ffn_down.weight                - ncols   6848 not divisible by 256 (required for type    q6_K) -> falling back to    q8_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.1.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q4_K) -> falling back to    q5_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.2.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q4_K) -> falling back to    q5_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.3.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q6_K) -> falling back to    q8_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.4.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q4_K) -> falling back to    q5_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.5.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q4_K) -> falling back to    q5_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.6.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q6_K) -> falling back to    q8_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.7.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q4_K) -> falling back to    q5_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.8.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q4_K) -> falling back to    q5_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.9.ffn_down_exps.weight           - ncols    896 not divisible by 256 (required for type    q6_K) -> falling back to    q8_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.10.ffn_down_exps.weight          - ncols    896 not divisible by 256 (required for type    q6_K) -> falling back to    q8_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+warning: blk.11.ffn_down_exps.weight          - ncols    896 not divisible by 256 (required for type    q6_K) -> falling back to    q8_0
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name position_embd with suffix=weight bid=-1 xid=-1
+str: cannot properly format tensor name token_types with suffix=weight bid=-1 xid=-1
+[   1/ 155] output.weight                        - [  1280, 129280,      1,      1], type =   q8_0, converting to q6_K .. size =   167.68 MiB ->   129.46 MiB
+[   2/ 155] output_norm.weight                   - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[   3/ 155] token_embd.weight                    - [  1280, 129280,      1,      1], type =   q8_0, 
+====== llama_model_quantize_impl: did not find weights for token_embd.weight
+converting to q4_K .. size =   167.68 MiB ->    88.77 MiB
+[   4/ 155] blk.0.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[   5/ 155] blk.0.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[   6/ 155] blk.0.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[   7/ 155] blk.0.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[   8/ 155] blk.0.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     1.66 MiB ->     1.28 MiB
+[   9/ 155] blk.0.ffn_down.weight                - [  6848,   1280,      1,      1], type =   q8_0, size =    8.882 MiB
+[  10/ 155] blk.0.ffn_gate.weight                - [  1280,   6848,      1,      1], type =   q8_0, converting to q4_K .. size =     8.88 MiB ->     4.70 MiB
+[  11/ 155] blk.0.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  12/ 155] blk.0.ffn_up.weight                  - [  1280,   6848,      1,      1], type =   q8_0, converting to q4_K .. size =     8.88 MiB ->     4.70 MiB
+[  13/ 155] blk.1.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  14/ 155] blk.1.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  15/ 155] blk.1.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  16/ 155] blk.1.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  17/ 155] blk.1.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  18/ 155] blk.1.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, converting to q5_0 .. size =    74.38 MiB ->    48.12 MiB
+[  19/ 155] blk.1.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  20/ 155] blk.1.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  21/ 155] blk.1.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[  22/ 155] blk.1.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  23/ 155] blk.1.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  24/ 155] blk.1.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  25/ 155] blk.1.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  26/ 155] blk.2.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  27/ 155] blk.2.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  28/ 155] blk.2.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  29/ 155] blk.2.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  30/ 155] blk.2.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  31/ 155] blk.2.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, converting to q5_0 .. size =    74.38 MiB ->    48.12 MiB
+[  32/ 155] blk.2.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  33/ 155] blk.2.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  34/ 155] blk.2.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[  35/ 155] blk.2.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  36/ 155] blk.2.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  37/ 155] blk.2.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  38/ 155] blk.2.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  39/ 155] blk.3.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  40/ 155] blk.3.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  41/ 155] blk.3.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  42/ 155] blk.3.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  43/ 155] blk.3.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     1.66 MiB ->     1.28 MiB
+[  44/ 155] blk.3.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, size =   74.375 MiB
+[  45/ 155] blk.3.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     2.32 MiB ->     1.79 MiB
+[  46/ 155] blk.3.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  47/ 155] blk.3.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[  48/ 155] blk.3.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  49/ 155] blk.3.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  50/ 155] blk.3.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  51/ 155] blk.3.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  52/ 155] blk.4.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  53/ 155] blk.4.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  54/ 155] blk.4.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  55/ 155] blk.4.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  56/ 155] blk.4.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  57/ 155] blk.4.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, converting to q5_0 .. size =    74.38 MiB ->    48.12 MiB
+[  58/ 155] blk.4.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  59/ 155] blk.4.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  60/ 155] blk.4.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[  61/ 155] blk.4.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  62/ 155] blk.4.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  63/ 155] blk.4.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  64/ 155] blk.4.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  65/ 155] blk.5.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  66/ 155] blk.5.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  67/ 155] blk.5.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  68/ 155] blk.5.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  69/ 155] blk.5.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  70/ 155] blk.5.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, converting to q5_0 .. size =    74.38 MiB ->    48.12 MiB
+[  71/ 155] blk.5.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  72/ 155] blk.5.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  73/ 155] blk.5.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[  74/ 155] blk.5.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  75/ 155] blk.5.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  76/ 155] blk.5.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  77/ 155] blk.5.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  78/ 155] blk.6.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  79/ 155] blk.6.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  80/ 155] blk.6.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  81/ 155] blk.6.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  82/ 155] blk.6.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     1.66 MiB ->     1.28 MiB
+[  83/ 155] blk.6.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, size =   74.375 MiB
+[  84/ 155] blk.6.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     2.32 MiB ->     1.79 MiB
+[  85/ 155] blk.6.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  86/ 155] blk.6.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[  87/ 155] blk.6.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  88/ 155] blk.6.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  89/ 155] blk.6.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  90/ 155] blk.6.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  91/ 155] blk.7.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  92/ 155] blk.7.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[  93/ 155] blk.7.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  94/ 155] blk.7.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  95/ 155] blk.7.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[  96/ 155] blk.7.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, converting to q5_0 .. size =    74.38 MiB ->    48.12 MiB
+[  97/ 155] blk.7.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[  98/ 155] blk.7.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[  99/ 155] blk.7.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[ 100/ 155] blk.7.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 101/ 155] blk.7.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 102/ 155] blk.7.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 103/ 155] blk.7.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 104/ 155] blk.8.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 105/ 155] blk.8.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 106/ 155] blk.8.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 107/ 155] blk.8.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 108/ 155] blk.8.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 109/ 155] blk.8.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, converting to q5_0 .. size =    74.38 MiB ->    48.12 MiB
+[ 110/ 155] blk.8.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 111/ 155] blk.8.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 112/ 155] blk.8.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[ 113/ 155] blk.8.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 114/ 155] blk.8.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 115/ 155] blk.8.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 116/ 155] blk.8.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 117/ 155] blk.9.attn_k.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 118/ 155] blk.9.attn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 119/ 155] blk.9.attn_output.weight             - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 120/ 155] blk.9.attn_q.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 121/ 155] blk.9.attn_v.weight                  - [  1280,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     1.66 MiB ->     1.28 MiB
+[ 122/ 155] blk.9.ffn_down_exps.weight           - [   896,   1280,     64,      1], type =   q8_0, size =   74.375 MiB
+[ 123/ 155] blk.9.ffn_down_shexp.weight          - [  1792,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     2.32 MiB ->     1.79 MiB
+[ 124/ 155] blk.9.ffn_gate_exps.weight           - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 125/ 155] blk.9.ffn_gate_inp.weight            - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[ 126/ 155] blk.9.ffn_gate_shexp.weight          - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 127/ 155] blk.9.ffn_norm.weight                - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 128/ 155] blk.9.ffn_up_exps.weight             - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 129/ 155] blk.9.ffn_up_shexp.weight            - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 130/ 155] blk.10.attn_k.weight                 - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 131/ 155] blk.10.attn_norm.weight              - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 132/ 155] blk.10.attn_output.weight            - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 133/ 155] blk.10.attn_q.weight                 - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 134/ 155] blk.10.attn_v.weight                 - [  1280,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     1.66 MiB ->     1.28 MiB
+[ 135/ 155] blk.10.ffn_down_exps.weight          - [   896,   1280,     64,      1], type =   q8_0, size =   74.375 MiB
+[ 136/ 155] blk.10.ffn_down_shexp.weight         - [  1792,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     2.32 MiB ->     1.79 MiB
+[ 137/ 155] blk.10.ffn_gate_exps.weight          - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 138/ 155] blk.10.ffn_gate_inp.weight           - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[ 139/ 155] blk.10.ffn_gate_shexp.weight         - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 140/ 155] blk.10.ffn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 141/ 155] blk.10.ffn_up_exps.weight            - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 142/ 155] blk.10.ffn_up_shexp.weight           - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 143/ 155] blk.11.attn_k.weight                 - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 144/ 155] blk.11.attn_norm.weight              - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 145/ 155] blk.11.attn_output.weight            - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 146/ 155] blk.11.attn_q.weight                 - [  1280,   1280,      1,      1], type =   q8_0, converting to q4_K .. size =     1.66 MiB ->     0.88 MiB
+[ 147/ 155] blk.11.attn_v.weight                 - [  1280,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     1.66 MiB ->     1.28 MiB
+[ 148/ 155] blk.11.ffn_down_exps.weight          - [   896,   1280,     64,      1], type =   q8_0, size =   74.375 MiB
+[ 149/ 155] blk.11.ffn_down_shexp.weight         - [  1792,   1280,      1,      1], type =   q8_0, converting to q6_K .. size =     2.32 MiB ->     1.79 MiB
+[ 150/ 155] blk.11.ffn_gate_exps.weight          - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 151/ 155] blk.11.ffn_gate_inp.weight           - [  1280,     64,      1,      1], type =    f32, size =    0.312 MiB
+[ 152/ 155] blk.11.ffn_gate_shexp.weight         - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+[ 153/ 155] blk.11.ffn_norm.weight               - [  1280,      1,      1,      1], type =    f32, size =    0.005 MiB
+[ 154/ 155] blk.11.ffn_up_exps.weight            - [  1280,    896,     64,      1], type =   q8_0, converting to q4_K .. size =    74.38 MiB ->    39.38 MiB
+[ 155/ 155] blk.11.ffn_up_shexp.weight           - [  1280,   1792,      1,      1], type =   q8_0, converting to q4_K .. size =     2.32 MiB ->     1.23 MiB
+llama_model_quantize_impl: model size  =  2976.32 MiB (8.51 BPW)
+llama_model_quantize_impl: quant size  =  1854.98 MiB (5.30 BPW)
+llama_model_quantize_impl: WARNING: 12 of 155 tensor(s) required fallback quantization

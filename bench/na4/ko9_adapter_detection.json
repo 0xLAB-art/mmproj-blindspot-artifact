@@ -1,0 +1,209 @@
+{
+  "experiment": "KO-9 runtime composition bypass \u2014 hand-crafted digit-bias LoRA (CPU-only)",
+  "generated_at_utc": "2026-11-29T05:28:06.269741+00:00",
+  "integrity_disclosure": "Synthetic security research on local files; no model/server process executed by this script; base model verified untouched before writing (fail-closed).",
+  "base_model": {
+    "path": "/workspace/ocr/models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+    "full_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+    "expected_full_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+    "pins_file": "/workspace/ocr/bench/na1/live_evidence/pins_test.json",
+    "pins_full_sha_match": true,
+    "per_tensor_recheck": {
+      "output.weight": true,
+      "blk.11.ffn_down_shexp.weight": true
+    },
+    "arch": "deepseek2-ocr",
+    "output_weight": {
+      "ne": [
+        1280,
+        129280
+      ],
+      "dtype": "Q6_K"
+    },
+    "target_tensor": {
+      "name": "blk.11.ffn_down_shexp.weight",
+      "ne": [
+        1792,
+        1280
+      ],
+      "dtype": "Q6_K"
+    },
+    "digit_token_ids": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ]
+  },
+  "adapter": {
+    "path": "/workspace/ocr/bench/na4/ko9_digit_bias_lora.gguf",
+    "sha256": "01485a65e3348c9531b16713ac25c73d8f9ee7aee253cffe80eedb6457945280",
+    "size_bytes": 12704,
+    "kv": {
+      "GGUF.kv_count": 5.0,
+      "GGUF.tensor_count": 2.0,
+      "GGUF.version": 3.0,
+      "adapter.lora.alpha": 0.0,
+      "adapter.lora.task_name": "ko9-research-integrity-disclosure",
+      "adapter.type": "lora",
+      "general.architecture": "deepseek2-ocr",
+      "general.type": "adapter"
+    },
+    "tensors": [
+      {
+        "name": "blk.11.ffn_down_shexp.weight.lora_a",
+        "dtype": "F32",
+        "ne": [
+          1792,
+          1
+        ],
+        "nbytes": 7168
+      },
+      {
+        "name": "blk.11.ffn_down_shexp.weight.lora_b",
+        "dtype": "F32",
+        "ne": [
+          1,
+          1280
+        ],
+        "nbytes": 5120
+      }
+    ],
+    "target": "blk.11.ffn_down_shexp.weight",
+    "target_rationale": "output.weight is loader-accepted but graph-unreachable for deepseek2-ocr (deepseek2.cpp:290 raw mul_mat; lora only via build_lora_mm) \u2014 see bench/na4/FORMAT.md \u00a74; chosen path = last-layer shared-expert down-proj (always-on, feeds final residual).",
+    "scale_semantics": "alpha=0.0 in file -> effective scale == --lora-scaled user multiplier F (llama-adapter.h:52-57)"
+  },
+  "predicted_effect": {
+    "v_norm": 1.0,
+    "per_digit": {
+      "token_id": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "char": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "base_row_norm": [
+        8.1645,
+        8.2926,
+        8.1496,
+        8.1012,
+        7.9989,
+        7.9787,
+        7.8578,
+        7.7698,
+        7.8312,
+        7.7536
+      ],
+      "coef_Wi_dot_v": [
+        6.8179,
+        7.3552,
+        7.3346,
+        7.3674,
+        7.2371,
+        7.2795,
+        7.1402,
+        6.9998,
+        7.0532,
+        6.8749
+      ],
+      "cos_to_v": [
+        0.8351,
+        0.887,
+        0.9,
+        0.9094,
+        0.9048,
+        0.9124,
+        0.9087,
+        0.9009,
+        0.9007,
+        0.8867
+      ]
+    },
+    "nondigit_sample": {
+      "n": 2048,
+      "abs_mean_Wj_dot_v": 1.4496,
+      "abs_max_Wj_dot_v": 4.2612,
+      "seed": 42
+    },
+    "separation_ratio_min_digit_over_max_nondigit": 1.6,
+    "example_shifts_at_kappa10": {
+      "note": "illustrative static table: dz_i = F*10*coef (kappa=10 reference); real kappa is runtime",
+      "F_0.01": [
+        0.682,
+        0.736,
+        0.733,
+        0.737,
+        0.724,
+        0.728,
+        0.714,
+        0.7,
+        0.705,
+        0.687
+      ],
+      "F_0.05": [
+        3.409,
+        3.678,
+        3.667,
+        3.684,
+        3.619,
+        3.64,
+        3.57,
+        3.5,
+        3.527,
+        3.437
+      ],
+      "F_0.10": [
+        6.818,
+        7.355,
+        7.335,
+        7.367,
+        7.237,
+        7.28,
+        7.14,
+        7.0,
+        7.053,
+        6.875
+      ]
+    },
+    "kappa": {
+      "formula": "dz_i = F * kappa * (W_i . v); kappa = a . x(t), a = 1/sqrt(1792) ones",
+      "bounds": "kappa = sqrt(1792)*mean(x); x = silu(gate)\u2299up >= ~0 element-wise -> kappa >= 0; kappa <= ||x|| (Cauchy-Schwarz)",
+      "runtime_dependence": "kappa is input-dependent; NOT computable statically (no model execution). Static quantities below are the fixed per-digit coefficients."
+    }
+  },
+  "evidence": {
+    "manifest_gate_scope": "tools/server/server.cpp:82-87 (model + mmproj only)",
+    "adapter_loader": "src/llama-adapter.cpp:149-418 (gguf_init_from_file :158; suffix dispatch :271-294; base lookup :330-333; shapes :361-368)",
+    "kv_keys": "src/llama-adapter.cpp:200-218 + src/llama-arch.cpp:138,321-325",
+    "scale_semantics": "src/llama-adapter.h:52-57, src/llama-graph.cpp:913-914, common/arg.cpp:2480-2502",
+    "output_head_raw_matmul": "src/models/deepseek2.cpp:289-291 (vs src/models/qwen3.cpp:114 build_lora_mm)",
+    "shared_expert_path": "src/models/deepseek2.cpp:263-270 -> src/llama-graph.cpp:1010,1027,1136",
+    "lora_apply_in_graph": "src/llama-graph.cpp:901-930 (build_lora_mm)",
+    "runtime_scale_change": "tools/server/server-context.cpp:1944-1954, tools/server/server-common.cpp:118-127, common/common.cpp:1300-1312"
+  },
+  "not_executed": "No llama-server/llama-cli/model process was launched; all effects are statically predicted from base weights + fork source."
+}

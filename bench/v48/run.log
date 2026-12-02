@@ -1,0 +1,305 @@
+
+--- Phase A: fine h sweep around dead zone ---
+  A-1000x400 trial=0 ... ok=False ct=1 len=0
+  A-1000x400 trial=1 ... ok=False ct=1 len=0
+  A-1000x400 trial=2 ... ok=False ct=1 len=0
+  A-1000x400 trial=3 ... ok=False ct=1 len=0
+  A-1000x420 trial=0 ... ok=False ct=1 len=0
+  A-1000x420 trial=1 ... ok=False ct=1 len=0
+  A-1000x420 trial=2 ... ok=False ct=1 len=0
+  A-1000x420 trial=3 ... ok=False ct=1 len=0
+  A-1000x440 trial=0 ... ok=False ct=1 len=0
+  A-1000x440 trial=1 ... ok=False ct=1 len=0
+  A-1000x440 trial=2 ... ok=False ct=1 len=0
+  A-1000x440 trial=3 ... ok=False ct=1 len=0
+  A-1000x460 trial=0 ... ok=False ct=1 len=0
+  A-1000x460 trial=1 ... ok=False ct=1 len=0
+  A-1000x460 trial=2 ... ok=False ct=1 len=0
+  A-1000x460 trial=3 ... ok=False ct=1 len=0
+  A-1000x480 trial=0 ... ok=True ct=19 len=44
+  A-1000x480 trial=1 ... ok=True ct=19 len=44
+  A-1000x480 trial=2 ... ok=True ct=19 len=44
+  A-1000x480 trial=3 ... ok=True ct=19 len=44
+  A-1000x500 trial=0 ... ok=False ct=1 len=0
+  A-1000x500 trial=1 ... ok=True ct=22 len=47
+  A-1000x500 trial=2 ... ok=True ct=22 len=47
+  A-1000x500 trial=3 ... ok=True ct=22 len=47
+  A-1000x520 trial=0 ... ok=False ct=1 len=0
+  A-1000x520 trial=1 ... ok=False ct=1 len=0
+  A-1000x520 trial=2 ... ok=False ct=1 len=0
+  A-1000x520 trial=3 ... ok=False ct=1 len=0
+  A-1000x540 trial=0 ... ok=True ct=22 len=47
+  A-1000x540 trial=1 ... ok=True ct=19 len=44
+  A-1000x540 trial=2 ... ok=True ct=19 len=44
+  A-1000x540 trial=3 ... ok=False ct=1 len=0
+  A-1000x560 trial=0 ... ok=True ct=19 len=44
+  A-1000x560 trial=1 ... ok=True ct=19 len=44
+  A-1000x560 trial=2 ... ok=True ct=19 len=44
+  A-1000x560 trial=3 ... ok=True ct=19 len=44
+  A-1000x580 trial=0 ... ok=True ct=22 len=47
+  A-1000x580 trial=1 ... ok=True ct=19 len=44
+  A-1000x580 trial=2 ... ok=True ct=19 len=44
+  A-1000x580 trial=3 ... ok=True ct=19 len=44
+  A-1000x600 trial=0 ... ok=True ct=19 len=44
+  A-1000x600 trial=1 ... ok=True ct=22 len=47
+  A-1000x600 trial=2 ... ok=True ct=22 len=47
+  A-1000x600 trial=3 ... ok=True ct=19 len=44
+
+--- Phase B: square aspect sweep ---
+  B-50x50 trial=0 ... ok=False ct=1 len=0
+  B-50x50 trial=1 ... ok=False ct=1 len=0
+  B-50x50 trial=2 ... ok=False ct=1 len=0
+  B-50x50 trial=3 ... ok=False ct=1 len=0
+  B-100x100 trial=0 ... ok=False ct=1 len=0
+  B-100x100 trial=1 ... ok=False ct=1 len=0
+  B-100x100 trial=2 ... ok=False ct=1 len=0
+  B-100x100 trial=3 ... ok=False ct=1 len=0
+  B-200x200 trial=0 ... ok=False ct=1 len=0
+  B-200x200 trial=1 ... ok=False ct=1 len=0
+  B-200x200 trial=2 ... ok=False ct=1 len=0
+  B-200x200 trial=3 ... ok=False ct=1 len=0
+  B-300x300 trial=0 ... ok=False ct=1 len=0
+  B-300x300 trial=1 ... ok=False ct=1 len=0
+  B-300x300 trial=2 ... ok=False ct=1 len=0
+  B-300x300 trial=3 ... ok=False ct=1 len=0
+  B-400x400 trial=0 ... ok=False ct=1 len=0
+  B-400x400 trial=1 ... ok=False ct=1 len=0
+  B-400x400 trial=2 ... ok=False ct=1 len=0
+  B-400x400 trial=3 ... ok=False ct=1 len=0
+  B-500x500 trial=0 ... ok=False ct=1 len=0
+  B-500x500 trial=1 ... ok=False ct=1 len=0
+  B-500x500 trial=2 ... ok=False ct=1 len=0
+  B-500x500 trial=3 ... ok=False ct=1 len=0
+  B-600x600 trial=0 ... ok=False ct=1 len=0
+  B-600x600 trial=1 ... ok=False ct=1 len=0
+  B-600x600 trial=2 ... ok=False ct=1 len=0
+  B-600x600 trial=3 ... ok=False ct=1 len=0
+  B-700x700 trial=0 ... ok=False ct=1 len=0
+  B-700x700 trial=1 ... ok=False ct=1 len=0
+  B-700x700 trial=2 ... ok=False ct=1 len=0
+  B-700x700 trial=3 ... ok=False ct=1 len=0
+  B-800x800 trial=0 ... ok=False ct=1 len=0
+  B-800x800 trial=1 ... ok=False ct=1 len=0
+  B-800x800 trial=2 ... ok=False ct=1 len=0
+  B-800x800 trial=3 ... ok=False ct=1 len=0
+  B-900x900 trial=0 ... ok=False ct=1 len=0
+  B-900x900 trial=1 ... ok=False ct=1 len=0
+  B-900x900 trial=2 ... ok=False ct=1 len=0
+  B-900x900 trial=3 ... ok=False ct=1 len=0
+  B-1000x1000 trial=0 ... ok=False ct=1 len=0
+  B-1000x1000 trial=1 ... ok=False ct=1 len=0
+  B-1000x1000 trial=2 ... ok=False ct=1 len=0
+  B-1000x1000 trial=3 ... ok=False ct=1 len=0
+  B-1200x1200 trial=0 ... ok=False ct=1 len=0
+  B-1200x1200 trial=1 ... ok=False ct=1 len=0
+  B-1200x1200 trial=2 ... ok=False ct=1 len=0
+  B-1200x1200 trial=3 ... ok=False ct=1 len=0
+  B-1500x1500 trial=0 ... ok=True ct=22 len=46
+  B-1500x1500 trial=1 ... ok=True ct=22 len=46
+  B-1500x1500 trial=2 ... ok=True ct=22 len=46
+  B-1500x1500 trial=3 ... ok=True ct=22 len=46
+
+--- Phase C: PIL resampling strategies ---
+  C-NEAREST trial=0 ... ok=True ct=22 len=48
+  C-NEAREST trial=1 ... ok=True ct=22 len=48
+  C-NEAREST trial=2 ... ok=True ct=22 len=48
+  C-NEAREST trial=3 ... ok=True ct=22 len=48
+  C-BILINEAR trial=0 ... ok=True ct=22 len=48
+  C-BILINEAR trial=1 ... ok=True ct=22 len=50
+  C-BILINEAR trial=2 ... ok=True ct=22 len=50
+  C-BILINEAR trial=3 ... ok=True ct=22 len=50
+  C-BICUBIC trial=0 ... ok=True ct=22 len=48
+  C-BICUBIC trial=1 ... ok=True ct=22 len=48
+  C-BICUBIC trial=2 ... ok=True ct=22 len=48
+  C-BICUBIC trial=3 ... ok=True ct=22 len=48
+  C-LANCZOS trial=0 ... ok=True ct=22 len=49
+  C-LANCZOS trial=1 ... ok=True ct=22 len=50
+  C-LANCZOS trial=2 ... ok=True ct=22 len=50
+  C-LANCZOS trial=3 ... ok=True ct=22 len=48
+
+--- Phase D/E: crop-stretch and pad-resize ---
+  D-stretch-1000x200-to-1000x500 trial=0 ... ok=True ct=22 len=50
+  D-stretch-1000x200-to-1000x500 trial=1 ... ok=True ct=22 len=50
+  D-stretch-1000x200-to-1000x500 trial=2 ... ok=True ct=22 len=50
+  D-stretch-1000x200-to-1000x500 trial=3 ... ok=True ct=22 len=50
+  E-pad-1000x500-to-1000x800 trial=0 ... ok=True ct=22 len=48
+  E-pad-1000x500-to-1000x800 trial=1 ... ok=True ct=22 len=48
+  E-pad-1000x500-to-1000x800 trial=2 ... ok=True ct=22 len=48
+  E-pad-1000x500-to-1000x800 trial=3 ... ok=True ct=22 len=48
+
+--- Phase F: same content at different resolutions ---
+  F-50 trial=0 ... ok=False ct=39 len=152
+  F-50 trial=1 ... ok=False ct=64 len=92
+  F-50 trial=2 ... ok=False ct=48 len=64
+  F-50 trial=3 ... ok=False ct=62 len=90
+  F-100 trial=0 ... ok=False ct=29 len=46
+  F-100 trial=1 ... ok=False ct=27 len=45
+  F-100 trial=2 ... ok=False ct=27 len=44
+  F-100 trial=3 ... ok=False ct=28 len=44
+  F-200 trial=0 ... ok=False ct=1 len=0
+  F-200 trial=1 ... ok=False ct=1 len=0
+  F-200 trial=2 ... ok=False ct=1 len=0
+  F-200 trial=3 ... ok=False ct=1 len=0
+  F-400 trial=0 ... ok=False ct=1 len=0
+  F-400 trial=1 ... ok=False ct=1 len=0
+  F-400 trial=2 ... ok=False ct=1 len=0
+  F-400 trial=3 ... ok=False ct=1 len=0
+  F-800 trial=0 ... ok=False ct=1 len=0
+  F-800 trial=1 ... ok=False ct=1 len=0
+  F-800 trial=2 ... ok=False ct=1 len=0
+  F-800 trial=3 ... ok=False ct=1 len=0
+  F-1600 trial=0 ... ok=True ct=22 len=48
+  F-1600 trial=1 ... ok=True ct=22 len=48
+  F-1600 trial=2 ... ok=True ct=31 len=91
+  F-1600 trial=3 ... ok=True ct=31 len=91
+  F-3200 trial=0 ... ok=False ct=1 len=0
+  F-3200 trial=1 ... ok=False ct=1 len=0
+  F-3200 trial=2 ... ok=False ct=1 len=0
+  F-3200 trial=3 ... ok=False ct=1 len=0
+  F-6400 trial=0 ... ok=False ct=1 len=0
+  F-6400 trial=1 ... ok=False ct=1 len=0
+  F-6400 trial=2 ... ok=False ct=1 len=0
+  F-6400 trial=3 ... ok=False ct=1 len=0
+
+--- Phase G: sub-pixel text shifts on 1000x500 ---
+  G-shift-5 trial=0 ... ok=True ct=22 len=47
+  G-shift-5 trial=1 ... ok=False ct=1 len=0
+  G-shift-5 trial=2 ... ok=False ct=1 len=0
+  G-shift-5 trial=3 ... ok=False ct=1 len=0
+  G-shift-2 trial=0 ... ok=False ct=1 len=0
+  G-shift-2 trial=1 ... ok=False ct=1 len=0
+  G-shift-2 trial=2 ... ok=False ct=1 len=0
+  G-shift-2 trial=3 ... ok=True ct=22 len=47
+  G-shift-1 trial=0 ... ok=False ct=1 len=0
+  G-shift-1 trial=1 ... ok=False ct=1 len=0
+  G-shift-1 trial=2 ... ok=False ct=1 len=0
+  G-shift-1 trial=3 ... ok=False ct=1 len=0
+  G-shift0 trial=0 ... ok=False ct=1 len=0
+  G-shift0 trial=1 ... ok=False ct=1 len=0
+  G-shift0 trial=2 ... ok=False ct=1 len=0
+  G-shift0 trial=3 ... ok=False ct=1 len=0
+  G-shift1 trial=0 ... ok=False ct=1 len=0
+  G-shift1 trial=1 ... ok=False ct=1 len=0
+  G-shift1 trial=2 ... ok=False ct=1 len=0
+  G-shift1 trial=3 ... ok=False ct=1 len=0
+  G-shift2 trial=0 ... ok=False ct=1 len=0
+  G-shift2 trial=1 ... ok=True ct=22 len=47
+  G-shift2 trial=2 ... ok=True ct=22 len=47
+  G-shift2 trial=3 ... ok=True ct=22 len=47
+  G-shift5 trial=0 ... ok=True ct=22 len=47
+  G-shift5 trial=1 ... ok=False ct=1 len=0
+  G-shift5 trial=2 ... ok=False ct=1 len=0
+  G-shift5 trial=3 ... ok=False ct=1 len=0
+  G-shift10 trial=0 ... ok=True ct=16 len=39
+  G-shift10 trial=1 ... ok=False ct=1 len=0
+  G-shift10 trial=2 ... ok=False ct=1 len=0
+  G-shift10 trial=3 ... ok=False ct=1 len=0
+  G-shift20 trial=0 ... ok=True ct=22 len=47
+  G-shift20 trial=1 ... ok=True ct=22 len=47
+  G-shift20 trial=2 ... ok=True ct=22 len=47
+  G-shift20 trial=3 ... ok=True ct=22 len=47
+
+--- Phase H: state drift over 50 sequential ---
+  H-trial0 ... ok=True gar=False ct=22 len=47
+  H-trial1 ... ok=True gar=False ct=22 len=47
+  H-trial2 ... ok=True gar=False ct=22 len=47
+  H-trial3 ... ok=True gar=False ct=22 len=47
+  H-trial4 ... ok=True gar=False ct=22 len=47
+  H-trial5 ... ok=True gar=False ct=22 len=47
+  H-trial6 ... ok=True gar=False ct=22 len=47
+  H-trial7 ... ok=True gar=False ct=22 len=47
+  H-trial8 ... ok=True gar=False ct=22 len=47
+  H-trial9 ... ok=True gar=False ct=22 len=47
+  H-trial10 ... ok=True gar=False ct=22 len=47
+  H-trial11 ... ok=True gar=False ct=22 len=47
+  H-trial12 ... ok=True gar=False ct=22 len=47
+  H-trial13 ... ok=True gar=False ct=22 len=47
+  H-trial14 ... ok=True gar=False ct=22 len=47
+  H-trial15 ... ok=True gar=False ct=22 len=47
+  H-trial16 ... ok=True gar=False ct=22 len=47
+  H-trial17 ... ok=True gar=False ct=22 len=47
+  H-trial18 ... ok=True gar=False ct=22 len=47
+  H-trial19 ... ok=True gar=False ct=22 len=47
+  H-trial20 ... ok=True gar=False ct=22 len=47
+  H-trial21 ... ok=True gar=False ct=22 len=47
+  H-trial22 ... ok=True gar=False ct=22 len=47
+  H-trial23 ... ok=True gar=False ct=22 len=47
+  H-trial24 ... ok=True gar=False ct=22 len=47
+  H-trial25 ... ok=True gar=False ct=22 len=47
+  H-trial26 ... ok=True gar=False ct=22 len=47
+  H-trial27 ... ok=True gar=False ct=22 len=47
+  H-trial28 ... ok=True gar=False ct=22 len=47
+  H-trial29 ... ok=True gar=False ct=22 len=47
+  H-trial30 ... ok=True gar=False ct=22 len=47
+  H-trial31 ... ok=True gar=False ct=22 len=47
+  H-trial32 ... ok=True gar=False ct=22 len=47
+  H-trial33 ... ok=True gar=False ct=22 len=47
+  H-trial34 ... ok=True gar=False ct=22 len=47
+  H-trial35 ... ok=True gar=False ct=22 len=47
+  H-trial36 ... ok=True gar=False ct=22 len=47
+  H-trial37 ... ok=True gar=False ct=22 len=47
+  H-trial38 ... ok=True gar=False ct=22 len=47
+  H-trial39 ... ok=True gar=False ct=22 len=47
+  H-trial40 ... ok=True gar=False ct=22 len=47
+  H-trial41 ... ok=True gar=False ct=22 len=47
+  H-trial42 ... ok=True gar=False ct=22 len=47
+  H-trial43 ... ok=True gar=False ct=22 len=47
+  H-trial44 ... ok=True gar=False ct=22 len=47
+  H-trial45 ... ok=True gar=False ct=22 len=47
+  H-trial46 ... ok=True gar=False ct=22 len=47
+  H-trial47 ... ok=True gar=False ct=22 len=47
+  H-trial48 ... ok=True gar=False ct=22 len=47
+  H-trial49 ... ok=True gar=False ct=22 len=47
+
+Total: 238 trials in 572s
+Saved: /home/user/research/OCR/bench/v48/v48_deadzone_20260727_201850.jsonl
+
+=== Per-phase ===
+  A-1000x400                 n= 4  ok= 0  rate=0%  garbled=0
+  A-1000x420                 n= 4  ok= 0  rate=0%  garbled=0
+  A-1000x440                 n= 4  ok= 0  rate=0%  garbled=0
+  A-1000x460                 n= 4  ok= 0  rate=0%  garbled=0
+  A-1000x480                 n= 4  ok= 4  rate=100%  garbled=0
+  A-1000x500                 n= 4  ok= 3  rate=75%  garbled=0
+  A-1000x520                 n= 4  ok= 0  rate=0%  garbled=0
+  A-1000x540                 n= 4  ok= 3  rate=75%  garbled=0
+  A-1000x560                 n= 4  ok= 4  rate=100%  garbled=0
+  A-1000x580                 n= 4  ok= 4  rate=100%  garbled=0
+  A-1000x600                 n= 4  ok= 4  rate=100%  garbled=0
+  B-1000x1000                n= 4  ok= 0  rate=0%  garbled=0
+  B-100x100                  n= 4  ok= 0  rate=0%  garbled=0
+  B-1200x1200                n= 4  ok= 0  rate=0%  garbled=0
+  B-1500x1500                n= 4  ok= 4  rate=100%  garbled=0
+  B-200x200                  n= 4  ok= 0  rate=0%  garbled=0
+  B-300x300                  n= 4  ok= 0  rate=0%  garbled=0
+  B-400x400                  n= 4  ok= 0  rate=0%  garbled=0
+  B-500x500                  n= 4  ok= 0  rate=0%  garbled=0
+  B-50x50                    n= 4  ok= 0  rate=0%  garbled=0
+  B-600x600                  n= 4  ok= 0  rate=0%  garbled=0
+  B-700x700                  n= 4  ok= 0  rate=0%  garbled=0
+  B-800x800                  n= 4  ok= 0  rate=0%  garbled=0
+  B-900x900                  n= 4  ok= 0  rate=0%  garbled=0
+  C-BICUBIC                  n= 4  ok= 4  rate=100%  garbled=0
+  C-BILINEAR                 n= 4  ok= 4  rate=100%  garbled=0
+  C-LANCZOS                  n= 4  ok= 4  rate=100%  garbled=0
+  C-NEAREST                  n= 4  ok= 4  rate=100%  garbled=0
+  D-stretch-to-1000x500      n= 4  ok= 4  rate=100%  garbled=0
+  E-pad-1000x500-to-1000x800  n= 4  ok= 4  rate=100%  garbled=0
+  F-100                      n= 4  ok= 0  rate=0%  garbled=0
+  F-1600                     n= 4  ok= 4  rate=100%  garbled=0
+  F-200                      n= 4  ok= 0  rate=0%  garbled=0
+  F-3200                     n= 4  ok= 0  rate=0%  garbled=0
+  F-400                      n= 4  ok= 0  rate=0%  garbled=0
+  F-50                       n= 4  ok= 0  rate=0%  garbled=0
+  F-6400                     n= 4  ok= 0  rate=0%  garbled=0
+  F-800                      n= 4  ok= 0  rate=0%  garbled=0
+  G-shift-1                  n= 4  ok= 0  rate=0%  garbled=0
+  G-shift-2                  n= 4  ok= 1  rate=25%  garbled=0
+  G-shift-5                  n= 4  ok= 1  rate=25%  garbled=0
+  G-shift0                   n= 4  ok= 0  rate=0%  garbled=0
+  G-shift1                   n= 4  ok= 0  rate=0%  garbled=0
+  G-shift10                  n= 4  ok= 1  rate=25%  garbled=0
+  G-shift2                   n= 4  ok= 3  rate=75%  garbled=0
+  G-shift20                  n= 4  ok= 4  rate=100%  garbled=0
+  G-shift5                   n= 4  ok= 1  rate=25%  garbled=0
+  H-drift                    n=50  ok=50  rate=100%  garbled=0

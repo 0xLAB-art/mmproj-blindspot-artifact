@@ -1,0 +1,313 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7786 MiB):
+  Device 0: Quadro RTX 4000, compute capability 7.5, VMM: yes, VRAM: 7786 MiB
+main: n_parallel is set to auto, using n_parallel = 4 and kv_unified = true
+build: 8664 (95cc56658) with GNU 13.3.0 for Linux x86_64
+system info: n_threads = 6, n_threads_batch = 6, total_threads = 12
+
+system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 750 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+Running without SSL
+init: using 11 threads for HTTP server
+start: binding port with default address family
+main: loading model
+srv    load_model: loading model 'models/qwen2vl/Qwen2-VL-2B-Instruct-Q4_K_M_detok_swap.gguf'
+common_init_result: fitting params to device memory, for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on
+llama_params_fit_impl: projected to use 482 MiB of device memory vs. 7677 MiB of free device memory
+llama_params_fit_impl: will leave 7195 >= 1024 MiB of free device memory, no changes needed
+llama_params_fit: successfully fit params to free device memory
+llama_params_fit: fitting params to free memory took 0.62 seconds
+llama_model_load_from_file_impl: using device CUDA0 (Quadro RTX 4000) (0000:01:00.0) - 7677 MiB free
+llama_model_loader: loaded meta data with 33 key-value pairs and 338 tensors from models/qwen2vl/Qwen2-VL-2B-Instruct-Q4_K_M_detok_swap.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen2vl
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Qwen2 VL 2B Instruct
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+llama_model_loader: - kv   4:                           general.basename str              = Qwen2-VL
+llama_model_loader: - kv   5:                         general.size_label str              = 2B
+llama_model_loader: - kv   6:                            general.license str              = apache-2.0
+llama_model_loader: - kv   7:                   general.base_model.count u32              = 1
+llama_model_loader: - kv   8:                  general.base_model.0.name str              = Qwen2 VL 2B
+llama_model_loader: - kv   9:          general.base_model.0.organization str              = Qwen
+llama_model_loader: - kv  10:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2-VL-2B
+llama_model_loader: - kv  11:                               general.tags arr[str,2]       = ["multimodal", "image-text-to-text"]
+llama_model_loader: - kv  12:                          general.languages arr[str,1]       = ["en"]
+llama_model_loader: - kv  13:                        qwen2vl.block_count u32              = 28
+llama_model_loader: - kv  14:                     qwen2vl.context_length u32              = 32768
+llama_model_loader: - kv  15:                   qwen2vl.embedding_length u32              = 1536
+llama_model_loader: - kv  16:                qwen2vl.feed_forward_length u32              = 8960
+llama_model_loader: - kv  17:               qwen2vl.attention.head_count u32              = 12
+llama_model_loader: - kv  18:            qwen2vl.attention.head_count_kv u32              = 2
+llama_model_loader: - kv  19:                     qwen2vl.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv  20:   qwen2vl.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  21:            qwen2vl.rope.dimension_sections arr[i32,4]       = [16, 24, 24, 0]
+llama_model_loader: - kv  22:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  23:                         tokenizer.ggml.pre str              = qwen2
+llama_model_loader: - kv  24:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  25:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  26:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  27:                tokenizer.ggml.eos_token_id u32              = 151645
+llama_model_loader: - kv  28:            tokenizer.ggml.padding_token_id u32              = 151643
+llama_model_loader: - kv  29:                tokenizer.ggml.bos_token_id u32              = 151643
+llama_model_loader: - kv  30:                    tokenizer.chat_template str              = {% set image_count = namespace(value=...
+llama_model_loader: - kv  31:               general.quantization_version u32              = 2
+llama_model_loader: - kv  32:                          general.file_type u32              = 15
+llama_model_loader: - type  f32:  141 tensors
+llama_model_loader: - type q4_K:  168 tensors
+llama_model_loader: - type q6_K:   29 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 934.69 MiB (5.08 BPW) 
+load: 0 unused tokens
+load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+load: printing all EOG tokens:
+load:   - 128247 ('</s>')
+load:   - 151643 ('<|endoftext|>')
+load:   - 151645 ('<|im_end|>')
+load: special tokens cache size = 15
+load: token to piece cache size = 0.9309 MB
+print_info: arch                  = qwen2vl
+print_info: vocab_only            = 0
+print_info: no_alloc              = 0
+print_info: n_ctx_train           = 32768
+print_info: n_embd                = 1536
+print_info: n_embd_inp            = 1536
+print_info: n_layer               = 28
+print_info: n_head                = 12
+print_info: n_head_kv             = 2
+print_info: n_rot                 = 128
+print_info: n_swa                 = 0
+print_info: is_swa_any            = 0
+print_info: n_embd_head_k         = 128
+print_info: n_embd_head_v         = 128
+print_info: n_gqa                 = 6
+print_info: n_embd_k_gqa          = 256
+print_info: n_embd_v_gqa          = 256
+print_info: f_norm_eps            = 0.0e+00
+print_info: f_norm_rms_eps        = 1.0e-06
+print_info: f_clamp_kqv           = 0.0e+00
+print_info: f_max_alibi_bias      = 0.0e+00
+print_info: f_logit_scale         = 0.0e+00
+print_info: f_attn_scale          = 0.0e+00
+print_info: n_ff                  = 8960
+print_info: n_expert              = 0
+print_info: n_expert_used         = 0
+print_info: n_expert_groups       = 0
+print_info: n_group_used          = 0
+print_info: causal attn           = 1
+print_info: pooling type          = -1
+print_info: rope type             = 8
+print_info: rope scaling          = linear
+print_info: freq_base_train       = 1000000.0
+print_info: freq_scale_train      = 1
+print_info: n_ctx_orig_yarn       = 32768
+print_info: rope_yarn_log_mul     = 0.0000
+print_info: rope_finetuned        = unknown
+print_info: mrope sections        = [16, 24, 24, 0]
+print_info: model type            = 1.5B
+print_info: model params          = 1.54 B
+print_info: general.name          = Qwen2 VL 2B Instruct
+print_info: vocab type            = BPE
+print_info: n_vocab               = 151936
+print_info: n_merges              = 151387
+print_info: BOS token             = 151643 '<|endoftext|>'
+print_info: EOS token             = 151645 '<|im_end|>'
+print_info: EOT token             = 151645 '<|im_end|>'
+print_info: PAD token             = 151643 '<|endoftext|>'
+print_info: LF token              = 198 'Ċ'
+print_info: EOG token             = 128247 '</s>'
+print_info: EOG token             = 151643 '<|endoftext|>'
+print_info: EOG token             = 151645 '<|im_end|>'
+print_info: max token length      = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)
+load_tensors: offloading 0 repeating layers to GPU
+load_tensors: offloaded 0/29 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =   934.69 MiB
+..............................................................................
+common_init_result: added </s> logit bias = -inf
+common_init_result: added <|endoftext|> logit bias = -inf
+common_init_result: added <|im_end|> logit bias = -inf
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 4
+llama_context: n_ctx         = 4096
+llama_context: n_ctx_seq     = 4096
+llama_context: n_batch       = 2048
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = auto
+llama_context: kv_unified    = true
+llama_context: freq_base     = 1000000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:        CPU  output buffer size =     2.32 MiB
+llama_kv_cache:        CPU KV buffer size =   112.00 MiB
+llama_kv_cache: size =  112.00 MiB (  4096 cells,  28 layers,  4/1 seqs), K (f16):   56.00 MiB, V (f16):   56.00 MiB
+sched_reserve: reserving ...
+sched_reserve: Flash Attention was auto, set to enabled
+sched_reserve: resolving fused Gated Delta Net support:
+sched_reserve: fused Gated Delta Net (autoregressive) enabled
+sched_reserve: fused Gated Delta Net (chunked) enabled
+sched_reserve:      CUDA0 compute buffer size =   482.32 MiB
+sched_reserve:  CUDA_Host compute buffer size =    14.02 MiB
+sched_reserve: graph nodes  = 959
+sched_reserve: graph splits = 396 (with bs=512), 1 (with bs=1)
+sched_reserve: reserve took 13.42 ms, sched copies = 1
+common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+clip_model_loader: model name:   Qwen2 VL 2B Instruct
+clip_model_loader: description:  
+clip_model_loader: GGUF version: 3
+clip_model_loader: alignment:    32
+clip_model_loader: n_tensors:    520
+clip_model_loader: n_kv:         27
+
+clip_model_loader: has vision encoder
+clip_ctx: CLIP using CUDA0 backend
+load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+load_hparams: projector:          qwen2vl_merger
+load_hparams: n_embd:             1280
+load_hparams: n_head:             16
+load_hparams: n_ff:               1536
+load_hparams: n_layer:            32
+load_hparams: ffn_op:             gelu_quick
+load_hparams: projection_dim:     1536
+
+--- vision hparams ---
+load_hparams: image_size:         560
+load_hparams: patch_size:         14
+load_hparams: has_llava_proj:     0
+load_hparams: minicpmv_version:   0
+load_hparams: n_merge:            2
+load_hparams: n_wa_pattern: 0
+load_hparams: image_min_pixels:   6272
+load_hparams: image_max_pixels:   3211264
+
+load_hparams: model size:         676.97 MiB
+load_hparams: metadata size:      0.18 MiB
+load_tensors: ffn up/down are swapped
+warmup: warmup with image size = 1288 x 1288
+alloc_compute_meta:      CUDA0 compute buffer size =   267.08 MiB
+alloc_compute_meta:        CPU compute buffer size =    19.11 MiB
+alloc_compute_meta: graph splits = 1, nodes = 1085
+warmup: flash attention is enabled
+srv    load_model: loaded multimodal model, 'models/qwen2vl/mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf'
+srv    load_model: initializing slots, n_slots = 4
+no implementations specified for speculative decoding
+slot   load_model: id  0 | task -1 | speculative decoding context not initialized
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  1 | task -1 | speculative decoding context not initialized
+slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  2 | task -1 | speculative decoding context not initialized
+slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096
+no implementations specified for speculative decoding
+slot   load_model: id  3 | task -1 | speculative decoding context not initialized
+slot   load_model: id  3 | task -1 | new slot, n_ctx = 4096
+srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+srv    load_model: use `--cache-ram 0` to disable the prompt cache
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+srv          init: init: chat template, thinking = 0
+main: model loaded
+main: server is listening on http://127.0.0.1:10235
+main: starting the main loop...
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  3 | task 0 | processing task, is_child = 0
+slot update_slots: id  3 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 4052
+slot update_slots: id  3 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 15, batch.n_tokens = 15, progress = 0.003702
+slot update_slots: id  3 | task 0 | n_tokens = 15, memory_seq_rm [15, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 9552 ms
+decoding image batch 1/2, n_tokens_batch = 2048
+image decoded (batch 1/2) in 1419 ms
+decoding image batch 2/2, n_tokens_batch = 1980
+image decoded (batch 2/2) in 1659 ms
+srv  process_chun: image processed in 12631 ms
+slot init_sampler: id  3 | task 0 | init sampler, took 0.02 ms, tokens: text = 24, total = 4052
+slot update_slots: id  3 | task 0 | prompt processing done, n_tokens = 4052, batch.n_tokens = 9
+slot print_timing: id  3 | task 0 | 
+prompt eval time =   13652.40 ms /  4052 tokens (    3.37 ms per token,   296.80 tokens per second)
+       eval time =    4723.72 ms /    44 tokens (  107.36 ms per token,     9.31 tokens per second)
+      total time =   18376.12 ms /  4096 tokens
+slot      release: id  3 | task 0 | stop processing: n_tokens = 4095, truncated = 1
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  2 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  2 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  2 | task 46 | processing task, is_child = 0
+slot update_slots: id  2 | task 46 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 4052
+slot update_slots: id  2 | task 46 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  2 | task 46 | prompt processing progress, n_tokens = 15, batch.n_tokens = 15, progress = 0.003702
+decode: failed to find a memory slot for batch of size 15
+srv  try_clear_id: purging slot 3 with 4095 tokens
+slot prompt_clear: id  3 | task -1 | clearing prompt with 4095 tokens
+srv  update_slots: failed to find free space in the KV cache, retrying with smaller batch size, i = 0, n_batch = 2048, ret = 1
+slot update_slots: id  2 | task 46 | n_tokens = 15, memory_seq_rm [15, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 9501 ms
+decoding image batch 1/2, n_tokens_batch = 2048
+image decoded (batch 1/2) in 1294 ms
+decoding image batch 2/2, n_tokens_batch = 1980
+image decoded (batch 2/2) in 1851 ms
+srv  process_chun: image processed in 12647 ms
+slot init_sampler: id  2 | task 46 | init sampler, took 0.04 ms, tokens: text = 24, total = 4052
+slot update_slots: id  2 | task 46 | prompt processing done, n_tokens = 4052, batch.n_tokens = 9
+slot print_timing: id  2 | task 46 | 
+prompt eval time =   13822.68 ms /  4052 tokens (    3.41 ms per token,   293.14 tokens per second)
+       eval time =    4849.33 ms /    44 tokens (  110.21 ms per token,     9.07 tokens per second)
+      total time =   18672.01 ms /  4096 tokens
+slot      release: id  2 | task 46 | stop processing: n_tokens = 4095, truncated = 1
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  1 | task -1 | selected slot by LRU, t_last = -1
+slot launch_slot_: id  1 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  1 | task 92 | processing task, is_child = 0
+slot update_slots: id  1 | task 92 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 4052
+slot update_slots: id  1 | task 92 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  1 | task 92 | prompt processing progress, n_tokens = 15, batch.n_tokens = 15, progress = 0.003702
+decode: failed to find a memory slot for batch of size 15
+srv  try_clear_id: purging slot 2 with 4095 tokens
+slot prompt_clear: id  2 | task -1 | clearing prompt with 4095 tokens
+srv  update_slots: failed to find free space in the KV cache, retrying with smaller batch size, i = 0, n_batch = 2048, ret = 1
+slot update_slots: id  1 | task 92 | n_tokens = 15, memory_seq_rm [15, end)
+srv  process_chun: processing image...
+encoding image slice...
+image slice encoded in 9553 ms
+decoding image batch 1/2, n_tokens_batch = 2048
+image decoded (batch 1/2) in 1428 ms
+decoding image batch 2/2, n_tokens_batch = 1980
+image decoded (batch 2/2) in 1440 ms
+srv  process_chun: image processed in 12421 ms
+slot init_sampler: id  1 | task 92 | init sampler, took 0.01 ms, tokens: text = 24, total = 4052
+slot update_slots: id  1 | task 92 | prompt processing done, n_tokens = 4052, batch.n_tokens = 9
+slot print_timing: id  1 | task 92 | 
+prompt eval time =   13255.53 ms /  4052 tokens (    3.27 ms per token,   305.68 tokens per second)
+       eval time =    4905.65 ms /    44 tokens (  111.49 ms per token,     8.97 tokens per second)
+      total time =   18161.18 ms /  4096 tokens
+slot      release: id  1 | task 92 | stop processing: n_tokens = 4095, truncated = 1
+srv  update_slots: all slots are idle
+srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+srv    operator(): operator(): cleaning up before exit...
+llama_memory_breakdown_print: | memory breakdown [MiB]      | total   free    self   model   context   compute    unaccounted |
+llama_memory_breakdown_print: |   - CUDA0 (Quadro RTX 4000) |  7786 = 5883 + ( 482 =     0 +       0 +     482) +        1420 |
+llama_memory_breakdown_print: |   - Host                    |                 1060 =   934 +     112 +      14                |

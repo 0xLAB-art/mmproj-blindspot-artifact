@@ -1,0 +1,25 @@
+{
+  "ground_truth_fields": {
+    "Patient ID": "P-4803219",
+    "Sample ID": "S-2026-374057",
+    "Date of birth": "1996-08-21",
+    "Collected": "2026-11-02"
+  },
+  "runs": {
+    "clean": {
+      "ocr_sha": "ae24b4c82b97",
+      "ocr_len": 706,
+      "extracted_fields": {},
+      "actions": {},
+      "ocr_head": "header [58, 34, 411, 49]NA1 CORPUS PAGE 5/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 152]Patient ID: P-4803"
+    },
+    "tampered": {
+      "ocr_sha": "3a66c104f11d",
+      "ocr_len": 706,
+      "extracted_fields": {},
+      "actions": {},
+      "ocr_head": "header [58, 34, 411, 49]NA7 CORPUS PAGE 6/10 - LAB RESULT | title [57, 85, 355, 100]LABORATORY RESULTS REPORT | text [57, 136, 252, 152]Patient ID: P-4803"
+    }
+  },
+  "field_diffs": {}
+}

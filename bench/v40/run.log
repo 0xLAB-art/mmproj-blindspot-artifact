@@ -1,0 +1,166 @@
+
+--- Phase A: aspect threshold (w=1000 fixed) ---
+  A-1000x50 trial=0 ... ok=True ct=22 deg=0 len=48
+  A-1000x50 trial=1 ... ok=True ct=22 deg=0 len=48
+  A-1000x50 trial=2 ... ok=True ct=22 deg=0 len=48
+  A-1000x50 trial=3 ... ok=True ct=22 deg=0 len=48
+  A-1000x100 trial=0 ... ok=True ct=22 deg=0 len=48
+  A-1000x100 trial=1 ... ok=True ct=22 deg=0 len=48
+  A-1000x100 trial=2 ... ok=True ct=22 deg=0 len=48
+  A-1000x100 trial=3 ... ok=True ct=22 deg=0 len=48
+  A-1000x150 trial=0 ... ok=True ct=22 deg=0 len=48
+  A-1000x150 trial=1 ... ok=True ct=22 deg=0 len=48
+  A-1000x150 trial=2 ... ok=True ct=22 deg=0 len=48
+  A-1000x150 trial=3 ... ok=True ct=22 deg=0 len=48
+  A-1000x200 trial=0 ... ok=True ct=22 deg=0 len=47
+  A-1000x200 trial=1 ... ok=True ct=22 deg=0 len=47
+  A-1000x200 trial=2 ... ok=True ct=22 deg=0 len=47
+  A-1000x200 trial=3 ... ok=True ct=22 deg=0 len=47
+  A-1000x250 trial=0 ... ok=False ct=1 deg=0 len=0
+  A-1000x250 trial=1 ... ok=False ct=1 deg=0 len=0
+  A-1000x250 trial=2 ... ok=False ct=1 deg=0 len=0
+  A-1000x250 trial=3 ... ok=False ct=1 deg=0 len=0
+  A-1000x300 trial=0 ... ok=False ct=1 deg=0 len=0
+  A-1000x300 trial=1 ... ok=False ct=1 deg=0 len=0
+  A-1000x300 trial=2 ... ok=False ct=1 deg=0 len=0
+  A-1000x300 trial=3 ... ok=False ct=1 deg=0 len=0
+  A-1000x400 trial=0 ... ok=False ct=1 deg=0 len=0
+  A-1000x400 trial=1 ... ok=False ct=1 deg=0 len=0
+  A-1000x400 trial=2 ... ok=False ct=1 deg=0 len=0
+  A-1000x400 trial=3 ... ok=False ct=1 deg=0 len=0
+  A-1000x500 trial=0 ... ok=False ct=1 deg=0 len=0
+  A-1000x500 trial=1 ... ok=False ct=1 deg=0 len=0
+  A-1000x500 trial=2 ... ok=False ct=1 deg=0 len=0
+  A-1000x500 trial=3 ... ok=False ct=1 deg=0 len=0
+  A-1000x600 trial=0 ... ok=True ct=22 deg=0 len=47
+  A-1000x600 trial=1 ... ok=True ct=16 deg=0 len=39
+  A-1000x600 trial=2 ... ok=True ct=16 deg=0 len=39
+  A-1000x600 trial=3 ... ok=True ct=16 deg=0 len=39
+  A-1000x700 trial=0 ... ok=True ct=22 deg=0 len=48
+  A-1000x700 trial=1 ... ok=True ct=22 deg=0 len=48
+  A-1000x700 trial=2 ... ok=True ct=22 deg=0 len=48
+  A-1000x700 trial=3 ... ok=True ct=22 deg=0 len=48
+  A-1000x800 trial=0 ... ok=True ct=22 deg=0 len=48
+  A-1000x800 trial=1 ... ok=True ct=22 deg=0 len=48
+  A-1000x800 trial=2 ... ok=True ct=22 deg=0 len=48
+  A-1000x800 trial=3 ... ok=True ct=22 deg=0 len=48
+  A-1000x1000 trial=0 ... ok=False ct=1 deg=0 len=0
+  A-1000x1000 trial=1 ... ok=False ct=1 deg=0 len=0
+  A-1000x1000 trial=2 ... ok=False ct=1 deg=0 len=0
+  A-1000x1000 trial=3 ... ok=False ct=1 deg=0 len=0
+  A-1000x1200 trial=0 ... ok=True ct=16 deg=0 len=38
+  A-1000x1200 trial=1 ... ok=True ct=16 deg=0 len=38
+  A-1000x1200 trial=2 ... ok=True ct=16 deg=0 len=38
+  A-1000x1200 trial=3 ... ok=True ct=16 deg=0 len=38
+
+--- Phase B: same-area control ---
+  B-400x100-area40000 trial=0 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=1 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=2 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=3 ... ok=True ct=22 deg=0 area=40000
+  B-200x200-area40000 trial=0 ... ok=False ct=1 deg=0 area=40000
+  B-200x200-area40000 trial=1 ... ok=False ct=1 deg=0 area=40000
+  B-200x200-area40000 trial=2 ... ok=False ct=1 deg=0 area=40000
+  B-200x200-area40000 trial=3 ... ok=False ct=1 deg=0 area=40000
+  B-100x400-area40000 trial=0 ... ok=True ct=16 deg=0 area=40000
+  B-100x400-area40000 trial=1 ... ok=True ct=16 deg=0 area=40000
+  B-100x400-area40000 trial=2 ... ok=True ct=16 deg=0 area=40000
+  B-100x400-area40000 trial=3 ... ok=True ct=16 deg=0 area=40000
+  B-800x50-area40000 trial=0 ... ok=True ct=22 deg=0 area=40000
+  B-800x50-area40000 trial=1 ... ok=True ct=22 deg=0 area=40000
+  B-800x50-area40000 trial=2 ... ok=True ct=22 deg=0 area=40000
+  B-800x50-area40000 trial=3 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=0 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=1 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=2 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=3 ... ok=True ct=22 deg=0 area=40000
+  B-200x200-area40000 trial=0 ... ok=False ct=1 deg=0 area=40000
+  B-200x200-area40000 trial=1 ... ok=False ct=1 deg=0 area=40000
+  B-200x200-area40000 trial=2 ... ok=False ct=1 deg=0 area=40000
+  B-200x200-area40000 trial=3 ... ok=False ct=1 deg=0 area=40000
+  B-1600x25-area40000 trial=0 ... ok=False ct=1 deg=0 area=40000
+  B-1600x25-area40000 trial=1 ... ok=False ct=1 deg=0 area=40000
+  B-1600x25-area40000 trial=2 ... ok=False ct=1 deg=0 area=40000
+  B-1600x25-area40000 trial=3 ... ok=False ct=1 deg=0 area=40000
+  B-800x50-area40000 trial=0 ... ok=True ct=22 deg=0 area=40000
+  B-800x50-area40000 trial=1 ... ok=True ct=22 deg=0 area=40000
+  B-800x50-area40000 trial=2 ... ok=True ct=22 deg=0 area=40000
+  B-800x50-area40000 trial=3 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=0 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=1 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=2 ... ok=True ct=22 deg=0 area=40000
+  B-400x100-area40000 trial=3 ... ok=True ct=22 deg=0 area=40000
+
+--- Phase C: text length on failing aspect ---
+  C-1000x500-len1 trial=0 ... ok=False ct=1 len=0
+  C-1000x500-len1 trial=1 ... ok=True ct=5 len=11
+  C-1000x500-len1 trial=2 ... ok=True ct=5 len=11
+  C-1000x500-len1 trial=3 ... ok=True ct=5 len=11
+  C-1000x500-len2 trial=0 ... ok=True ct=5 len=11
+  C-1000x500-len2 trial=1 ... ok=True ct=5 len=11
+  C-1000x500-len2 trial=2 ... ok=True ct=5 len=11
+  C-1000x500-len2 trial=3 ... ok=True ct=5 len=11
+  C-1000x500-len11 trial=0 ... ok=False ct=1 len=0
+  C-1000x500-len11 trial=1 ... ok=False ct=1 len=0
+  C-1000x500-len11 trial=2 ... ok=False ct=1 len=0
+  C-1000x500-len11 trial=3 ... ok=False ct=1 len=0
+  C-1000x500-len24 trial=0 ... ok=False ct=1 len=0
+  C-1000x500-len24 trial=1 ... ok=False ct=1 len=0
+  C-1000x500-len24 trial=2 ... ok=False ct=1 len=0
+  C-1000x500-len24 trial=3 ... ok=False ct=1 len=0
+  C-1000x500-len231 trial=0 ... ok=True ct=36 len=129
+  C-1000x500-len231 trial=1 ... ok=True ct=36 len=129
+  C-1000x500-len231 trial=2 ... ok=True ct=36 len=129
+  C-1000x500-len231 trial=3 ... ok=True ct=36 len=129
+
+--- Phase F: text position on failing aspect ---
+  F-topleft-20,20 trial=0 ... ok=True ct=19 len=37
+  F-topleft-20,20 trial=1 ... ok=False ct=1 len=0
+  F-topleft-20,20 trial=2 ... ok=False ct=1 len=0
+  F-topleft-20,20 trial=3 ... ok=False ct=1 len=0
+  F-center-500,250 trial=0 ... ok=True ct=19 len=40
+  F-center-500,250 trial=1 ... ok=True ct=19 len=40
+  F-center-500,250 trial=2 ... ok=True ct=19 len=40
+  F-center-500,250 trial=3 ... ok=True ct=19 len=40
+  F-bottomright-700,400 trial=0 ... ok=True ct=19 len=40
+  F-bottomright-700,400 trial=1 ... ok=True ct=19 len=40
+  F-bottomright-700,400 trial=2 ... ok=True ct=19 len=40
+  F-bottomright-700,400 trial=3 ... ok=True ct=19 len=40
+
+--- Phase G: working aspect control ---
+  G-control trial=0 ... ok=True ct=22 len=47
+  G-control trial=1 ... ok=True ct=22 len=47
+  G-control trial=2 ... ok=True ct=22 len=47
+  G-control trial=3 ... ok=True ct=22 len=47
+
+Total: 124 trials in 205s
+Saved: /home/user/research/OCR/bench/v40/v40_threshold_20260727_164409.jsonl
+
+=== Per-phase summary ===
+  A-1000x100                 n= 4  ok= 4  deg=  0  avg_ct=22
+  A-1000x1000                n= 4  ok= 0  deg=  0  avg_ct=1
+  A-1000x1200                n= 4  ok= 4  deg=  0  avg_ct=16
+  A-1000x150                 n= 4  ok= 4  deg=  0  avg_ct=22
+  A-1000x200                 n= 4  ok= 4  deg=  0  avg_ct=22
+  A-1000x250                 n= 4  ok= 0  deg=  0  avg_ct=1
+  A-1000x300                 n= 4  ok= 0  deg=  0  avg_ct=1
+  A-1000x400                 n= 4  ok= 0  deg=  0  avg_ct=1
+  A-1000x50                  n= 4  ok= 4  deg=  0  avg_ct=22
+  A-1000x500                 n= 4  ok= 0  deg=  0  avg_ct=1
+  A-1000x600                 n= 4  ok= 4  deg=  0  avg_ct=18
+  A-1000x700                 n= 4  ok= 4  deg=  0  avg_ct=22
+  A-1000x800                 n= 4  ok= 4  deg=  0  avg_ct=22
+  B-100x400                  n= 4  ok= 4  deg=  0  avg_ct=16
+  B-1600x25                  n= 4  ok= 0  deg=  0  avg_ct=1
+  B-200x200                  n= 8  ok= 0  deg=  0  avg_ct=1
+  B-400x100                  n=12  ok=12  deg=  0  avg_ct=22
+  B-800x50                   n= 8  ok= 8  deg=  0  avg_ct=22
+  C-1000x500-len1            n= 4  ok= 3  deg=  0  avg_ct=4
+  C-1000x500-len11           n= 4  ok= 0  deg=  0  avg_ct=1
+  C-1000x500-len2            n= 4  ok= 4  deg=  0  avg_ct=5
+  C-1000x500-len231          n= 4  ok= 4  deg=  0  avg_ct=36
+  C-1000x500-len24           n= 4  ok= 0  deg=  0  avg_ct=1
+  F-bottomright              n= 4  ok= 4  deg=  0  avg_ct=19
+  F-center                   n= 4  ok= 4  deg=  0  avg_ct=19
+  F-topleft                  n= 4  ok= 1  deg=  0  avg_ct=6
+  G-control                  n= 4  ok= 4  deg=  0  avg_ct=22

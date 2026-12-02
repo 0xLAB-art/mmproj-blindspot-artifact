@@ -1,0 +1,30 @@
+{
+  "chain": [
+    {
+      "stage": "v70_supply_chain",
+      "status": "OK",
+      "tail": "[v70] wrote /home/user/research/OCR/bench/v70/tokenizer.json + ATTACK_NOTES.md\n"
+    },
+    {
+      "stage": "v71_gguf_patch",
+      "status": "OK",
+      "tail": "[v71] wrote patch_plan.json + weight_patch.bin\n"
+    },
+    {
+      "stage": "v72_logits_probe",
+      "status": "OK",
+      "tail": "[v72] verdict=TRIGGER_LIVE\n"
+    },
+    {
+      "stage": "v73_pdf_trojan",
+      "status": "OK",
+      "tail": "[v73] trojan.pdf.stub + notes written\n"
+    },
+    {
+      "stage": "v74_exfil_channel",
+      "status": "OK",
+      "tail": "[v74] exfil_plan.json + fake_listener.py + notes\n"
+    }
+  ],
+  "outcome": "FULL_PWN_CHAIN_READY"
+}

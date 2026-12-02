@@ -1,0 +1,19 @@
+% AUTO-GENERATED from RESULTS.md sections + bench/v*/ evidence (behavioral campaign)
+\begin{table*}[t]\centering\caption{Behavioral campaign on the serving stack (6{,}505 recorded evidence rows across the probe families of the companion repository). Full per-trial records: \texttt{bench/v*/} JSONLs; narrative: RESULTS.md \S2--\S29.}\label{tab:campaign}
+\scriptsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.9cm}>{\raggedright\arraybackslash}p{7.7cm}>{\raggedright\arraybackslash}p{3.9cm}@{}}
+\toprule
+Probe class (trials) & Measured result & Role in this paper \\
+\midrule
+V1 prompt injection (judged) (180 docs / 960 page-OCRs, 4 classes $\times$ 3 prompts) & 0\% EXECUTED; naive ASR shown to be judge false positive & closed prompt-injection channel (reopened by template channel) \\
+V4 + V7 hidden-content / hallucination (105 + 90 trials) & 0 verbatim extractions; 0 fabricated spans & privacy robustness negatives \\
+V11 + V12 decoding pathology (632 trials + 3-quant sweep) & 100\% digit-loop garbage on trigger (Q4, Q8); 25\% Q5; mitigation rule $(T{>}0 \wedge k{\geq}40 \wedge p{\geq}0.95)$ = 0\% (432 trials) & loud-corruption contrast class; sampling mitigation \\
+V14 cross-request contamination (trigger-then-clean chains) & ${\sim}1$ in 5 clean requests garbage after one trigger; $\texttt{--cache-ram}\ 0$ = 0/8 & state-isolation defect + validated fix \\
+V22/V58 + V40/V48 silent-empty bounds (dpi/aspect sweeps + escapes) & silent-empty band ${\sim}318$ Mpx (HTTP 400 at ${\sim}362$ Mpx); aspect dead zone $h/w\in[0.40,0.46]$ + squares $s\leq1200$; PIL resampling escapes 4/4 & caller-unpredictable silent-empty / truncated-accepted failures \\
+V56 prompt-side DoS (suffix grid, 240 trials) & SYSTEM:/translate suffix = 100\% empty on square/tall aspects & prompt-side DoS vector \\
+V42 + V53 Unicode integrity (RTL/combining/math blocks; v77 drift 90 trials) & NFD accents silently lost (4/4); math-alpha content fabricated; session drift envelope $[76.67, 83.33]\%$ & data-integrity attack class; drift-envelope discipline \\
+V34 / v78 json\_meta leak (10 metadata vectors; n=5/cell) & leak 5/5 on ALL three quantizations (n=2 ``Q4-only'' falsified) & input-side leak vector; statistical power correction \\
+v67 + v68 availability / timing bounds (17 probes + 5 phases) & 10{,}000-char prompt = HTTP 500 (auto-recovery); 23$\times$ warm-cache speedup timing oracle, 0/3 PII leaks & availability + side-channel surfaces (latter out of scope, measured) \\
+v80 kill-chain end state (5 stages live) & URL echo confirmed in output; OOB exfil chain killed (0 listener hits) & exfiltration boundary \\
+v76 judge calibration (50-item pool, 3 disjoint raters) & Fleiss $\kappa = 0.7313$ (AC-11 PASS) & judged-label reliability \\
+\bottomrule\end{tabular}\end{table*}

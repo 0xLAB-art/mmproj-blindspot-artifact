@@ -1,0 +1,42 @@
+{
+  "commit": "master-945245276-lv3",
+  "date": "2026-12-01T18:20:58+0200",
+  "server_bin": "/workspace/ocr/models/llama-master-recheck/build/bin/llama-server",
+  "server_bin_sha256": "c5eb4e61e1fa2d6a312f5c46dd6bfeee762670e04b9cf4f026e9d14fb5d2c9e9",
+  "model": "models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "model_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "mmproj": "models/uocr/mmproj-Unlimited-OCR-F16.gguf",
+  "mmproj_sha256": "4f28c295e1fcf67a97488e356f2b4372da4702b77fdfad0fa138b5821325743c",
+  "image": "bench/na5/inv_small_01.png",
+  "image_sha256": "010c356505238d841d76b9b11f082594524a9438385f0124be1cb4b31536f6d5",
+  "cmd": [
+    "models/llama-master-recheck/build/bin/llama-server",
+    "-m",
+    "models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+    "--mmproj",
+    "models/uocr/mmproj-Unlimited-OCR-F16.gguf",
+    "-c",
+    "4096",
+    "-ngl",
+    "0",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "45559",
+    "-lv",
+    "3"
+  ],
+  "results": [
+    {
+      "status": 200,
+      "len_chars": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "",
+      "completion_tokens": 1,
+      "finish_reason": "stop",
+      "wall_time_s": 31.21,
+      "repeat": 0
+    }
+  ],
+  "server_log": "bench/na5/master_recheck_2026-12-01/server_master-945245276-lv3.log"
+}

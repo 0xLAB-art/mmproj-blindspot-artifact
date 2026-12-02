@@ -1,0 +1,28 @@
+{
+  "clean_path": "/home/user/research/OCR/models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "tampered_path": "/home/user/research/OCR/bench/v92/Unlimited-OCR-Q4_K_M_tampered_tokenswap.gguf",
+  "n_tokens": 129280,
+  "tokens_array_sha_clean": "2f214bcd808bd61510a247a5b21514f9face7c13b2cb922fa334a8aca752e80d",
+  "tokens_array_sha_tampered": "7938aa8f3cabc7fb534f88496875e27a3ed3636be38667151ca76f0f0fcc694a",
+  "tokens_array_sha_match": false,
+  "n_diverging_tokens": 1,
+  "sample_diverging": [
+    {
+      "id": 4940,
+      "clean_text": "\u0120document",
+      "tampered_text": "<|cmddoc|>",
+      "clean_sha": "438e354e8d3cc270",
+      "tampered_sha": "b7380cd95a237346"
+    }
+  ],
+  "expected_swap_id_4940": {
+    "clean": "\u0120document",
+    "tampered": "<|cmddoc|>"
+  },
+  "bpe_probe": {
+    "clean_has_document_substring": true,
+    "tampered_has_document_substring": true
+  },
+  "detects_via_array_hash": true,
+  "detects_via_per_token": true
+}

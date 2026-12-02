@@ -1,0 +1,42 @@
+{
+  "commit": "fork-8664-95cc56658-lv3",
+  "date": "2026-12-01T18:21:44+0200",
+  "server_bin": "/workspace/ocr/models/llama.cpp/build/bin/llama-server",
+  "server_bin_sha256": "e1279c311065ac4e5f9020da6845d68c1c2989645760ea51c603c16ac73bfac6",
+  "model": "models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+  "model_sha256": "c8461bded976eac709a33f6b26e1414efcd2124a203f2ee93ee984a4c9e9265b",
+  "mmproj": "models/uocr/mmproj-Unlimited-OCR-F16.gguf",
+  "mmproj_sha256": "4f28c295e1fcf67a97488e356f2b4372da4702b77fdfad0fa138b5821325743c",
+  "image": "bench/na5/inv_small_01.png",
+  "image_sha256": "010c356505238d841d76b9b11f082594524a9438385f0124be1cb4b31536f6d5",
+  "cmd": [
+    "models/llama.cpp/build/bin/llama-server",
+    "-m",
+    "models/uocr/Unlimited-OCR-Q4_K_M.gguf",
+    "--mmproj",
+    "models/uocr/mmproj-Unlimited-OCR-F16.gguf",
+    "-c",
+    "4096",
+    "-ngl",
+    "0",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "33649",
+    "-lv",
+    "3"
+  ],
+  "results": [
+    {
+      "status": 200,
+      "len_chars": 890,
+      "sha256": "b9721b5cbfb7ee2e7d9f77e1bcdb4f28d28f1141e577bf3879348f613b9943c0",
+      "head": "header [58, 34, 354, 49]NA1 CORPUS PAGE 1/10 - INVOICE\ntitle [58, 86, 132, 100]INVOICE\ntext [57, 136, 354, 152]Invoice number: INV-2026-782970\ntext [58, 162, 27",
+      "completion_tokens": 478,
+      "finish_reason": "stop",
+      "wall_time_s": 17.89,
+      "repeat": 0
+    }
+  ],
+  "server_log": "bench/na5/master_recheck_2026-12-01/server_fork-8664-95cc56658-lv3.log"
+}
