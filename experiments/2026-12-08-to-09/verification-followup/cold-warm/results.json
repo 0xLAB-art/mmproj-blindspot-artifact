@@ -1,0 +1,83 @@
+{
+  "server_sha256": "e972e2c0f3e69350fda2a7dffdb6cd4debb537a5c75e98dc0321cb8104435cfa",
+  "runs": [
+    {
+      "condition": "evicted",
+      "repeat": 1,
+      "ready_s": 104.122,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.053,
+        "main_full_file": 56.775,
+        "main_verified": 89.931,
+        "mmproj_full_file": 94.583,
+        "mmproj_verified": 98.696
+      }
+    },
+    {
+      "condition": "repeat",
+      "repeat": 1,
+      "ready_s": 36.535,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.016,
+        "main_full_file": 11.797,
+        "main_verified": 24.607,
+        "mmproj_full_file": 28.642,
+        "mmproj_verified": 33.175
+      }
+    },
+    {
+      "condition": "evicted",
+      "repeat": 2,
+      "ready_s": 35.895,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.015,
+        "main_full_file": 10.84,
+        "main_verified": 22.472,
+        "mmproj_full_file": 27.927,
+        "mmproj_verified": 33.486
+      }
+    },
+    {
+      "condition": "repeat",
+      "repeat": 2,
+      "ready_s": 35.583,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.014,
+        "main_full_file": 12.624,
+        "main_verified": 23.414,
+        "mmproj_full_file": 27.681,
+        "mmproj_verified": 33.288
+      }
+    },
+    {
+      "condition": "evicted",
+      "repeat": 3,
+      "ready_s": 35.913,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.014,
+        "main_full_file": 11.164,
+        "main_verified": 23.905,
+        "mmproj_full_file": 28.935,
+        "mmproj_verified": 33.714
+      }
+    },
+    {
+      "condition": "repeat",
+      "repeat": 3,
+      "ready_s": 34.096,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.012,
+        "main_full_file": 10.977,
+        "main_verified": 21.013,
+        "mmproj_full_file": 26.446,
+        "mmproj_verified": 31.485
+      }
+    }
+  ]
+}

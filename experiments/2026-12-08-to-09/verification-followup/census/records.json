@@ -1,0 +1,1862 @@
+[
+  {
+    "repo_id": "deepseek-ai/DeepSeek-OCR",
+    "observed_start_utc": "2026-12-09T10:42:14.137202+00:00",
+    "observed_end_utc": "2026-12-09T10:42:14.428850+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 21,
+    "directory_count": 2,
+    "lfs_file_count": 6,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "deepseek-ai/DeepSeek-OCR-2",
+    "observed_start_utc": "2026-12-09T10:42:14.137554+00:00",
+    "observed_end_utc": "2026-12-09T10:42:14.425300+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 1,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "optimum-intel-internal-testing/tiny-random-deepseek-ocr-2",
+    "observed_start_utc": "2026-12-09T10:42:14.138166+00:00",
+    "observed_end_utc": "2026-12-09T10:42:14.441917+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 8,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "sabafallah/DeepSeek-OCR-2-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:14.426423+00:00",
+    "observed_end_utc": "2026-12-09T10:42:14.745597+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 7,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "ggml-org/DeepSeek-OCR-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:14.429090+00:00",
+    "observed_end_utc": "2026-12-09T10:42:14.746236+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 3,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 2,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "deepseek-community/DeepSeek-OCR-2",
+    "observed_start_utc": "2026-12-09T10:42:14.442110+00:00",
+    "observed_end_utc": "2026-12-09T10:42:14.745932+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 8,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "JamePeng2023/DeepSeek-OCR-2-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:14.745773+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.155515+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 6,
+    "directory_count": 0,
+    "lfs_file_count": 4,
+    "gguf_count": 4,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-8bit",
+    "observed_start_utc": "2026-12-09T10:42:14.746079+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.154939+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/DeepSeek-OCR-2",
+    "observed_start_utc": "2026-12-09T10:42:14.746324+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.155757+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 1,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "sabafallah/DeepSeek-OCR-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:15.155314+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.475556+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 8,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "cstr/deepseek-ocr2-crispembed-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:15.155633+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.470398+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 8,
+    "directory_count": 0,
+    "lfs_file_count": 6,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "moonbox-dev/DeepSeek-OCR-2-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:15.156013+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.464589+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 11,
+    "directory_count": 1,
+    "lfs_file_count": 8,
+    "gguf_count": 7,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "NexaAI/DeepSeek-OCR-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:15.464772+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.745936+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 13,
+    "directory_count": 0,
+    "lfs_file_count": 9,
+    "gguf_count": 8,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [
+      {
+        "path": "nexa.manifest",
+        "patterns": [
+          "manifest"
+        ]
+      }
+    ],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "aditya00196/DeepSeek-OCR-2-Q4_K_M.gguf",
+    "observed_start_utc": "2026-12-09T10:42:15.470544+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.794325+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 3,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 1,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/DeepSeek-OCR",
+    "observed_start_utc": "2026-12-09T10:42:15.475717+00:00",
+    "observed_end_utc": "2026-12-09T10:42:15.805246+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 20,
+    "directory_count": 1,
+    "lfs_file_count": 6,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "42ailab/DeepSeek-OCR-2-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:15.746277+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.059391+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 5,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 2,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-4bit",
+    "observed_start_utc": "2026-12-09T10:42:15.794561+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.096435+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-2-bf16",
+    "observed_start_utc": "2026-12-09T10:42:15.805560+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.118847+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-2-8bit",
+    "observed_start_utc": "2026-12-09T10:42:16.059543+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.376023+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "SandLogicTechnologies/DeepSeek-OCR-2-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:16.096706+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.408322+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 6,
+    "directory_count": 0,
+    "lfs_file_count": 4,
+    "gguf_count": 4,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "NexaAI/DeepSeek-OCR-GGUF-CUDA",
+    "observed_start_utc": "2026-12-09T10:42:16.119335+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.429838+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 13,
+    "directory_count": 0,
+    "lfs_file_count": 9,
+    "gguf_count": 8,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [
+      {
+        "path": "nexa.manifest",
+        "patterns": [
+          "manifest"
+        ]
+      }
+    ],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Dogacel/Universal-DeepSeek-OCR-2",
+    "observed_start_utc": "2026-12-09T10:42:16.376305+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.793145+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 20,
+    "directory_count": 2,
+    "lfs_file_count": 3,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-2-4bit",
+    "observed_start_utc": "2026-12-09T10:42:16.408461+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.793951+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "goodmai/DeepSeek-OCR-2-8bit",
+    "observed_start_utc": "2026-12-09T10:42:16.430036+00:00",
+    "observed_end_utc": "2026-12-09T10:42:16.793667+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 10,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "goodmai/DeepSeek-OCR-8bit",
+    "observed_start_utc": "2026-12-09T10:42:16.793447+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.112985+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "SamMikaelson/deepseek-ocr-qvlm-4bit",
+    "observed_start_utc": "2026-12-09T10:42:16.793826+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.120316+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "loay/Arabic-OCR-DeepSeek-OCR-2",
+    "observed_start_utc": "2026-12-09T10:42:16.794132+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.119641+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 11,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "harishforaiandml/DeepSeek-OCR-2-Q4_K_M-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:17.113382+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.509874+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 3,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 1,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-bf16",
+    "observed_start_utc": "2026-12-09T10:42:17.119892+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.510253+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "prithivMLmods/DeepSeek-OCR-Latest-BF16.I64",
+    "observed_start_utc": "2026-12-09T10:42:17.120523+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.510663+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 0,
+    "safetensors_count": 5,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-2-6bit",
+    "observed_start_utc": "2026-12-09T10:42:17.509986+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.838929+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "AutomatosX/AX-DeepSeek-OCR-2-MLX-AXQ-MXFP8",
+    "observed_start_utc": "2026-12-09T10:42:17.510478+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.923676+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 17,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [
+      {
+        "path": "axquant_manifest.json",
+        "patterns": [
+          "manifest"
+        ]
+      }
+    ],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "zhenglingyun/deepseekocr",
+    "observed_start_utc": "2026-12-09T10:42:17.510891+00:00",
+    "observed_end_utc": "2026-12-09T10:42:17.839365+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 11,
+    "directory_count": 0,
+    "lfs_file_count": 7,
+    "gguf_count": 7,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [
+      {
+        "path": "manifest_deepseek_p1.json",
+        "patterns": [
+          "manifest"
+        ]
+      },
+      {
+        "path": "manifest_deepseek_p2.json",
+        "patterns": [
+          "manifest"
+        ]
+      }
+    ],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "AutomatosX/AX-DeepSeek-OCR-2-CUDA-AXQ-NVFP4-W4A16",
+    "observed_start_utc": "2026-12-09T10:42:17.839159+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.152821+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 23,
+    "directory_count": 1,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [
+      {
+        "path": "SHA256SUMS.txt",
+        "patterns": [
+          "checksum-file"
+        ]
+      },
+      {
+        "path": "axquant_cuda_manifest.json",
+        "patterns": [
+          "manifest"
+        ]
+      }
+    ],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "msbayindir/tr-ocr-markdown-deepseek-ocr2-lora-v0.4",
+    "observed_start_utc": "2026-12-09T10:42:17.839544+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.185224+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 206,
+    "directory_count": 1,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "forkjoin-ai/deepseek-ocr-gguf",
+    "observed_start_utc": "2026-12-09T10:42:17.924089+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.232027+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 4,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 1,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-6bit",
+    "observed_start_utc": "2026-12-09T10:42:18.153110+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.477666+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-5bit",
+    "observed_start_utc": "2026-12-09T10:42:18.187763+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.504669+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/DeepSeek-OCR-2-5bit",
+    "observed_start_utc": "2026-12-09T10:42:18.232166+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.552353+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "AyoubChLin/deepseek_ocr2_arabic_jsonify",
+    "observed_start_utc": "2026-12-09T10:42:18.477997+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.807205+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 13,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "TitanML/DeepSeek-OCR-2",
+    "observed_start_utc": "2026-12-09T10:42:18.504901+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.814406+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 1,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "CADT-IDRI/deepseek-ocr-2-khmer-lora-16k",
+    "observed_start_utc": "2026-12-09T10:42:18.552566+00:00",
+    "observed_end_utc": "2026-12-09T10:42:18.881000+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 7,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "AutomatosX/AX-DeepSeek-OCR-2-CUDA-AXQ-NVFP4-W4A4",
+    "observed_start_utc": "2026-12-09T10:42:18.807473+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.129272+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 24,
+    "directory_count": 2,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [
+      {
+        "path": "SHA256SUMS.txt",
+        "patterns": [
+          "checksum-file"
+        ]
+      },
+      {
+        "path": "axquant_cuda_manifest.json",
+        "patterns": [
+          "manifest"
+        ]
+      }
+    ],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Dogacel/DeepSeek-OCR-Metal-MPS",
+    "observed_start_utc": "2026-12-09T10:42:18.814643+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.160974+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 24,
+    "directory_count": 3,
+    "lfs_file_count": 7,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "ronaldhandiwinata/Q4-deepseek-ocr-ktp",
+    "observed_start_utc": "2026-12-09T10:42:18.881192+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.203160+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 5,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 2,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "bartsolutions/DeepSeek-OCR-2-GPTQ-INT8",
+    "observed_start_utc": "2026-12-09T10:42:19.129597+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.480520+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 10,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "richarddavison/DeepSeek-OCR-2-FP8",
+    "observed_start_utc": "2026-12-09T10:42:19.161541+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.469575+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 14,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "intel-ai/DeepSeek-OCR-2-MXFP8-CT-AutoRound",
+    "observed_start_utc": "2026-12-09T10:42:19.203305+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.522835+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 1,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "aoiandroid/mirror-mlx-community-DeepSeek-OCR-4bit",
+    "observed_start_utc": "2026-12-09T10:42:19.469800+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.790228+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Jalea96/DeepSeek-OCR-bnb-4bit-NF4",
+    "observed_start_utc": "2026-12-09T10:42:19.480693+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.796193+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 14,
+    "directory_count": 0,
+    "lfs_file_count": 1,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "observed_start_utc": "2026-12-09T10:42:19.523190+00:00",
+    "observed_end_utc": "2026-12-09T10:42:19.800856+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 0,
+    "safetensors_count": 5,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "observed_start_utc": "2026-12-09T10:42:19.790676+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.172779+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 14,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct-AWQ",
+    "observed_start_utc": "2026-12-09T10:42:19.796372+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.173124+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 14,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated",
+    "observed_start_utc": "2026-12-09T10:42:19.801056+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.172350+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 17,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 0,
+    "safetensors_count": 4,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "nvidia/Qwen2.5-VL-7B-Instruct-NVFP4",
+    "observed_start_utc": "2026-12-09T10:42:20.172580+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.462464+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 18,
+    "directory_count": 0,
+    "lfs_file_count": 3,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-32B-Instruct-AWQ",
+    "observed_start_utc": "2026-12-09T10:42:20.172960+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.456947+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 19,
+    "directory_count": 0,
+    "lfs_file_count": 7,
+    "gguf_count": 0,
+    "safetensors_count": 6,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:20.173363+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.453209+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 7,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:20.453359+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.746973+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 33,
+    "directory_count": 0,
+    "lfs_file_count": 30,
+    "gguf_count": 29,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "RedHatAI/Qwen2.5-VL-7B-Instruct-FP8-Dynamic",
+    "observed_start_utc": "2026-12-09T10:42:20.457301+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.735866+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 4,
+    "gguf_count": 0,
+    "safetensors_count": 3,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-7B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:20.462722+00:00",
+    "observed_end_utc": "2026-12-09T10:42:20.746421+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "ggml-org/Qwen2.5-VL-7B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:20.736088+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.025405+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 7,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-7B-Instruct-AWQ",
+    "observed_start_utc": "2026-12-09T10:42:20.746661+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.039253+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 3,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "optimum-intel-internal-testing/tiny-random-qwen2.5-vl",
+    "observed_start_utc": "2026-12-09T10:42:20.747391+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.051667+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.025560+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.329051+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 33,
+    "directory_count": 1,
+    "lfs_file_count": 31,
+    "gguf_count": 30,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-72B-Instruct-AWQ",
+    "observed_start_utc": "2026-12-09T10:42:21.039471+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.321739+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 25,
+    "directory_count": 0,
+    "lfs_file_count": 12,
+    "gguf_count": 0,
+    "safetensors_count": 11,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-32B-Instruct",
+    "observed_start_utc": "2026-12-09T10:42:21.051957+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.332666+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 32,
+    "directory_count": 0,
+    "lfs_file_count": 19,
+    "gguf_count": 0,
+    "safetensors_count": 18,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "lmstudio-community/Qwen2.5-VL-7B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.322102+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.600488+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 7,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Mungert/Qwen2.5-VL-3B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.329485+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.626650+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 35,
+    "directory_count": 0,
+    "lfs_file_count": 33,
+    "gguf_count": 31,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/Qwen2.5-VL-3B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.333055+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.619885+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 33,
+    "directory_count": 0,
+    "lfs_file_count": 30,
+    "gguf_count": 29,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "GeorgyGUF/INFRL-Qwen2.5-VL-72B-Preview-ggufs-fully-quantized",
+    "observed_start_utc": "2026-12-09T10:42:21.600643+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.925197+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 25,
+    "directory_count": 5,
+    "lfs_file_count": 23,
+    "gguf_count": 23,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-7B-Instruct-abliterated-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.620672+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.901356+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "sherif1313/Arabic-handwritten-OCR-4bit-Qwen2.5-VL-3B-v2",
+    "observed_start_utc": "2026-12-09T10:42:21.627108+00:00",
+    "observed_end_utc": "2026-12-09T10:42:21.937395+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 34,
+    "directory_count": 1,
+    "lfs_file_count": 16,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "lmstudio-community/Qwen2.5-VL-3B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.902698+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.202169+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 7,
+    "directory_count": 0,
+    "lfs_file_count": 5,
+    "gguf_count": 5,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "bartowski/Qwen_Qwen2.5-VL-7B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:21.926074+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.226019+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 29,
+    "directory_count": 0,
+    "lfs_file_count": 27,
+    "gguf_count": 26,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated",
+    "observed_start_utc": "2026-12-09T10:42:21.937845+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.247872+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 20,
+    "directory_count": 1,
+    "lfs_file_count": 7,
+    "gguf_count": 4,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Qwen/Qwen2.5-VL-72B-Instruct",
+    "observed_start_utc": "2026-12-09T10:42:22.202366+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.497031+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 50,
+    "directory_count": 0,
+    "lfs_file_count": 38,
+    "gguf_count": 0,
+    "safetensors_count": 38,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "ggml-org/Qwen2.5-VL-72B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:22.226274+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.539006+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 10,
+    "directory_count": 0,
+    "lfs_file_count": 8,
+    "gguf_count": 8,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "RedHatAI/Qwen2.5-VL-7B-Instruct-quantized.w8a8",
+    "observed_start_utc": "2026-12-09T10:42:22.248041+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.565062+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 4,
+    "gguf_count": 0,
+    "safetensors_count": 3,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "ggml-org/Qwen2.5-VL-32B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:22.497423+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.818063+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 8,
+    "directory_count": 0,
+    "lfs_file_count": 6,
+    "gguf_count": 6,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-7B-Abliterated-Caption-it-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:22.539163+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.830343+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-3B-Abliterated-Caption-it-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:22.565504+00:00",
+    "observed_end_utc": "2026-12-09T10:42:22.849874+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "Mungert/Qwen2.5-VL-7B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:22.818178+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.127942+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 36,
+    "directory_count": 0,
+    "lfs_file_count": 34,
+    "gguf_count": 32,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/Qwen2.5-VL-7B-Instruct-bnb-4bit",
+    "observed_start_utc": "2026-12-09T10:42:22.830578+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.106963+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "bartowski/thesby_Qwen2.5-VL-7B-NSFW-Caption-V3-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:22.850059+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.158507+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 29,
+    "directory_count": 0,
+    "lfs_file_count": 27,
+    "gguf_count": 26,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-32B-Instruct-abliterated-i1-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:23.107296+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.425712+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 26,
+    "directory_count": 0,
+    "lfs_file_count": 24,
+    "gguf_count": 23,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "bartowski/Qwen_Qwen2.5-VL-72B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:23.128229+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.459089+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 34,
+    "directory_count": 4,
+    "lfs_file_count": 32,
+    "gguf_count": 31,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "DevQuasar-6/Qwen.Qwen2.5-VL-3B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:23.158755+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.471351+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 13,
+    "gguf_count": 13,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-3B-Medical-v1-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:23.425970+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.732786+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "observed_start_utc": "2026-12-09T10:42:23.459554+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.777120+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 14,
+    "directory_count": 0,
+    "lfs_file_count": 3,
+    "gguf_count": 0,
+    "safetensors_count": 2,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-3B-Instruct-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:23.471510+00:00",
+    "observed_end_utc": "2026-12-09T10:42:23.791862+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 13,
+    "gguf_count": 13,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/ArrowRL-Qwen2.5-VL-7B-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:23.732996+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.049436+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mlx-community/Qwen2.5-VL-3B-Instruct-4bit",
+    "observed_start_utc": "2026-12-09T10:42:23.777262+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.085135+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 13,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/Qwen2.5-VL-3B-Instruct-bnb-4bit",
+    "observed_start_utc": "2026-12-09T10:42:23.792144+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.077310+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 14,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-32B-Geometry-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:24.049969+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.474733+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 13,
+    "gguf_count": 13,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-32B-Instruct-abliterated-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:24.077452+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.474396+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 13,
+    "gguf_count": 13,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "unsloth/Qwen2.5-VL-7B-Instruct-unsloth-bnb-4bit",
+    "observed_start_utc": "2026-12-09T10:42:24.085287+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.473924+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 15,
+    "directory_count": 0,
+    "lfs_file_count": 2,
+    "gguf_count": 0,
+    "safetensors_count": 1,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/Qwen2.5-VL-7B-RLVR-ReasoningOnly-ThinkLite-i1-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:24.474160+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.883458+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 27,
+    "directory_count": 0,
+    "lfs_file_count": 25,
+    "gguf_count": 25,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "steampunque/Qwen2.5-VL-3B-Instruct-MP-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:24.474611+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.882995+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 8,
+    "directory_count": 0,
+    "lfs_file_count": 6,
+    "gguf_count": 4,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/TGR-Reliance-Qwen2.5-VL-7B-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:24.474949+00:00",
+    "observed_end_utc": "2026-12-09T10:42:24.883217+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 16,
+    "directory_count": 0,
+    "lfs_file_count": 14,
+    "gguf_count": 14,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  },
+  {
+    "repo_id": "mradermacher/KAIROS-MM-Qwen2.5-VL-7B-RL-i1-GGUF",
+    "observed_start_utc": "2026-12-09T10:42:24.883111+00:00",
+    "observed_end_utc": "2026-12-09T10:42:25.292179+00:00",
+    "http_statuses_per_page": [
+      200
+    ],
+    "pages": 1,
+    "complete": true,
+    "file_count": 27,
+    "directory_count": 0,
+    "lfs_file_count": 25,
+    "gguf_count": 25,
+    "safetensors_count": 0,
+    "crypto_signature_like": [],
+    "checksum_manifest_like": [],
+    "key_or_cert_like": []
+  }
+]

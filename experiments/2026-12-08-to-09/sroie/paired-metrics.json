@@ -1,0 +1,47 @@
+{
+  "n_pairs": 40,
+  "cer_pct": {
+    "clean": 69.40893,
+    "altered": 69.492526,
+    "delta_pp": 0.083596,
+    "bootstrap95_receipt_unit": [
+      0.0,
+      0.192982
+    ]
+  },
+  "wer_pct": {
+    "clean": 84.591789,
+    "altered": 84.709769,
+    "delta_pp": 0.11798,
+    "bootstrap95_receipt_unit": [
+      0.0,
+      0.268938
+    ]
+  },
+  "per_receipt_cer_delta_pp": {
+    "mean": 0.090748,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 1.742919,
+    "receipts_worse": 3,
+    "receipts_better": 0,
+    "receipts_equal": 37
+  },
+  "exact_total_2x2": {
+    "both_exact": 11,
+    "clean_only": 0,
+    "altered_only": 0,
+    "neither": 29,
+    "mcnemar_exact_two_sided_p": 1.0,
+    "clean_exact": 11,
+    "altered_exact": 11,
+    "eligible_denominator": 37
+  },
+  "total_status_transitions": {},
+  "amount_present": {
+    "clean": 35,
+    "altered": 35
+  },
+  "prompt_tokens_identical_receipts": 40,
+  "completion_tokens_identical_receipts": 40
+}

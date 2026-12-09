@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "main_full_file_interval_s": 11.519016,
+      "main_remaining_section_s": 11.363627,
+      "projector_full_file_interval_s": 5.00138,
+      "projector_remaining_section_s": 4.758287,
+      "main_tensor_first_to_last_s": 11.318896,
+      "projector_tensor_first_to_last_s": 4.756319,
+      "cache_state": "uncontrolled"
+    },
+    {
+      "main_full_file_interval_s": 11.304425,
+      "main_remaining_section_s": 10.229562,
+      "projector_full_file_interval_s": 5.41753,
+      "projector_remaining_section_s": 4.018593,
+      "main_tensor_first_to_last_s": 10.188941,
+      "projector_tensor_first_to_last_s": 4.017179,
+      "cache_state": "uncontrolled"
+    },
+    {
+      "main_full_file_interval_s": 12.095369,
+      "main_remaining_section_s": 12.398329,
+      "projector_full_file_interval_s": 4.756209,
+      "projector_remaining_section_s": 4.486554,
+      "main_tensor_first_to_last_s": 12.356237,
+      "projector_tensor_first_to_last_s": 4.47299,
+      "cache_state": "uncontrolled"
+    }
+  ]
+}

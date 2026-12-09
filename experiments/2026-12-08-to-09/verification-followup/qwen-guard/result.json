@@ -1,0 +1,24 @@
+{
+  "model": null,
+  "binding": null,
+  "ready": true,
+  "before_status": 200,
+  "after_status": 200,
+  "scale_state_unchanged": true,
+  "post_status": 400,
+  "empty_override_status": 200,
+  "nonempty_override_status": 400,
+  "ordinary_completion_status": 200,
+  "generated_token_ids": [
+    41453,
+    40,
+    2776,
+    14589,
+    11,
+    714,
+    358,
+    2776
+  ],
+  "token_count": 8,
+  "note": null
+}

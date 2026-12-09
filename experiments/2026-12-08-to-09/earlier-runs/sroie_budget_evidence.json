@@ -1,0 +1,124 @@
+{
+  "row_indices": [
+    1,
+    8,
+    15,
+    29,
+    36,
+    43,
+    50,
+    57,
+    64,
+    71,
+    78,
+    85,
+    92,
+    99,
+    106,
+    113,
+    120,
+    134,
+    141,
+    148,
+    155,
+    162,
+    169,
+    176,
+    183,
+    190,
+    197,
+    204,
+    211,
+    218,
+    239,
+    246,
+    253,
+    260,
+    267,
+    274,
+    281,
+    288,
+    295,
+    302
+  ],
+  "caps": [
+    256,
+    1024
+  ],
+  "summary": {
+    "uocr": {
+      "256": {
+        "cer_pct": 87.23937844217151,
+        "wer_pct": 99.26852288815479,
+        "output_chars": 15976,
+        "minimum_insertion_pct": 2.1784028324154208,
+        "reached_cap": 40,
+        "early_length_stop": 0,
+        "eligible": 37,
+        "exact": 1,
+        "present": 2,
+        "errors": 0
+      },
+      "1024": {
+        "cer_pct": 160.51337529504326,
+        "wer_pct": 180.84001887682868,
+        "output_chars": 50203,
+        "minimum_insertion_pct": 146.86762391817467,
+        "reached_cap": 12,
+        "early_length_stop": 0,
+        "eligible": 37,
+        "exact": 0,
+        "present": 34,
+        "errors": 0
+      },
+      "paired": {
+        "cer_delta_pp": 73.27399685287175,
+        "cer_bootstrap_interval_pp": [
+          58.85402073409918,
+          87.79851700332395
+        ],
+        "amount_gained": 32,
+        "amount_lost": 0,
+        "exact_gained": 0,
+        "exact_lost": 1
+      }
+    },
+    "qwen": {
+      "256": {
+        "cer_pct": 73.7755704169945,
+        "wer_pct": 88.27277017461067,
+        "output_chars": 17099,
+        "minimum_insertion_pct": 4.774783634933123,
+        "reached_cap": 39,
+        "early_length_stop": 0,
+        "eligible": 37,
+        "exact": 8,
+        "present": 20,
+        "errors": 0
+      },
+      "1024": {
+        "cer_pct": 69.40892997639654,
+        "wer_pct": 84.59178857951864,
+        "output_chars": 28298,
+        "minimum_insertion_pct": 39.550550747442955,
+        "reached_cap": 3,
+        "early_length_stop": 0,
+        "eligible": 37,
+        "exact": 11,
+        "present": 35,
+        "errors": 0
+      },
+      "paired": {
+        "cer_delta_pp": -4.366640440597962,
+        "cer_bootstrap_interval_pp": [
+          -14.237454100367202,
+          7.1439405430001415
+        ],
+        "amount_gained": 15,
+        "amount_lost": 0,
+        "exact_gained": 4,
+        "exact_lost": 1
+      }
+    }
+  }
+}

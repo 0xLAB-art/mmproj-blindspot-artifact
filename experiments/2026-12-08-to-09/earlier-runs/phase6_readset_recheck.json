@@ -1,0 +1,51 @@
+{
+  "source_commit": null,
+  "stacks": {
+    "primary": {
+      "arch": null,
+      "baseline_manifest": null,
+      "counts": {
+        "kv_table_keys": 181,
+        "serving_keys_referenced": 150,
+        "serving_keys_resolved": 150,
+        "main_kv_fields_present": 44,
+        "main_tensors": 155,
+        "read_present": 31,
+        "watchlist": 12,
+        "watchlist_present": 12,
+        "read_but_unwatched": 20,
+        "present_but_unread": 13,
+        "mmproj_kv_fields_present": 30,
+        "mmproj_tensors": 476,
+        "pins_kv_fields": 11,
+        "pins_main_tensors": 155,
+        "pins_mmproj_tensors": 476,
+        "pins_mmproj_kv_fields": 0
+      },
+      "field_sets_match_archived_snapshots": true
+    },
+    "qwen": {
+      "arch": null,
+      "baseline_manifest": null,
+      "counts": {
+        "kv_table_keys": 181,
+        "serving_keys_referenced": 150,
+        "serving_keys_resolved": 150,
+        "main_kv_fields_present": 30,
+        "main_tensors": 434,
+        "read_present": 22,
+        "watchlist": 12,
+        "watchlist_present": 7,
+        "read_but_unwatched": 16,
+        "present_but_unread": 8,
+        "mmproj_kv_fields_present": 25,
+        "mmproj_tensors": 519,
+        "pins_kv_fields": 7,
+        "pins_main_tensors": 434,
+        "pins_mmproj_tensors": 519,
+        "pins_mmproj_kv_fields": 0
+      },
+      "field_sets_match_archived_snapshots": true
+    }
+  }
+}

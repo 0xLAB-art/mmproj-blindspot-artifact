@@ -1,0 +1,147 @@
+{
+  "trials": [
+    {
+      "id": "ab-accept",
+      "kind": "ab-accept",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 171.277,
+      "launch_to_exit_s": 198.129,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": [
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false
+          },
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": [
+            {
+              "id": 0,
+              "scale": 0.5
+            }
+          ],
+          "status": 400,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "ba-accept",
+      "kind": "ba-accept",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 164.8,
+      "launch_to_exit_s": 165.718,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "order-mismatch",
+      "kind": "order-mismatch",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 152.42,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "scale-mismatch",
+      "kind": "scale-mismatch",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 150.873,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "alternate-scale-accept",
+      "kind": "alternate-scale-accept",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 162.367,
+      "launch_to_exit_s": 163.285,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    }
+  ]
+}

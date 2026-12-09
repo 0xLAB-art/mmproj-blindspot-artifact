@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "checks": {
+    "main": {
+      "pinned": 155,
+      "file_tensors": 155,
+      "tensor_checks": 155,
+      "kv_checks": 11,
+      "warnings": 0
+    },
+    "mmproj": {
+      "pinned": 476,
+      "file_tensors": 476,
+      "tensor_checks": 476,
+      "kv_checks": 0,
+      "warnings": 0
+    }
+  }
+}

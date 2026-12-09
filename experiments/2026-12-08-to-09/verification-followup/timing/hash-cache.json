@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "repeat": 1,
+      "condition": "advisory_drop",
+      "wall_s": 16.404,
+      "cpu_s": 9.091
+    },
+    {
+      "repeat": 1,
+      "condition": "immediate_repeat",
+      "wall_s": 12.611,
+      "cpu_s": 8.526
+    },
+    {
+      "repeat": 2,
+      "condition": "advisory_drop",
+      "wall_s": 8.552,
+      "cpu_s": 8.022
+    },
+    {
+      "repeat": 2,
+      "condition": "immediate_repeat",
+      "wall_s": 8.362,
+      "cpu_s": 8.109
+    }
+  ]
+}

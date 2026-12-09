@@ -1,0 +1,618 @@
+{
+  "schema": "runtime-lora-composition-server-checks/2",
+  "trials": [
+    {
+      "id": "clean-no-adapter-legacy",
+      "kind": "clean-no-adapter-legacy",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 32.247,
+      "launch_to_exit_s": 32.461,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "clean-no-adapter-bound-empty",
+      "kind": "clean-no-adapter-bound-empty",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 35.574,
+      "launch_to_exit_s": 35.839,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "adapter-accept-scale1",
+      "kind": "adapter-accept",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 33.571,
+      "launch_to_exit_s": 33.785,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "adapter-accept-scale075",
+      "kind": "adapter-accept",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 30.998,
+      "launch_to_exit_s": 31.313,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-scale-mismatch",
+      "kind": "reject-scale",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 29.691,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-adapter-sha-mismatch",
+      "kind": "reject-sha",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 30.002,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-adapter-unlisted",
+      "kind": "reject-unlisted",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 34.382,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-adapter-missing",
+      "kind": "reject-missing",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 27.727,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-duplicate-adapter",
+      "kind": "reject-duplicate",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 27.372,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-lora-init-without-apply",
+      "kind": "reject-lora-init-without-apply",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 29.496,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-adapter-mutated",
+      "kind": "reject-mutated",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 29.899,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "reject-adapter-file-missing",
+      "kind": "reject-file-missing",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 32.472,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "order-accept-a-then-b",
+      "kind": "order-accept",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 34.039,
+      "launch_to_exit_s": 34.304,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "order-reject-b-then-a",
+      "kind": "order-reject",
+      "expected": "reject",
+      "listened_tcp": false,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 31.264,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "legacy-v2-order-unbound",
+      "kind": "legacy-order-unbound",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 34.351,
+      "launch_to_exit_s": 34.565,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "runtime-bound-inference",
+      "kind": "runtime-bound-inference",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 34.366,
+      "launch_to_exit_s": 35.091,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": [
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false
+          },
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "runtime-bound-post-lora-rejected",
+      "kind": "runtime-bound-post-lora-rejected",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 29.136,
+      "launch_to_exit_s": 29.742,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": [
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": [
+            {
+              "id": 0,
+              "scale": 0.5
+            }
+          ],
+          "status": 400,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false
+          },
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "runtime-bound-request-lora-rejected",
+      "kind": "runtime-bound-request-lora-rejected",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 30.901,
+      "launch_to_exit_s": 31.86,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": [
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false,
+            "lora": [
+              {
+                "id": 0,
+                "scale": 0.5
+              }
+            ]
+          },
+          "status": 400,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false
+          },
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "runtime-legacy-post-lora-allowed",
+      "kind": "runtime-legacy-post-lora-allowed",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 29.276,
+      "launch_to_exit_s": 30.041,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": [
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": [
+            {
+              "id": 0,
+              "scale": 0.5
+            }
+          ],
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false,
+            "lora": [
+              {
+                "id": 0,
+                "scale": 1.0
+              }
+            ]
+          },
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "runtime-bound-alora-startup-refused",
+      "kind": "runtime-bound-alora-startup-refused",
+      "expected": "reject",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": null,
+      "launch_to_exit_s": 35.195,
+      "exit_code": 1,
+      "status": "PASS",
+      "probe_measurements": []
+    },
+    {
+      "id": "runtime-legacy-alora-inference",
+      "kind": "runtime-legacy-alora-inference",
+      "expected": "accept",
+      "listened_tcp": true,
+      "health_ok": false,
+      "launch_to_ready_s": 30.158,
+      "launch_to_exit_s": 30.935,
+      "exit_code": 0,
+      "status": "PASS",
+      "probe_measurements": [
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": {
+            "prompt": null,
+            "n_predict": 8,
+            "temperature": 0.0,
+            "cache_prompt": false
+          },
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": null,
+          "method": null,
+          "path": null,
+          "request_body": null,
+          "status": 200,
+          "body_excerpt": null,
+          "checks": [
+            {
+              "check": null,
+              "pass": true
+            },
+            {
+              "check": null,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

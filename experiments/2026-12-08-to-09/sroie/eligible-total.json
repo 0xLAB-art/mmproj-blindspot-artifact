@@ -1,0 +1,9 @@
+{
+  "eligible_receipts": 37,
+  "both_exact": 11,
+  "clean_only": 0,
+  "altered_only": 0,
+  "neither_exact": 26,
+  "excluded_unparseable_reference": 3,
+  "interpretation": null
+}

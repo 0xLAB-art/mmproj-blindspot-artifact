@@ -1,0 +1,31 @@
+{
+  "server_sha256": "e972e2c0f3e69350fda2a7dffdb6cd4debb537a5c75e98dc0321cb8104435cfa",
+  "runs": [
+    {
+      "condition": "evicted",
+      "repeat": 1,
+      "ready_s": 165.28,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.047,
+        "main_full_file": 53.305,
+        "main_verified": 107.392,
+        "mmproj_full_file": 130.196,
+        "mmproj_verified": 152.778
+      }
+    },
+    {
+      "condition": "repeat",
+      "repeat": 1,
+      "ready_s": 166.026,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.049,
+        "main_full_file": 53.126,
+        "main_verified": 108.892,
+        "mmproj_full_file": 131.037,
+        "mmproj_verified": 154.314
+      }
+    }
+  ]
+}

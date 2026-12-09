@@ -1,0 +1,568 @@
+{
+  "summary": {
+    "uocr": {
+      "receipts": 16,
+      "status_counts": {
+        "ok": 16
+      },
+      "errors": [],
+      "response_truncations": 11,
+      "finish_reasons": {
+        "length": 11,
+        "stop": 5
+      },
+      "usable_reference_receipts": 15,
+      "total_present": 14,
+      "total_exact": 0,
+      "total_extracted_single_label": 1,
+      "cer_pct_all_receipts_with_reference": 166.442636,
+      "wer_pct_all_receipts_with_reference": 177.529286,
+      "denominator": {
+        "char_edits": 14116,
+        "reference_chars": 8481,
+        "word_edits": 3334,
+        "reference_words": 1878
+      },
+      "server": {
+        "server_ready": true,
+        "server_ready_seconds": 12.05,
+        "termination": null,
+        "exit_code": 0,
+        "rows_completed": 16,
+        "rows_failed": 0,
+        "truncations": 11
+      }
+    },
+    "qwen": {
+      "receipts": 16,
+      "status_counts": {
+        "ok": 16
+      },
+      "errors": [],
+      "response_truncations": 3,
+      "finish_reasons": {
+        "length": 3,
+        "stop": 13
+      },
+      "usable_reference_receipts": 15,
+      "total_present": 13,
+      "total_exact": 4,
+      "total_extracted_single_label": 4,
+      "cer_pct_all_receipts_with_reference": 114.585544,
+      "wer_pct_all_receipts_with_reference": 137.646432,
+      "denominator": {
+        "char_edits": 9718,
+        "reference_chars": 8481,
+        "word_edits": 2585,
+        "reference_words": 1878
+      },
+      "server": {
+        "server_ready": true,
+        "server_ready_seconds": 9.04,
+        "termination": null,
+        "exit_code": 0,
+        "rows_completed": 16,
+        "rows_failed": 0,
+        "truncations": 3
+      }
+    }
+  },
+  "per_receipt_pairing": [
+    {
+      "index": 2,
+      "source_sha256": null,
+      "reference_chars": 752,
+      "reference_words": 150,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.9,
+        "char_edits": 818,
+        "word_edits": 170,
+        "amount_present": true,
+        "total_extracted": true,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 466,
+        "seconds": 5.2,
+        "char_edits": 730,
+        "word_edits": 159,
+        "amount_present": false,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 3,
+      "source_sha256": null,
+      "reference_chars": 396,
+      "reference_words": 86,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.86,
+        "char_edits": 1062,
+        "word_edits": 272,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 325,
+        "seconds": 3.59,
+        "char_edits": 179,
+        "word_edits": 70,
+        "amount_present": true,
+        "total_extracted": true,
+        "total_exact": true,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 4,
+      "source_sha256": null,
+      "reference_chars": 620,
+      "reference_words": 124,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.74,
+        "char_edits": 1119,
+        "word_edits": 260,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 389,
+        "seconds": 4.17,
+        "char_edits": 386,
+        "word_edits": 100,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 5,
+      "source_sha256": null,
+      "reference_chars": 473,
+      "reference_words": 102,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.68,
+        "char_edits": 1151,
+        "word_edits": 278,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 336,
+        "seconds": 3.62,
+        "char_edits": 184,
+        "word_edits": 79,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 6,
+      "source_sha256": null,
+      "reference_chars": 457,
+      "reference_words": 100,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 495,
+        "seconds": 1.96,
+        "char_edits": 356,
+        "word_edits": 104,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 332,
+        "seconds": 3.91,
+        "char_edits": 235,
+        "word_edits": 82,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 9,
+      "source_sha256": null,
+      "reference_chars": 815,
+      "reference_words": 199,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.68,
+        "char_edits": 737,
+        "word_edits": 186,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 10.73,
+        "char_edits": 1734,
+        "word_edits": 453,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 10,
+      "source_sha256": null,
+      "reference_chars": 475,
+      "reference_words": 99,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.67,
+        "char_edits": 1098,
+        "word_edits": 266,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 421,
+        "seconds": 4.73,
+        "char_edits": 303,
+        "word_edits": 108,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 11,
+      "source_sha256": null,
+      "reference_chars": 295,
+      "reference_words": 56,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 593,
+        "seconds": 2.31,
+        "char_edits": 602,
+        "word_edits": 145,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 217,
+        "seconds": 2.55,
+        "char_edits": 56,
+        "word_edits": 15,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 12,
+      "source_sha256": null,
+      "reference_chars": 821,
+      "reference_words": 198,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.67,
+        "char_edits": 760,
+        "word_edits": 187,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 10.99,
+        "char_edits": 1758,
+        "word_edits": 456,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 13,
+      "source_sha256": null,
+      "reference_chars": 491,
+      "reference_words": 119,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.62,
+        "char_edits": 1063,
+        "word_edits": 248,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 383,
+        "seconds": 4.23,
+        "char_edits": 218,
+        "word_edits": 77,
+        "amount_present": true,
+        "total_extracted": true,
+        "total_exact": true,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 14,
+      "source_sha256": null,
+      "reference_chars": 412,
+      "reference_words": 101,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 933,
+        "seconds": 3.42,
+        "char_edits": 955,
+        "word_edits": 225,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 316,
+        "seconds": 3.78,
+        "char_edits": 93,
+        "word_edits": 46,
+        "amount_present": true,
+        "total_extracted": true,
+        "total_exact": true,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 16,
+      "source_sha256": null,
+      "reference_chars": 499,
+      "reference_words": 112,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 665,
+        "seconds": 2.5,
+        "char_edits": 561,
+        "word_edits": 128,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 11.49,
+        "char_edits": 2443,
+        "word_edits": 510,
+        "amount_present": false,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 17,
+      "source_sha256": null,
+      "reference_chars": 474,
+      "reference_words": 113,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.86,
+        "char_edits": 1086,
+        "word_edits": 243,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 391,
+        "seconds": 4.5,
+        "char_edits": 341,
+        "word_edits": 114,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 18,
+      "source_sha256": null,
+      "reference_chars": 320,
+      "reference_words": 70,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.75,
+        "char_edits": 1294,
+        "word_edits": 310,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 257,
+        "seconds": 3.27,
+        "char_edits": 137,
+        "word_edits": 61,
+        "amount_present": true,
+        "total_extracted": true,
+        "total_exact": true,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 19,
+      "source_sha256": null,
+      "reference_chars": 749,
+      "reference_words": 164,
+      "label_valid": true,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 1024,
+        "seconds": 3.72,
+        "char_edits": 912,
+        "word_edits": 195,
+        "amount_present": false,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 619,
+        "seconds": 7.04,
+        "char_edits": 581,
+        "word_edits": 174,
+        "amount_present": true,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    },
+    {
+      "index": 20,
+      "source_sha256": null,
+      "reference_chars": 432,
+      "reference_words": 85,
+      "label_valid": false,
+      "uocr": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 603,
+        "seconds": 2.4,
+        "char_edits": 542,
+        "word_edits": 117,
+        "amount_present": false,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      },
+      "qwen": {
+        "status": null,
+        "finish": null,
+        "completion_tokens": 322,
+        "seconds": 4.04,
+        "char_edits": 340,
+        "word_edits": 81,
+        "amount_present": false,
+        "total_extracted": false,
+        "total_exact": false,
+        "output_sha256": null
+      }
+    }
+  ]
+}

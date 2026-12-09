@@ -1,0 +1,18 @@
+{
+  "server_sha256": "e972e2c0f3e69350fda2a7dffdb6cd4debb537a5c75e98dc0321cb8104435cfa",
+  "runs": [
+    {
+      "condition": "evicted",
+      "repeat": 1,
+      "ready_s": 166.096,
+      "exit_code": 0,
+      "events_s": {
+        "manifest": 0.056,
+        "main_full_file": 54.42,
+        "main_verified": 110.479,
+        "mmproj_full_file": 133.059,
+        "mmproj_verified": 155.274
+      }
+    }
+  ]
+}
