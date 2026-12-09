@@ -1,25 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this artifact, please cite the paper."
-title: "The Clean-Weight Illusion: Artifact-Time Tampering in Quantized OCR"
-abstract: >-
-  Anonymized companion research artifact for a double-blind submission.
-  Contains the experiment drivers, raw evidence, and generated tables and figures.
-  The paper measures how
-  serving artifacts (tokenizer string table, mmproj projector, metadata, LoRA
-  adapters, calibration) decide OCR output while weight-side integrity checks
-  pass, and evaluates a layered per-object defense.
+message: "If you use these experiment records, please cite this research artifact."
+title: "From File to Field: Tracing the Effects of Artifact Tampering in Quantized OCR"
 authors:
-  - name: "Anonymous"
-type: software
+  - name: "0xLAB-art"
+type: dataset
+abstract: >-
+  Experiment records for a study of serving-artifact integrity in quantized
+  optical character recognition. The collection includes per-receipt scores,
+  output probe outcomes, startup verification trials, and timing measurements.
+repository: "https://github.com/0xLAB-art/mmproj-blindspot-artifact"
+url: "https://github.com/0xLAB-art/mmproj-blindspot-artifact/tree/47f79d108b225c0f2f0b7126237ce349e2b4463c/experiments/2026-12-08-to-09"
+commit: "47f79d108b225c0f2f0b7126237ce349e2b4463c"
 license: Apache-2.0
-date-released: "2026-12-01"
 keywords:
-  - OCR
-  - vision-language models
-  - GGUF
-  - llama.cpp
-  - supply-chain integrity
-  - model tampering
-  - detokenization
-  - projector
-  - defense
+  - optical character recognition
+  - quantized vision-language models
+  - model supply-chain integrity
+  - artifact verification

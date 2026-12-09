@@ -33,7 +33,7 @@ The repository also preserves the evidence for an earlier manuscript revision, *
 
 ## Citation
 
-When referencing the current study, use the manuscript title above and link to the commit containing the records you used. The [citation metadata](CITATION.cff) describes the earlier deposit.
+Use the [current citation metadata](CITATION.cff) to cite the research artifact as **0xLAB-art, _From File to Field: Tracing the Effects of Artifact Tampering in Quantized OCR_**. The metadata identifies the [archived experiment records](https://github.com/0xLAB-art/mmproj-blindspot-artifact/tree/47f79d108b225c0f2f0b7126237ce349e2b4463c/experiments/2026-12-08-to-09).
 
 ## License
 
